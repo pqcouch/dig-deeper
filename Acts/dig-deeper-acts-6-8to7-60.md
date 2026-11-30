@@ -3,7 +3,7 @@
 **Primary texts:** SBLGNT with MorphGNT parsing (observation layer: reading, counting, lemma and collocation work); **NA28 from the Logos export — the text of record for every reading and variant cited**; NA28 apparatus (Logos RTF export, whole book); Swete's Greek Old Testament (observation layer for Greek OT searching); **Rahlfs 1979 from the Logos exports — the Greek Old Testament text of record**; Westminster Leningrad Codex for the Hebrew behind the citations
 **Study text:** NASB95
 **Pulpit text:** ESV (Anglicised) — his own church
-**Date:** 19 November 2026 · **Version:** 1.1 (25 November 2026 — revised from Acts claim audits 2–3 and Logos round 3; see *What Changed in v1.1*)
+**Date:** 19 November 2026 · **Version:** 1.2 (30 November 2026 — Headlines 3–4 revised from Acts claim audits 4–5; see *What Changed in v1.2*). v1.1 (25 November 2026) revised it from Acts claim audits 2–3 and Logos round 3
 **Book-overview context:** Referenced from prior work — `Acts/book-overview-acts.md` **v2.5**, in which this unit is **⭐ HIGH** and the first of the nine starred units without a solo run
 **Series context:** Sixth solo dig under the finalised Acts overview, and the earliest unit in the book yet worked at solo depth. Neighbouring material already worked: 2:1–41, 1:1–11 (both M1), and the Stephen complex is reached from the other side by the 21:37–23:11 run, whose eleven Move-4 rows into chapters 6–8 are consumed here rather than re-derived.
 
@@ -289,7 +289,7 @@ NA28 above, NASB95 beneath. Where the ESV diverges in a way that bears on a find
 
 ## Headline Findings
 
-The exegetically strongest claims that emerged across multiple tools. **Revised in place at v1.1** (25 November 2026) from Acts claim audits 2 and 3 and Logos round 3. The v1.0 wording is preserved in the backup; what changed and why is set out in *What Changed in v1.1* below.
+The exegetically strongest claims that emerged across multiple tools. **Revised in place at v1.1** (25 November 2026) from Acts claim audits 2 and 3 and Logos round 3, and **Headlines 3 and 4 again at v1.2** (30 November 2026) from claim audits 4 and 5. Earlier wording is preserved in the backups; what changed and why is set out in *What Changed in v1.2* and *What Changed in v1.1* below.
 
 1. **Stephen's opening paraphrase of Genesis 15 brings in wording from three other texts, and the third turns Scripture's "this mountain" into "this place".** `[T]`
    - **7:5.** *οὐδὲ βῆμα ποδός* with a negated *δίδωμι*, a string found once in the Greek Old Testament (Deut 2:5, of Edom's land) and once in the New. `[S: audit 2, A1 — moderate–high; wording high]`
@@ -304,34 +304,61 @@ The exegetically strongest claims that emerged across multiple tools. **Revised 
 
 2. **One verb of compulsory resettlement brackets the speech, and it occurs twice in the New Testament — both times here.** `[T]` *μετοικίζω* ("to remove, resettle") stands at 7:4, where God moves Abraham into the land, and at 7:43, where God says *μετοικιῶ ὑμᾶς ἐπέκεινα Βαβυλῶνος* ("I will remove you beyond Babylon"). The second is lifted out of the Amos citation, whose own wording Stephen then alters from Damascus to Babylon. Surfaced by: Tools 3, 10, 11. The speech's frame is God moving a landless man in and a settled people out, in one word. *(Unchanged at v1.1; not audited — a lemma chain.)*
 
-3. **Isaiah's question (7:49–50) is set against the Davidic–Solomonic temple tradition, not against Psalm 132 alone.** `[T]`
-   - **7:46 and Ps 131:5.** 7:46 echoes Ps 131:5 (Greek), *εὑρεῖν σκήνωμα*. The echo is verbatim only on the SBLGNT's *θεῷ Ἰακώβ*. **NA28 prints *οἴκῳ Ἰακώβ***, with 𝔓⁷⁴, the first hand of Sinaiticus, B and D, the harder reading. `[S: Comfort, NTTTC 360; Westcott–Hort, Appendix 92]`
-   - **7:48–49 and Ps 131:14.** These verses set *κατοικέω* beside the noun *κατάπαυσις*. In Swete the two stand together only at Ps 131:14 ("here I will dwell"). `[S: audit 3, A33]`
-   - **Isa 57:15** (*ὁ ὕψιστος … κατοικῶν*) shares two of 7:48's three content words.
-   - **The dedication tradition.** The fullest Old Testament form of the sequence David → Solomon → "will God indeed dwell?" is 1 Kgs 8 // 2 Chr 6, and 2 Chr 6:41–42 itself quotes Ps 132. `[S: Walton, citing Sylva; audit 3, A23 — moderate]`
-   - ***χειροποίητος* with *κατοικέω*** stands in the New Testament only at 7:48 and 17:24. In the Greek Old Testament *χειροποίητος* is used of idols, and once of Moab's sanctuary (Isa 16:12). `[S: audit 3, A31 — moderate–high]`
+3. ***v1.2 — revised after claim audits 4 and 5 (A33, A34, A37, A38, A43, A55, A57, A59).*** **Isaiah's question (7:49–50) is set against the Davidic temple tradition that Stephen has just cited from Psalm 131, and his "made with hands" answers the charge that came from Jesus' own trial.** `[T]`
+   - **7:46 and Ps 131:5.** 7:46 is a strong contact with Ps 131:5 (Greek), *εὑρεῖν … σκήνωμα τῷ θεῷ Ἰακώβ*: the ordered phrase *σκήνωμα τῷ θεῷ Ἰακώβ* stands in Swete only at Ps 131:5. **It is verbatim only on the SBLGNT's *θεῷ*. NA28 prints *οἴκῳ Ἰακώβ*** (𝔓⁷⁴, the first hand of Sinaiticus, B, D) and its apparatus tags *θεῷ* "(Ps 132,5)", that is, as a scribe's assimilation to the Psalm. So: **high as a contact, not a quotation** `[S: audit 5, A55; Comfort, NTTTC 360; Westcott–Hort, Appendix 92]`.
+   - **7:48–49 and Ps 131:14.** These verses set *κατοικέω* beside the noun *κατάπαυσις*; in Swete the two stand together in one verse only at Ps 131:14 ("here I will dwell"). With 7:46 already drawing on the same psalm, **Psalm 131 as the psalm in play is moderate–high**; v. 14 alone as the source of the pairing is moderate `[S: audit 4, A33]`. In the Hebrew, Ps 132:14 and Isa 66:1 share *מְנוּחָתִי*, "my rest".
+   - **Ps 131 and Isa 66:1.** Ps 131 is the only Swete chapter besides Isa 66 with all five of Isa 66:1's content nouns (*θρόνος, πούς, οἶκος, τόπος, κατάπαυσις*). Chance produces such a unique partner for a fifth or a quarter of comparable noun-sets, so the datum is weak evidence of design on its own; **the real warrant is that Stephen cites both texts** `[S: audits 4–5, A43, A59 — moderate]`.
+   - **Isa 57:15** (*ὁ ὕψιστος … κατοικῶν*, Swete; Rahlfs adds *κύριος*) is the only Swete verse in which *ὁ ὕψιστος*, as a title, is the subject of *κατοικέω*, and it goes on *ἀναπαυόμενος*, a resting verb. **Moderate.** (v1.1's "only *ὕψιστος* with *κατοικέω*" was wrong: Ps 90:1 and Pss Sol 18:11 have both.) `[S: audit 4, A37]`
+   - **The dedication tradition.** 1 Kgs 8 // 2 Chr 6 hold the sequence David → Solomon → "will God indeed dwell?", and 2 Chr 6:41–42 itself quotes Ps 132. That makes 2 Chr 6 a **canonical analogue** — Stephen's two sources already joined inside the Old Testament — not a source: no wording in 7:46–50 is specifically Chronicles' `[S: Walton, citing Sylva; audits 3–4, A23, A34 — low–moderate as source]`.
+   - ***χειροποίητος.*** *χειροποίητος* with *κατοικέω* stands in the New Testament only at 7:48 and 17:24 `[S: audit 3, A31 — moderate–high]`. In Swete the word is idol polemic throughout; Isa 16:12 (Moab's sanctuary) shows a sanctuary only through the Hebrew, so v1.1's "once of Moab's sanctuary" is withdrawn as a precedent `[S: audit 4, A38 — low–moderate]`. **The nearer precedent is Jesus' trial:** false witnesses at Mark 14:58 say *ἠκούσαμεν αὐτοῦ λέγοντος ὅτι Ἐγὼ καταλύσω τὸν ναὸν τοῦτον τὸν χειροποίητον*; Luke leaves the saying out of his Gospel and gives it to Stephen's false witnesses, *ἀκηκόαμεν γὰρ αὐτοῦ λέγοντος ὅτι Ἰησοῦς … καταλύσει τὸν τόπον τοῦτον* (6:14). The string *αὐτοῦ λέγοντος ὅτι* stands in the New Testament only at Mark 14:58 and Acts 6:14, and the blasphemy charge moves across with it (Mark 14:64 → Acts 6:11). **The transfer is moderate–high; Stephen's *χειροποιήτοις* answering Mark's *χειροποίητον* is moderate**, since the Septuagint's idol polemic (and Luke's own *ἔργοις τῶν χειρῶν*, 7:41) would supply the word anyway `[S: audit 5, A57]`.
 
    Two readings of the speech's stance are on record: transcendence, which does not reject Solomon's temple (Walton, Sylva), and critique (Beale, NSBT 17; Squires, ECB). **Moderate.**
 
    *v1.0's Headline 3, the absence of ἱερόν, is withdrawn.* Its counts were wrong. *ἱερόν* stands in 24 Acts verses: twelve in chs 2–5, one at 19:27 (Artemis) and eleven from 21:26. The word is absent from 5:42 to 19:27, so its absence here is one part of an ordinary gap `[S: audit 2, A8; audit 3, A26]`.
 
-   Surfaced by: Tool 11 (Moves 1–3), Textual Variants; audits 2–3; Logos round 3.
+   Surfaced by: Tool 11 (Moves 1–3), Textual Variants; audits 2–5; Logos round 3.
 
-4. **Stephen is introduced with the rare order "wonders and signs", which Luke set when he added "signs" to Joel at 2:19.** `[T]`
-   - **How rare it is.** In the Greek Bible "wonders and signs" stands in six verses: five in Acts 2–7 (2:19, split across clauses; 2:22; 2:43; 6:8; 7:36) and Wis 10:16, of Moses. Elsewhere the New Testament has "signs and wonders" seven times out of seven, and Swete has it in 29 verses.
-   - **Acts alternates.** The order is not confined to one stretch. 4:30, 5:12, 14:3 and 15:12 have "signs and wonders", a chain that begins with the church's prayer.
+4. ***v1.2 — revised after claim audits 4 and 5 (A40, A41, A60, A62).*** **Stephen is introduced with the rare order "wonders and signs", which Luke set when he added "signs" to Joel at 2:19.** `[T]`
+   - **How rare it is.** In the Greek Bible "wonders and signs" stands in six verses: five in Acts 2–7 (2:19, split across clauses; 2:22; 2:43; 6:8; 7:36) and Wis 10:16, of Moses. Elsewhere the New Testament has "signs and wonders" seven times out of seven, and Swete has it in 25–29 verses depending on how far apart the two nouns may stand `[S: audit 4, A41 — high as a fact]`. Wisdom is not needed to explain Luke's order: Acts 2:19, where Luke supplies *σημεῖα* after Joel's *τέρατα*, does that `[S: audit 4 — low–moderate as a source]`.
+   - **Acts alternates.** 4:30, 5:12, 14:3 and 15:12 have "signs and wonders". **On order alone this is not significant** (p ≈ 0.12–0.26 across two settings). What carries an answered-prayer chain is wording: ***σημεῖα καὶ τέρατα γίνεσθαι* stands in the New Testament only at 4:30 and 14:3**, and only there does the *παρρησ-* root stand beside "signs and wonders"; the two passages also share *δίδωμι*, *λόγος* and *κύριος*. **4:29–30 → 14:3, moderate**; 5:12, which has none of these, low–moderate `[S: audits 4–5, A40, A62]`.
    - **The order does not track the agent.** The apostles are given both orders (2:43 against 5:12).
    - **Its meaning is moderate**, and three readings are on record: Luke's sources (Longenecker, EBC 9:317), typology (Rengstorf, TDNT) and no significance (Remus, AYBD 4:857). `[S: audit 3, A25]`
+   - **Moses at 7:35–37.** Deut 34:10–11 (*προφήτης … ὡς Μωσῆς … ἐν πᾶσι τοῖς σημείοις καὶ τέρασιν, ὃν ἀπέστειλεν … ἐν γῇ Αἰγύπτῳ*) is the closest single cluster in Swete to 7:35–37 (sent; signs and wonders; in the land of Egypt; the prophet like Moses), though its items have nearer sources (Exod 3:10 quoted at 7:34; Deut 18:15 quoted at 7:37) and Jer 39:20–21 matches 7:36 as closely `[S: audit 5, A60 — moderate]`.
    - **The triad.** *δύναμις* + *τέρας* + *σημεῖον* at 2:22 and 6:8 is a stock formula, and at 6:8 *δύναμις* is Stephen's endowment, not a deed. **Low–moderate.** `[S: audit 2, A6]`
    - ***σοφία*** occurs four times in Acts, all in this complex (6:3, 10; 7:10, 22). This stands as a verified lemma chain.
 
-   Surfaced by: Tools 1, 7, 10, Tool 11 (Move 4); audits 2–3.
+   Surfaced by: Tools 1, 7, 10, Tool 11 (Move 4); audits 2–5.
 
 5. **Stephen stands inside Israel for the whole speech, and steps outside it exactly twice — and the first time is about the land.** `[T]` In his own voice (that is, excluding the pronouns inside his quotations) he says "our/us" eleven times and "you" three.
    - The first "you" is at **7:4**: *εἰς τὴν γῆν ταύτην εἰς ἣν **ὑμεῖς** νῦν κατοικεῖτε* ("into this land in which **you** now dwell").
    - The other two are at **7:51 and 7:52**, in the indictment.
 
    Before the indictment, the one thing the man accused of speaking against the place will not say "we" about is the place. Surfaced by: Tools 4, 7, 9, 16. *(Unchanged at v1.1; not audited.)*
+
+---
+
+## What Changed in v1.2
+
+**Date:** 30 November 2026. **Sources:** Acts claim audits 4 (A33–A43) and 5 (A55–A62). The v1.1 files are in `_backup/2026-11-30-acts-patches/`. Headlines 3 and 4 are rewritten in place above and marked. **This table, with the v1.1 table below it, governs the unrevised tool sections**; where the two disagree, this one stands.
+
+| Claim (location) | v1.1 | v1.2 | Basis |
+|---|---|---|---|
+| 7:46 and Ps 131:5 (Headline 3; Tool 11; Textual Variants) | "echoes … verbatim only on the SBLGNT" | **High as a contact, not a quotation**; NA28 *οἴκῳ*, with *θεῷ* tagged as assimilation to Ps 132:5 | audit 5, A55 |
+| Ps 131:14 at 7:48–49 (Headline 3; Tool 11) | moderate | **Ps 131 as the psalm in play moderate–high; v. 14 alone moderate** | audit 4, A33 |
+| Ps 132 set against Isa 66 (v1.1 table row; Tool 11 Move 3) | moderate, on the "Greek datum" (*τόπος* + *κατάπαυσις* + *πούς*) | **Moderate**, on the five-noun datum (Ps 131 and Isa 66 the only Swete chapters with all five), which is weak as design; the warrant is that Stephen cites both. **Greek Ps 131:8 reads *ἀνάπαυσις***; the *κατάπαυσις* form of that line is 2 Chr 6:41 | audits 4–5, A43, A59 |
+| Isa 57:15 at 7:48 (Headline 3) | "shares two of 7:48's three content words" | **Moderate** (up). The "only" fails (Ps 90:1; Pss Sol 18:11); the survivor is *ὁ ὕψιστος* as subject of *κατοικέω*, plus *ἀναπαυόμενος*. Quote Swete's wording, or name Rahlfs | audit 4, A37 |
+| 2 Chr 6 / dedication tradition (Headline 3) | moderate | **Analogue, not source** (low–moderate as source) | audit 4, A34 |
+| Isa 16:12 as precedent for *χειροποίητος* (Headline 3; v1.1 table, A31 row) | "once of Moab's sanctuary" | **Withdrawn as precedent** (sanctuary only in the Hebrew). **Mark 14:58 → Acts 6:14 added** (moderate–high; NT-unique *αὐτοῦ λέγοντος ὅτι*); Mark's *χειροποίητον* behind 7:48 moderate | audits 4–5, A38, A57 |
+| Isa 57:15–16 as shared source of 7:48 and 17:24–25 | — | **Not adopted** (low–moderate) | audit 5, A56 |
+| Isa 42:5 behind 17:24–25 (v1.1 table, A31 row) | "add Isa 42:5" | **Moderate–high**, with Isa 57:16 noted for *ζωή* + *πνοή* | audit 4, A36 |
+| Deut 18:16 at 7:38 (v1.1 table, A7/A24 row; Tool 11) | "add Deut 18:16" | **Deuteronomy's Horeb "day of the assembly" formula (4:10; 9:10; 18:16), moderate**; no single verse is the source (audits 4 and 5 split between 9:10 and 18:16) | audits 4–5, A35, A61 |
+| Signs-and-wonders chain (Headline 4) | "a chain that begins with the church's prayer" | **4:29–30 → 14:3, moderate**, on wording; order alone not significant; 5:12 low–moderate | audits 4–5, A40, A62 |
+| Wis 10:16 (Headline 4) | rare order, of Moses | **Fact high; as a source low–moderate** (Acts 2:19 explains the order) | audit 4, A41 |
+| Deut 34:10–11 at 7:35–37 (Tool 11) | — | **Moderate**, as the closest single cluster | audit 5, A60 |
+| *ἀνορθώσω* at 15:16 (v1.1 table, Amos row) | Nathan's oracle, moderate–high | **Moderate–high**, with the correction that only the first-person *ἀνορθώσω* is confined to the Nathan verses (2 Kgdms 7:13; 1 Chr 17:12; 22:10). **Isa 16:5 not added** (Hebrew nouns differ) | audits 4–5, A42, A58 |
+| *συνίημι* at 7:25 (Move 4 planted row) | planted for 28:26–27, moderate–high | **Moderate**, confirmed as the one strong hinge between Stephen's speech and Paul's last word; a wider Stephen–28:17–31 frame is not | audit 4, A45 |
+
+**Warrant counts.** As at v1.1, the Text-First Declaration's counts describe v1.0.
 
 ---
 

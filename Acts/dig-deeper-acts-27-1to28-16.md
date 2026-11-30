@@ -1,12 +1,12 @@
-# Dig Deeper: Acts 27:1–28:18
+# Dig Deeper: Acts 27:1–28:16
 
 **Primary texts:** NA28 text and apparatus (Logos export), read first; SBLGNT as the observation layer for every count, chain and ordered-phrase search; Swete's Greek Old Testament for the Old Testament contacts tested.
 **Study text:** NASB95
 **Pulpit text:** ESV (Anglicised), declared for this engagement. The export compared is the US-spelling ESV, so the comparison is of wording, not spelling.
-**Date:** 23 November 2026 · **Version:** 1.1 (25 November 2026 — revised from Acts claim audits 2–3 and Logos round 3; see *What Changed in v1.1*)
+**Date:** 23 November 2026 · **Version:** 1.2 (30 November 2026 — re-scoped to 27:1–28:16; see *What Changed in v1.2*). v1.1 (25 November 2026) revised it from Acts claim audits 2–3 and Logos round 3
 **Book-overview context:** Referenced from prior work (Acts book overview, v2.5)
 **Series context:** None stated.
-**Scope note:** The extent asked for runs through the whole voyage and arrival (27:1–28:16, which the overview treats as one ⭐ unit) and then stops two verses into Paul's first address to the Roman Jewish leaders. That address is a single sentence running to 28:20. I worked the extent as asked. Three consequences follow. (a) 28:17–18 are read as the opening of a speech, not as a complete unit. Their forward plants are listed in Open Questions for the 28:17–31 run. (b) The overview's seam at 28:16/17 is crossed. The text supports that seam: the first person plural stops after *εἰσήλθομεν* (28:16), and 28:17 opens with a new time-marker and a new audience. The crossing is therefore a choice of extent, not a finding against the map. (c) Nothing is claimed about the closing of Acts beyond what 28:17–18 themselves set up.
+**Scope note (v1.2):** The extent is now **27:1–28:16**: the whole voyage and arrival, which the overview treats as one ⭐ unit. The first person plural ends at *εἰσήλθομεν* (28:16), and 28:17 opens a new scene with a new time-marker and audience. v1.0 and v1.1 ran on to 28:18, two verses into Paul's first address. That material — the Pilate echo at 28:18, the speech's opening, and the verdict-list tension — now belongs to the separate dig on **28:17–31**, which reads the address as a whole. See *What Changed in v1.2*.
 **Rerun note:** This report replaces an earlier run on the same extent made on the same day. That run was in context during this one, and it is declared as a secondary source in the Text-First Declaration. Every claim kept from it was re-derived from the texts. Those it got wrong are corrected here, and the corrections are listed in the Declaration.
 
 ---
@@ -39,32 +39,15 @@ NA28 Greek first, with the NASB95 beneath each block. The square brackets in the
 
 **NASB95:** **1** When they had been brought safely through, then we found out that the island was called Malta. **2** The natives showed us extraordinary kindness; for because of the rain that had set in and because of the cold, they kindled a fire and received us all. **3** But when Paul had gathered a bundle of sticks and laid them on the fire, a viper came out because of the heat and fastened itself on his hand. **4** When the natives saw the creature hanging from his hand, they began saying to one another, “Undoubtedly this man is a murderer, and though he has been saved from the sea, justice has not allowed him to live.” **5** However he shook the creature off into the fire and suffered no harm. **6** But they were expecting that he was about to swell up or suddenly fall down dead. But after they had waited a long time and had seen nothing unusual happen to him, they changed their minds and began to say that he was a god. **7** Now in the neighborhood of that place were lands belonging to the leading man of the island, named Publius, who welcomed us and entertained us courteously three days. **8** And it happened that the father of Publius was lying in bed afflicted with recurrent fever and dysentery; and Paul went in to see him and after he had prayed, he laid his hands on him and healed him. **9** After this had happened, the rest of the people on the island who had diseases were coming to him and getting cured. **10** They also honored us with many marks of respect; and when we were setting sail, they supplied us with all we needed. **11** At the end of three months we set sail on an Alexandrian ship which had wintered at the island, and which had the Twin Brothers for its figurehead. **12** After we put in at Syracuse, we stayed there for three days. **13** From there we sailed around and arrived at Rhegium, and a day later a south wind sprang up, and on the second day we came to Puteoli. **14** There we found some brethren, and were invited to stay with them for seven days; and thus we came to Rome. **15** And the brethren, when they heard about us, came from there as far as the Market of Appius and Three Inns to meet us; and when Paul saw them, he thanked God and took courage. **16** When we entered Rome, Paul was allowed to stay by himself, with the soldier who was guarding him.
 
-### 28:17–18 — The opening of Paul's first address in Rome
-
-**NA28:** **17** Ἐγένετο δὲ μετὰ ἡμέρας τρεῖς συγκαλέσασθαι αὐτὸν τοὺς ὄντας τῶν Ἰουδαίων πρώτους· συνελθόντων δὲ αὐτῶν ἔλεγεν πρὸς αὐτούς· ἐγώ, ἄνδρες ἀδελφοί, οὐδὲν ἐναντίον ποιήσας τῷ λαῷ ἢ τοῖς ἔθεσιν τοῖς πατρῴοις δέσμιος ἐξ Ἱεροσολύμων παρεδόθην εἰς τὰς χεῖρας τῶν Ῥωμαίων, **18** οἵτινες ἀνακρίναντές με ἐβούλοντο ἀπολῦσαι διὰ τὸ μηδεμίαν αἰτίαν θανάτου ὑπάρχειν ἐν ἐμοί.
-
-**NASB95:** **17** After three days Paul called together those who were the leading men of the Jews, and when they came together, he began saying to them, “Brethren, though I had done nothing against our people or the customs of our fathers, yet I was delivered as a prisoner from Jerusalem into the hands of the Romans. **18** “And when they had examined me, they were willing to release me because there was no ground for putting me to death.
-
-**Where the ESV (the pulpit text) should be heard beside the NASB95** is set out in Tool 8. The divergences that bear on findings are at 27:34, 27:43–28:4 and 28:18.
+**Where the ESV (the pulpit text) should be heard beside the NASB95** is set out in Tool 8. The divergences that bear on findings are at 27:34 and 27:43–28:4.
 
 ---
 
 ## Headline Findings
 
-**Revised in place at v1.1** (25 November 2026) from Acts claim audits 2 and 3 and Logos round 3. *What Changed in v1.1* below governs the tool sections.
+**Revised in place at v1.1** (25 November 2026) from Acts claim audits 2 and 3 and Logos round 3, and **re-scoped at v1.2** (30 November 2026). v1.1's Headline 1 (the Pilate echo at 28:18) has moved to the 28:17–31 dig; the remaining headlines are renumbered, and a new Headline 5 (Malta) is promoted from the tools. *What Changed in v1.2* and *What Changed in v1.1* below govern the tool sections.
 
-1. **Paul tells the Roman Jews about his own trial in the words of Jesus' trial before Pilate, and the parallel runs on into the next verse.** `[T]`
-   - **28:18.** Paul says the Romans *ἐβούλοντο ἀπολῦσαι διὰ τὸ μηδεμίαν αἰτίαν θανάτου ὑπάρχειν ἐν ἐμοί*.
-   - **The verbatim partner is Acts 13:28.** There Paul says of Jesus that *μηδεμίαν αἰτίαν θανάτου* was found.
-   - **Luke 23:22** has *οὐδὲν αἴτιον θανάτου … ἐν αὐτῷ* followed by *ἀπολύσω*. *θάνατος* with *ἀπολύω* in one verse stands only at Luke 23:22 and Acts 28:18 (SBLGNT).
-   - **28:19.** "The Jews objected" answers the crowd's response when Pilate offered to release Jesus (Luke 23:18).
-   - **Correction from v1.0.** The claim that a verb of wishing + *ἀπολῦσαι* stands in two New Testament verses holds only when the two words are adjacent. *βούλομαι* with *ἀπολύω* also stands at Mark 15:15 and John 18:39, and the release wish belongs to the whole passion tradition.
-   - **The source is Luke 23:13–22 as a scene**, not 23:20–22 alone.
-   - **Rating.** As an echo of Jesus' trial: **high**, on owned commentaries. Barrett (ICC 2:1239) sets Pilate's findings (Luke 23:4, 15, 22) beside the Roman findings on Paul. Stott (BST 337) calls it a parallel Luke is "at pains to demonstrate". Witherington (797) says there "may be a deliberate echoing". `[S: Barrett; Stott; Witherington; audit 2, A13]` Keener and Peterson take the same view as reported, but they are not owned and are recorded as unverified. **Marshall** (TNTC 443) adds that Paul's statement is "something of a simplification of the earlier account", since the governors made no attempt to release him. That supports Book-Overview Tension 2.
-
-   Surfaced by: Tool 10, Tool 11 Move 4, Tool 2, Tool 8. **Pulpit note:** the ESV renders the formula three different ways, so an ESV congregation cannot hear the echo. Read Luke 23:22 and Acts 13:28 aloud beside 28:18.
-
-2. **The angel's word in the storm (27:23–24) is the last of Paul's oracles of assurance, and it gathers up the earlier ones, Jerusalem's above all.** `[T]`
+1. **The angel's word in the storm (27:23–24) is the last of Paul's oracles of assurance, and it gathers up the earlier ones, Jerusalem's above all.** `[T]`
    - **The pattern.** Paul receives divine words by night at 16:9, 18:9, 23:11 and 27:23. Three of them (18:9–10; 23:11; 27:23–24) have the Old Testament and early Jewish form of the assurance oracle: an admonition, then a reason `[S: Marshall, TNTC 387, 431 ("a confirmation of the earlier revelation in 23:11"; visions "at decisive points", 16:9; 18:9f.; 27:23f.); Parsons, Paideia 356–357; Barrett, ICC 1068, 1201 — all owned; Aune, *Prophecy in Early Christianity* 266–267, ownership to confirm]`.
    - **What 27:24 takes from 23:11:** the night, the standing figure, and *σε δεῖ*, which in the New Testament stands only at 9:6, 23:11 and 27:24. Rome becomes Caesar.
    - **What it takes from 18:9:** *μὴ φοβοῦ*.
@@ -75,7 +58,7 @@ NA28 Greek first, with the NASB95 beneath each block. The square brackets in the
 
    Surfaced by: Tool 5, Tool 6, Tool 10, Tool 11 Move 4.
 
-3. **What God says *must* happen fixes the destination, the people and the form of the wreck. It leaves the means in human hands.** `[T]`
+2. **What God says *must* happen fixes the destination, the people and the form of the wreck. It leaves the means in human hands.** `[T]`
    - **The three necessities** stand within six verses: Paul's counterfactual *ἔδει* (27:21), and the angel's *δεῖ* twice (27:24, 26). Three of Acts' twenty-one impersonal forms (SBLGNT) fall here.
    - **The feared outcome becomes the necessary one.** *ἐκπίπτω* ("to run aground") is what the crew fear (27:17, 29). God says it must happen (27:26), and the soldiers then let the boat do it (27:32).
    - **The promise beside the condition.** The unconditional promise (27:22) stands beside the conditional *ἐὰν μὴ οὗτοι μείνωσιν ἐν τῷ πλοίῳ, ὑμεῖς σωθῆναι οὐ δύνασθε* (27:31). **High** on the promise-and-means shape.
@@ -83,7 +66,7 @@ NA28 Greek first, with the NASB95 beneath each block. The square brackets in the
 
    Surfaced by: Phase 0.6, Tool 4, Tool 7, Tool 10, Tool 11.
 
-4. **The salvation words of Acts do physical work here, and the pulpit text levels them.** `[T]`
+3. **The salvation words of Acts do physical work here, and the pulpit text levels them.** `[T]`
    - **The counts:**
      - *σῴζω*: thirteen Acts verses, the last two being 27:20 and 27:31.
      - *διασῴζω*: 23:24; 27:43, 44; 28:1, 4.
@@ -94,7 +77,7 @@ NA28 Greek first, with the NASB95 beneath each block. The square brackets in the
 
    Surfaced by: Tool 7, Tool 8, Tool 10, Tool 11 Move 4.
 
-5. **The prisoner becomes the ship's pastor, and the meal at the turn of the story has the verbal shape of the Supper.** `[T]`
+4. **The prisoner becomes the ship's pastor, and the meal at the turn of the story has the verbal shape of the Supper.** `[T]`
    - **Overruled, then obeyed.** Paul's warning is overruled at 27:11. His second warning is obeyed at once (27:32), and his invitation is followed by all (27:36).
    - **The Supper's verbs.** *λαβὼν ἄρτον* + *εὐχαριστ-* + *κλάω* stand together in Luke–Acts only at Luke 22:19 and Acts 27:35. Elsewhere in the New Testament they appear at the feeding of the four thousand and at 1 Cor 11:24.
    - **What Paul does with the bread.** He gives thanks to God before all and eats; he does not give the bread to anyone. The Western-type witnesses (614, 2147, the Harklean marked reading, the Sahidic) add *ἐπιδιδοὺς καὶ ἡμῖν*.
@@ -102,6 +85,38 @@ NA28 Greek first, with the NASB95 beneath each block. The square brackets in the
    - The sacramental reading is `[I]` and contested. *(Unchanged at v1.1.)*
 
    Surfaced by: Tool 3, Tool 5, Tool 10, Tool 11, Textual Variants.
+
+5. **Malta turns on verdicts the reader can test against what God has said: "murderer" and then "a god", neither corrected by the narrator.** `[T]`
+   - **The verdicts.** The islanders read the viper as *ἡ δίκη* ("Justice") finishing what the sea did not (*φονεύς … ὃν διασωθέντα ἐκ τῆς θαλάσσης ἡ δίκη ζῆν οὐκ εἴασεν*, 28:4). When nothing happens, they say *αὐτὸν εἶναι θεόν* (28:6).
+   - **A series of "not fit to live" verdicts.** Infinitive *ζῆν* stands in four Acts verses (SBLGNT): the Jerusalem crowd (22:22), Festus reporting the Jews (25:24), the Maltese (28:4), and 25:19, where Paul says Jesus is alive. Each verdict is wrong, and in each the reader knows God's word on Paul.
+   - **The "god" verdict.** *αὐτὸν εἶναι θεόν* stands only at 28:6 in the New Testament. At Lystra a disclaimer follows at once (14:14–15), and Herod is struck for accepting the title (12:22–23). The narrator's silence here is noticeable; whether it is meant is `[I]`, **moderate at most** (an absence).
+   - **The irony of the murderer charge.** *φονεύς* stands in three Acts verses: Barabbas (3:14), the Council (7:52) and Paul (28:4). Luke's reader knows Paul stood by at Stephen's killing (22:20). `[I]`, **moderate**.
+   - **The Corinth promise kept.** *ἔπαθεν οὐδὲν κακόν* (28:5) keeps 18:10's *οὐδεὶς ἐπιθήσεταί σοι τοῦ κακῶσαί σε* — read as a reader's observation, **low–moderate** `[S: audit 2, A14]`.
+   - *(Promoted from Tools 5, 6 and 11 at v1.2. The lemma chains are verified; the readings are not audited.)*
+
+   Surfaced by: Tool 4, Tool 5, Tool 6, Tool 11 Move 4.
+
+---
+
+## What Changed in v1.2
+
+**Date:** 30 November 2026. **Reason:** the extent was corrected from 27:1–28:18 to **27:1–28:16**, the voyage-and-arrival unit, ending where the first person plural ends. Acts 28:17–18 now belongs to the dig on **28:17–31**, which reads Paul's first address (28:17–20) and the leaders' reply (28:21–22) as a whole.
+
+**This section governs the tool sections below. Wherever they discuss 28:17–18, that material is withdrawn from this report and is carried by the 28:17–31 dig.** In particular:
+
+| Withdrawn from this report | Where it now belongs |
+|---|---|
+| v1.1 Headline 1: 28:18 in the words of Jesus' trial (A13 — high; Barrett, Stott, Witherington; Marshall's "simplification") | 28:17–31 dig |
+| Passage section 28:17–18; Tool 3 row "28:17–18"; Tool 4 paragraph "28:17–18"; Tool 8 row 28:18 and the 28:18 pulpit note; Tool 9 "28:17–18" | 28:17–31 dig |
+| Tool 10: *παραδίδωμι* (27:1 / 28:17) and *ἄνδρες ἀδελφοί* (28:17). The 27:1 end of the *παραδίδωμι* chain is still true here | 28:17–31 dig (as the 28:17 end) |
+| Tool 11 Move 4 item 1 (Luke 23 / Acts 13:28); items 11–12 forward threads now read as threads *into* the next unit | 28:17–31 dig |
+| Christological Reading, first bullet; Biblical-Theological Themes, "the servant follows the master" (the 28:18 strand); Difficult Verses "28:18" | 28:17–31 dig |
+| Convergent Finding 1; Pitfall "Letting the ESV decide … 28:18" (its 27:34 half stands); Open Questions 1 and 10; Book-Overview Tensions 2 | 28:17–31 dig |
+| Textual Variants: 28:18 *πολλά*; 28:19 Western addition | 28:17–31 dig |
+
+**What stays.** Everything on 27:1–28:16, including the v1.1 revisions. The forward threads named under Open Questions (*ἐλπίς* 27:20 → 28:20; *ἰάομαι* 28:8 → 28:27; *σωτηρία* → *σωτήριον* 28:28; *κωλύω* 27:43 → *ἀκωλύτως* 28:31; the "leading men" of 28:7 and 28:17) are now worked in the 28:17–31 dig.
+
+**Warrant counts** in the Text-First Declaration describe v1.0, which included 28:17–18.
 
 ---
 
@@ -187,7 +202,6 @@ Derived from the NA28 text before the overview was consulted.
 | 27:39–44 | The wreck | Unknown shore, reef, the soldiers' plan, the centurion's veto, all brought to land |
 | 28:1–10 | Malta | Welcome, viper, double verdict, Publius, healings, honours |
 | 28:11–16 | To Rome | Three months; the Twin Brothers; Puteoli; the brothers; Paul's thanks and courage; entry |
-| 28:17–18 | First address begins | Paul's account of his case |
 
 **Structural devices.**
 - **The centre is a word, not an event.** The voyage's turn is 27:21–26, a speech placed between the loss of hope (27:20) and the fourteenth night. The two "fearing" clauses (*φοβούμενοι*, 27:17 and 27:29) bracket the angel's *μὴ φοβοῦ* (27:24) `[T]`. Before the speech the crew act alone and lose; after it they act on Paul's word and live. `[I]`, *high*.
