@@ -94,7 +94,7 @@ Measured by shared content words (nouns, verbs and adjectives, by lemma), the ma
 
 **Reading the table** `[I]`. If the letters were written in their canonical order, the instruction was given three times, each time more firmly: in person (3:10), then by letter (1 Thess 4:11; 5:14), then by command with withdrawal (2 Thess 3:6–15). On this reading the problem persisted, and the second letter escalates the response while keeping the offender a brother. The escalation depends on the order of writing (see below). If the order were reversed, the passages would read the other way: those who put 2 Thessalonians first argue that its instruction on the disorderly looks new (2 Thess 3:11–15), while 1 Thess 4:10–12 assumes it is known (Kuo, *LBD*) `[S]`. Claim audit 1: **confirmed with nuance**, moderate–high, conditional on the canonical order.
 
-**The pulpit text is consistent across the two letters.** The ESV renders the ἀτακτ- words "idle" or "idleness" in both letters (1 Thess 5:14; 2 Thess 3:6, 7, 11). The NASB95 renders them "unruly" or "undisciplined" in both `[T]`. In either version a congregation will hear the link. In the ESV it will hear only the narrower sense (see the 2 Thessalonians overview, Difficulties). BDAG puts 1 Thess 5:14 under "disorderly, insubordinate" and notes "idle" as what some prefer `[S]`.
+**The pulpit text is consistent across the two letters.** The ESV renders the ἀτακτ- words "idle" or "idleness" in both letters (1 Thess 5:14; 2 Thess 3:6, 7, 11). The NASB95 renders them "unruly" or "undisciplined" in both `[T]`. In either version a congregation will hear the link. In the ESV it will hear only the narrower sense (see the 2 Thessalonians overview, Difficulties). BDAG gives "disorderly, insubordinate" at 1 Thess 5:14 and "behave irresponsibly" for 2 Thess 3:6, 11, and judges "be idle, lazy" inadequate at 3:7; in 2 Thessalonians the context shows the disorder taking the form of "freeloading, sponging" `[S]`.
 
 ## The Coming and the Day of the Lord
 
@@ -242,4 +242,3 @@ Also tested in this document: a shared order of the letters (not supported, p �
 
 1. Who holds that 2 Thessalonians was written first (not named in round 1).
 2. A technical commentary on 2 Thess 2:2 (round 1 reached only a one-volume commentary, a study guide and a study Bible).
-3. BDAG on ἀτακτέω and ἀτάκτως (the ἄτακτος entry is pasted: "disorderly, insubordinate" at 1 Thess 5:14, with "idle" noted as a minority preference).

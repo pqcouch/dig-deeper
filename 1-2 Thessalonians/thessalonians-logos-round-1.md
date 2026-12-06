@@ -35,12 +35,13 @@
 - *Testament of Levi* 6:11: its Greek wording and date were not given from a source. The claim that it reads "almost word for word" as 1 Thess 2:16c is still unchecked.
 - "Peace and security": no source gives primary evidence (a coin legend or inscription with the Greek pair).
 - The restrainer: no major technical commentary was cited; one answer leaned on *Got Questions*, which carries little weight.
-- BDAG on ἀτακτέω and ἀτάκτως (the forms in 2 Thess 3:6, 7, 11), to which the ἄτακτος entry refers for the sense "idle".
 - Holders of the "2 Thessalonians first" view were not named.
 
 ## BDAG on ἄτακτος (pasted by Patrick, 4 December 2026)
 
-Saved as `_texts/logos-exports/04-Reference-Works/BDAG-ataktos-entry.md`. BDAG places 1 Thess 5:14 under sense 1, "of volitional state … out of step and going one's own way, **disorderly, insubordinate**", with papyri (Sb 6152, 13; 6153, 16; PFlor 332, 4) and Spicq (*Studia Theologica* 10, 1956). It adds: "but some prefer the sense idle, indolent", referring to its entries for ἀτακτέω and ἀτάκτως, and to Holland (SBLSP 24, 1985). **Result:** BDAG agrees with Spicq and the other lexicons for 1 Thess 5:14; the case for "idle" lies in the verb and adverb entries, which are the forms used in 2 Thessalonians and have not yet been seen.
+Saved as `_texts/logos-exports/04-Reference-Works/BDAG-ataktos-entry.md`. BDAG places 1 Thess 5:14 under sense 1, "of volitional state … out of step and going one's own way, **disorderly, insubordinate**", with papyri (Sb 6152, 13; 6153, 16; PFlor 332, 4) and Spicq (*Studia Theologica* 10, 1956). It adds: "but some prefer the sense idle, indolent", referring to its entries for ἀτακτέω and ἀτάκτως, and to Holland (SBLSP 24, 1985). **Result:** BDAG agrees with Spicq and the other lexicons for 1 Thess 5:14.
+
+**BDAG on ἀτακτέω and ἀτάκτως** (read in Patrick's BDAG PDF, `_texts/BDAG/`; saved as `_texts/logos-exports/04-Reference-Works/BDAG-atakteo-ataktos-adv-entry.md`). The verb means "to violate prescribed or recognized order, behave inappropriately", of those not at their posts or not conforming to law or custom; at 2 Thess 3:7 οὐκ ἠτακτήσαμεν is "we did not treat you in a free-wheeling manner", set against ἡσυχία ("quiet", 3:12) and explained by not eating anyone's bread free. BDAG states that the translation "be idle, lazy" does not take adequate account of Graeco-Roman social history, while pointing to the commentaries and to Milligan for the other view. The adverb ἀτάκτως περιπατεῖν (3:6, 11) is "behave irresponsibly", without respect for custom or received instruction, the behaviour being specified by the context as "freeloading, sponging". **Result:** BDAG favours "disorderly, irresponsible" in both letters, with the not-working of 2 Thess 3 as the particular form the disorder took.
 
 ## Answers
 

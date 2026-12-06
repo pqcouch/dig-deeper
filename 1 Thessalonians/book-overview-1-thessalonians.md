@@ -447,4 +447,3 @@ For eight sermons, join 4:9–12 to 4:1–8 and 5:23–28 to 5:12–22. The natu
 1. Scacewater's list in *Connecting Scripture New Testament*: check on the page that it is his, and at which verses (the Study Assistant footnoted another chapter).
 2. *Testament of Levi* 6:11: Greek wording, date, and whether it is a Christian addition.
 3. Primary evidence (coin legend or inscription) for "peace and security" as a Roman slogan.
-4. BDAG on ἀτακτέω and ἀτάκτως, to which the ἄτακτος entry refers for the sense "idle" (ἄτακτος itself: pasted, "disorderly, insubordinate" at 5:14).

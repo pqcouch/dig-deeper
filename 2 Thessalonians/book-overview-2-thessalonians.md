@@ -388,7 +388,7 @@ Readings are from the NA28 and its apparatus. Where a witness matters in a sermo
 - **εἰς τὸν ναὸν τοῦ θεοῦ** ("in the temple of God", 2:4): the Jerusalem temple, the church (as at 1 Cor 3:16), or a figure of usurpation `[I]`.
 - **"His saints"** (1:10): believers, as the parallel suggests, or angels as well `[I]`.
 - **ἐνέστηκεν** ("has come", 2:2): "is present" or "is imminent". The perfect normally means "has arrived" `[I]`.
-- **ἀτάκτως** ("in an unruly way", 3:6, 11): "idle" (ESV) or "disorderly, undisciplined" (NASB95). The context includes not working (3:10–11) `[T]`. Logos round 1: the military sense "out of rank, insubordinate" (Thayer; Abbott-Smith) and Spicq's papyri (*TLNT* 1:223–226: negligent officers, undisciplined soldiers, "any breach of obligation") favour "disorderly"; Louw–Nida gives "idle, lazy" `[S]`. BDAG puts the adjective at 1 Thess 5:14 under "disorderly, insubordinate", noting that some prefer "idle, indolent" and referring to its entries for ἀτακτέω and ἀτάκτως, which have not yet been checked `[S]`.
+- **ἀτάκτως** ("in an unruly way", 3:6, 11): "idle" (ESV) or "disorderly, undisciplined" (NASB95). The context includes not working (3:10–11) `[T]`. Logos round 1: the military sense "out of rank, insubordinate" (Thayer; Abbott-Smith) and Spicq's papyri (*TLNT* 1:223–226: negligent officers, undisciplined soldiers, "any breach of obligation") favour "disorderly"; Louw–Nida gives "idle, lazy" `[S]`. BDAG puts the adjective at 1 Thess 5:14 under "disorderly, insubordinate". For the verb at 3:7 it gives "we did not treat you in a free-wheeling manner" and says that "be idle, lazy" does not take adequate account of Graeco-Roman social history (citing Milligan for the other view); for ἀτάκτως περιπατεῖν at 3:6, 11 it gives "behave irresponsibly", the context specifying the behaviour as "freeloading, sponging" `[S]`. The not-working is the form the disorder took, not the meaning of the word.
 - **3:17 "the distinguishing mark in every letter"**: a claim about Paul's practice. It bears on the authorship debate `[S]`, and the sermon should neither ignore it nor build on it.
 - **3:14 "do not associate"**: the extent of the exclusion, read with 3:15 `[I]`.
 
@@ -406,7 +406,7 @@ Readings are from the NA28 and its apparatus. Where a witness matters in a sermo
 | 2:13 | ESV "as the firstfruits"; NASB95 "from the beginning" | The largest gap; see Textual Notes |
 | 2:15 | ESV "taught by us, either by our spoken word or by our letter" | Close to the Greek; "us" is supplied from ἡμῶν |
 | 3:2 | ESV "wicked"; NASB95 "perverse" | ἄτοπος ("out of place, improper") |
-| 3:6, 7, 11 | ESV "idleness", "idle"; NASB95 "unruly", "undisciplined" | The ESV narrows ἀτάκτως to not working; the NASB95 keeps the wider sense, which most of the lexical evidence reached in Logos supports. See Difficulties |
+| 3:6, 7, 11 | ESV "idleness", "idle"; NASB95 "unruly", "undisciplined" | The ESV narrows ἀτάκτως to not working; the NASB95 keeps the wider sense, which BDAG and most of the lexical evidence support. The congregation will hear "idle"; the preacher may need to say that the word is about disorder, with idleness as its symptom. See Difficulties |
 | 3:12 | ESV "earn their own living"; NASB95 "eat their own bread" | The Greek is "eat their own bread" |
 | 3:17 | ESV "the sign of genuineness"; NASB95 "a distinguishing mark" | σημεῖον ("sign"). The ESV makes the authenticating function explicit |
 
@@ -455,7 +455,6 @@ For a shorter series, join 1:1–4 to 1:5–12, and 3:1–5 to 3:16–18 as a cl
 
 ### Open items for Logos
 
-1. BDAG on ἀτακτέω and ἀτάκτως (the forms used in 3:6, 7, 11); the ἄτακτος entry has been pasted and favours "disorderly" for 1 Thess 5:14.
-2. Scacewater's verse-by-verse list for 2 Thessalonians in *Connecting Scripture New Testament* (the Study Assistant reached only the summary, p. 405).
-3. Who holds that 2 Thessalonians was written first (not named in round 1).
-4. A technical commentary's treatment of τὸ κατέχον / ὁ κατέχων.
+1. Scacewater's verse-by-verse list for 2 Thessalonians in *Connecting Scripture New Testament* (the Study Assistant reached only the summary, p. 405).
+2. Who holds that 2 Thessalonians was written first (not named in round 1).
+3. A technical commentary's treatment of τὸ κατέχον / ὁ κατέχων.
