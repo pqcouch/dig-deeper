@@ -3,7 +3,7 @@
 **Primary texts:** SBLGNT for Luke and Acts, with its word index, for all reading and counting; the NA28 text and apparatus for Luke and Acts (Logos exports) wherever a reading is load-bearing; for Isaiah 32:15 and 49:6, the WLC Hebrew, Swete's Greek with Swete's apparatus, and Rahlfs 1979
 **Study text:** NASB95
 **Pulpit text:** None — no sermon in view
-**Date:** 7 December 2026 (v1.0); revised to v1.1 the same day after Logos round 1
+**Date:** 7 December 2026 (v1.0); revised the same day to v1.1, after Logos round 1, and to v1.2, adding Simeon (Luke 2:25–35) at Patrick's observation
 **Book-overview context:** Referenced from prior work. The Luke overview is Draft v0.1.0 (27 September 2026, not yet finalised). The Acts overview is v2.5, with the v2.6 tensions from the Acts 28:17–31 dig still unapplied
 **Series context:** None. This is a cross-volume study, asked for in order to test how the beginnings and endings of the Gospel and Acts work together
 
@@ -13,6 +13,7 @@
 - **Panel B — Luke 24:1–53**, the Gospel's last chapter.
 - **Panel C — Acts 1:1–11.** The extent first proposed was 1:1–8. It was widened to 1:11 so that the second account of the ascension falls inside the run.
 - **Panel D — Acts 28:16–31.** It begins at v.16 so that the arrival in Rome is included.
+- ***v1.2 —* Panel E — Luke 2:25–35**, Simeon. This panel was added after the v1.1 report, at Patrick's observation that Acts 28:28 mirrors Luke 2:30–32. It is measured against the other four on the same instruments.
 
 **The seam between B and C is a passage told twice** (Luke 24:50–53 and Acts 1:9–12). **The direction of dependence is *stated***, since Acts 1:1 names the first book, so the Synoptic Mode discipline is applied there and nowhere else. The other five pairings are echo relations, not twin tellings, and are tested by measurement instead.
 
@@ -56,10 +57,17 @@ The Greek is the SBLGNT with its critical sigla removed; brackets are the SBLGNT
 
 ## Headline Findings
 
-1. **The four panels do not form one symmetrical frame. They form two inclusios joined at a hinge.** `[T]` on every distribution; **synthetic**, and held at **moderate–high** because each constituent has been verified.
+1. **The four panels do not form one symmetrical frame. They form two inclusios joined at a hinge** — and, at v1.2, a third frame that crosses the volumes, from Simeon to Rome. `[T]` on every distribution; **synthetic**, and held at **moderate–high** because each constituent has been verified.
    - **Measured** (*The Frame Measured*, below). Of the six pairings, Luke 24 with Acts 1:1–11 is by far the strongest, and Acts 1:1–20 is the nearest stretch in the whole of Luke–Acts to Luke 24. Acts 1:1–11 with Acts 28:16–31 beats the random baseline whichever panel is replaced. Luke 24 with Acts 28 is middling, which agrees with Acts claim audit 4 (A49). **The preface shares no distinctive word with any other panel except the name Θεόφιλος ("Theophilus").**
    - **The Gospel's own frame is Luke 1–2 with Luke 24, not 1:1–4 with Luke 24.** εὐλογέω ("bless") stands in twelve verses of Luke: four in chapters 1–2 (1:42, 64; 2:28, 34), four in chapter 24 (24:30, 50, 51, 53), and only four in the twenty-one chapters between. ἐξ ὕψους ("from on high") occurs only at Luke 1:78 and 24:49. The λυτρ- ("redeem") family is Luke 1:68 and 2:38 (λύτρωσις, "redemption"), Luke 24:21 (λυτρόομαι, "to redeem") and Acts 7:35 (Moses the λυτρωτής, "redeemer"). ὀπτασία ("vision") is Luke 1:22 and 24:23, and then only Acts 26:19. νόμος Μωϋσέως ("the law of Moses") stands at Luke 2:22, Luke 24:44, Acts 13:38, 15:5 and 28:23 (all SBLGNT).
    - **Acts' own frame is 1:1–11 with 28:16–31.** διδάσκω ("teach") occurs in sixteen verses of Acts; **the first is 1:1, where Jesus "began to do and to teach", and the last is 28:31, where Paul is "teaching the things concerning the Lord Jesus"**. βασιλεία τοῦ θεοῦ ("the kingdom of God") occurs in six verses of Acts; the first is 1:3 and the last two are 28:23 and 28:31. Ἰσραήλ ("Israel") occurs in fifteen verses of Acts; **the first is 1:6, the question about the kingdom restored to Israel, and the last is 28:20, "the hope of Israel"**. Between 13:24 and 28:20 the name does not occur at all (SBLGNT).
+   - ***v1.2 — the cross-volume frame: Simeon (Luke 2:25–35) and the end of Acts.***
+     - **The measure.** Measured as a fifth panel, Simeon's oracle against Acts 28:16–31 beats the random baseline **in both directions** (0.005 / 0.043). Only Acts 1 with Acts 28 had done that before. Scanned against the whole of Luke–Acts, Simeon's vocabulary finds **Acts 28:14–28** among its four nearest stretches (z 3.1), after the adjacent Luke 2:10–24, the church's prayer in Acts 4:23–31 (which, like Simeon, addresses God as δεσπότης, "Master" — the only two uses of the word in Luke–Acts, SBLGNT) and Peter's speech in Acts 3. Simeon shares nothing distinctive with Luke 24 (0.14 / 0.13), with Acts 1, or with the preface.
+     - **The word.** The noun τὸ σωτήριον ("salvation") stands in Luke–Acts **only** at Luke 2:30 (τὸ σωτήριόν σου, "your salvation"), Luke 3:6 (Isa 40:5, τὸ σωτήριον τοῦ θεοῦ, "the salvation of God") and Acts 28:28 (*τοῦτο* τὸ σωτήριον τοῦ θεοῦ, "*this* salvation of God"). Luke's ordinary word is σωτηρία. **Acts 28:28 repeats Luke 3:6 word for word, and its "this" points back to the salvation Simeon saw** (SBLGNT, phrase search) `[T]`.
+     - **Light, nations and people.** φῶς ("light") with ἔθνος ("nation") occurs only at Luke 2:32, Acts 13:47 (Isa 49:6) and Acts 26:23. φῶς with λαός ("people") occurs only at Luke 2:32 and Acts 26:23. **Simeon's pair — light for the nations, glory for Israel — is held together again at the close.** Paul says the Christ will proclaim light "to the people and to the nations" (26:23); then "the hope of Israel" (28:20) and the salvation sent to the nations (28:28) stand in one scene `[T]`; the design is `[I]`, moderate–high.
+     - **Spoken against.** Simeon's σημεῖον ἀντιλεγόμενον ("a sign spoken against", 2:34) is answered at πανταχοῦ ἀντιλέγεται ("it is spoken against everywhere", 28:22; cf. 28:19) `[S: 28:17–31 dig, audit 4 A48]`.
+     - **Rating.** **High** on the σωτήριον data; **moderate–high** on the frame as a whole, **synthetic**.
+     - **Credit and calibration.** The link was proposed by Patrick from his reading. Its central member is noticed in the NASB95's own cross-references, and the project's Acts overview already rates the σωτήριον row high. **What v1.2 adds is the measurement**, which shows this is the strongest of the cross-volume pairings, and the correction it forces: **the Gospel's beginning *is* bound to the end of Acts — through Simeon, not through the preface.**
    - **The hinge** is the commission restated item for item (Luke 24:47–49 → Acts 1:4–8, `[S: Acts 1:1–11 dig]`) and the ascension told twice.
 
    Surfaced by: the measurement, Tool 3, Tool 10, Tool 11 Move 4.
@@ -121,6 +129,13 @@ Logos round 1, 7 December 2026. Free Precise search for five questions, the Stud
 - the Rahlfs/Swete detail at Isa 32:15;
 - the Acts inclusio set (διδάσκω, Ἰσραήλ, τὰ περὶ, παρρησία).
 
+### v1.2
+
+| Finding | Before | v1.2 | Basis |
+|---|---|---|---|
+| Simeon (Luke 2:25–35) ↔ Acts 28 | σωτήριον row at high in the Acts overview; not in this report's panels | **A third frame, crossing the volumes.** Panel E · D beats chance both ways (0.005 / 0.043); τὸ σωτήριον only Luke 2:30, 3:6 and Acts 28:28; φῶς + λαός only Luke 2:32 and Acts 26:23 | Patrick's observation; measured fresh against the corpus |
+| The Gospel's beginning and the end of Acts | "the preface shares nothing with Acts 28" | still true of the **preface**; **untrue of the Gospel's opening**, which is bound to Acts 28 through Simeon | the same measurement |
+
 **A method result.** The Study Assistant returned a nil on Luke 16:31. A free search on the same pair of references then found four treatments.
 
 ---
@@ -162,6 +177,22 @@ Logos round 1, 7 December 2026. Free Precise search for five questions, the Stud
 - **Acts 1:1–11**, against 15-verse stretches: the nearest are 1:21–2:9, then Acts 13:9–23 and Acts 10:40–11:6. Next is **Luke 21:23–37** (the cloud, the power, the Son of Man coming), and then **Acts 28:15–30** in fifth place.
 - **Acts 28:16–31**, against 15-verse stretches: the nearest are the custody and trial chapters (21:10–24; 25:7–21; 23:15–29; 26:20–27:2), then **Acts 13:35–49**, Pisidian Antioch, where the first turning to the Gentiles is made.
 - **Luke 1:1–4**, counted by its distinctive word-families. These are the preface's own words, each with its close cognates: the ἀκριβ- ("exact") family, the ἀσφαλ- ("certain") family, κατηχέω ("instruct"), κράτιστος ("most excellent"), ἀρχή ("beginning"), ἄνωθεν ("from the first"), ὑπηρέτης ("servant"), καθεξῆς ("in order"), ἐπιχειρέω ("attempt"), πρᾶγμα ("matter") with πράσσω ("do"), the διηγ- ("narrate") family, αὐτόπτης ("eyewitness"), παρακολουθέω ("follow closely"), πληροφορέω ("fulfil"), ἀνατάσσομαι ("compile"), ἐπειδήπερ ("inasmuch as"), γράφω ("write"), δοκέω ("seem") and ἐπιγινώσκω ("know") — nineteen in all. In 15-verse stretches the average is 0.97, and **Acts 25:18–26:5 holds seven**, top 0.4%. In 30-verse stretches the average is 1.78, and **Acts 25:23–26:25 holds nine**, top 0.2%. Luke 24 does not appear among the leading stretches.
+
+**Panel E, added at v1.2 — Simeon, Luke 2:25–35** (Instrument 2, same settings):
+
+| Pair | Score | Random median | Share of random stretches scoring as high (second replaced / first replaced) |
+|---|---|---|---|
+| **E · D** Simeon · Acts 28 | **72.4** | 27.4 | **0.005 / 0.043** |
+| E · B Simeon · Luke 24 | 93.0 | 73.3 | 0.14 / 0.13 |
+| E · C Simeon · Acts 1 | 26.2 | 21.1 | 0.35 / 0.70 |
+| E · A Simeon · preface | 0 | 7.9 | — |
+
+**What Simeon and Acts 28 share, rarest first:** σωτήριον ("salvation", 3 verses), ἀντιλέγω ("speak against", 7), θάνατος ("death"), ὀφθαλμός ("eye"), δέχομαι ("receive"), νόμος ("law"), ἀπολύω ("release, dismiss"), Ἰσραήλ, ῥῆμα ("word"), Χριστός, καρδία ("heart") and ἔθνος ("nation").
+
+- **ἀπολύω appears in three different senses:** Simeon "dismissed" in peace (2:29), Paul's judges wishing to "release" him (28:18), and the Jews of Rome "departing" (28:25). That is shared vocabulary, not a wordplay to preach.
+- **The eyes and the heart reach Acts 28 through the Isaiah quotation** `[S: audit 4, A48]`.
+
+**The asymmetry is itself a finding.** From Simeon's side, Acts 28 ranks among the four nearest stretches in Luke–Acts. From Acts 28's side, Simeon does not reach its top seven, which are the trial chapters. **Simeon's oracle is concentrated at the end of Acts; the end of Acts is concentrated on Paul's trials.**
 
 **Control for Instrument 3.** One danger is a stretch that is simply rich, matching any source well. So 286 random four-verse passages from Luke–Acts were each run through the same count. Acts 25:23–26:25 ranked in their top 1% **once**. Its affinity with the preface is specific to the preface.
 
@@ -224,13 +255,14 @@ Logos round 1, 7 December 2026. Free Precise search for five questions, the Stud
 |---|---|---|
 | Gospel opening | Luke 1:1–4 (preface) + 1:5–2:52 | Temple; εὐλογέω ×4; ἐξ ὕψους; λύτρωσις ×2; ὀπτασία; νόμος Μωϋσέως (2:22); συνίημι negated (2:50) |
 | A station | Luke 16:29–31 | Moses and the prophets; persuasion; rising from the dead |
+| Gospel opening, oracle (v1.2) | Luke 2:25–35 (Simeon), with 3:6 | τὸ σωτήριον; light for the nations and glory of Israel; "a sign spoken against" — **answered at the close of Acts** |
 | Gospel close | Luke 24 | Temple; εὐλογέω ×4; ἐξ ὕψους; λυτρόομαι; ὀπτασία; νόμος Μωϋσέως (24:44); συνίημι given (24:45); Moses and the prophets ×2 |
 | **Hinge** | Luke 24:44–53 ‖ Acts 1:1–12 | Commission restated; ascension told twice; the Spirit-promise split |
 | Acts opening | Acts 1:1–11 | διδάσκω (first); kingdom of God (first); Ἰσραήλ (first) |
 | The answer to the preface | Acts 25:23–26:25 | Preface vocabulary at its densest; Moses and the prophets; the suffering and rising Christ; ὀπτασία |
-| Acts close | Acts 28:16–31 | διδάσκω (last); kingdom of God (last two); Ἰσραήλ (last); Moses and the prophets; persuaded / disbelieved |
+| Acts close | Acts 28:16–31 | διδάσκω (last); kingdom of God (last two); Ἰσραήλ (last); Moses and the prophets; persuaded / disbelieved; **τοῦτο τὸ σωτήριον τοῦ θεοῦ; spoken against** (v1.2) |
 
-**The device is a double inclusio with a hinge, not a chiasm.** The proposal that Luke 1:1–4 and Acts 28 form the outer ring, with Luke 24 and Acts 1 as the inner, fails the measurement. The preface is bound to Acts 1:1 by its name and addressee and to Acts 25–26 by its vocabulary. It is not bound to Acts 28 at all (A · D score below the random median).
+**The device is a double inclusio with a hinge, not a chiasm** — crossed at v1.2 by a third frame that runs from the Gospel's opening oracle to the last scene of Acts. The proposal that Luke 1:1–4 and Acts 28 form the outer ring, with Luke 24 and Acts 1 as the inner, fails the measurement. The preface is bound to Acts 1:1 by its name and addressee and to Acts 25–26 by its vocabulary. It is not bound to Acts 28 at all (A · D score below the random median).
 
 **Internal structure of Panel B** `[T]`:
 
@@ -372,6 +404,8 @@ The two scenes of opening (24:27 with 24:32, and 24:45) are the chapter's twin c
 | ἀνίστημι + νεκρός + πάσχω ("rise", "dead", "suffer") together | Luke 24:46; Acts 17:3 only | **Acts 17:3 restates Luke 24:46**, and adds διανοίγων ("opening") |
 | Μωϋσῆς + προφήτης as the Scriptures | Luke 16:29, 31; 24:27, 44; Acts 26:22; 28:23 | Headline 3 |
 | ζάω ("live") of Jesus alive | Luke 24:5, 23; Acts 1:3; 25:19 | the resurrection told as "alive": by angels, by the narrator, and by Festus, who calls Jesus τεθνηκότος ("dead") and reports that Paul ἔφασκεν … ζῆν ("asserted to be alive") |
+| τὸ σωτήριον ("salvation") (v1.2) | Luke 2:30; 3:6; Acts 28:28 only | Simeon's "your salvation" → the Baptist's "the salvation of God" → "*this* salvation of God" |
+| φῶς with ἔθνος / λαός ("light" with "nations" / "people") (v1.2) | ἔθνος: Luke 2:32; Acts 13:47; 26:23 · λαός: Luke 2:32; Acts 26:23 | Simeon's pair restated by Paul |
 | ἐλπίζω / ἐλπίς with Ἰσραήλ ("hope", "Israel") | Luke 24:21; Acts 28:20 only | the hope of Israel at the end of each book |
 | διδάσκω, first and last in Acts | Acts 1:1; 28:31 | Acts inclusio |
 | βασιλεία τοῦ θεοῦ, first and last in Acts | Acts 1:3 … 28:23, 31 | Acts inclusio |
@@ -592,6 +626,7 @@ These are New Testament passages, so the extension asks what typology is in view
 7. **The Gospel's own frame is Luke 1–2 / 24** — Tools 3, 8 (the εὐλογέω loss) and 10. High on the data.
 8. **The Acts frame** — διδάσκω, kingdom of God, Ἰσραήλ, τὰ περὶ, and the boldness prayer granted. High on the data; moderate–high on the design.
 9. **The doublet: two faces of one event**, which D smoothed in both books — Tool 3 (Synoptic), Textual Variants. Moderate–high; the smoothing reading is Barrett's (ICC 1:68).
+10. **(v1.2) Simeon's oracle is answered at the end of Acts** — the measurement (Panel E · D, beyond chance both ways), Tool 10, Tool 11 Move 4, the 28:17–31 dig. **High** on the σωτήριον data; moderate–high, synthetic, on the frame.
 
 ---
 
@@ -608,6 +643,7 @@ These are New Testament passages, so the extension asks what typology is in view
 - **What it looks like:** Acts 28:28 preached as the end of Israel's story.
 - **Why it's wrong:** the last Ἰσραήλ in Acts is "the hope of Israel" (28:20). Some of the Jews were persuaded (28:24). καί at 28:28 is "also". And the book opened on the restoration of Israel (1:6) without any word withdrawing it.
 - **The corrective:** preach 28:24's division as Luke 16:31 come true — some persuaded, some not — and leave the hope where Paul left it, as the reason for his chain.
+- ***v1.2:*** **the frame makes the point for you.** The Gospel opened with Simeon seeing one salvation that was both light for the nations and glory for Israel (Luke 2:30–32). Acts closes with "*this* salvation of God" (28:28) beside "the hope of Israel" (28:20). The last scene holds together what the first oracle held together.
 
 ### Pitfall: setting the two ascensions against each other, or merging them into one composite
 
@@ -661,8 +697,9 @@ These are New Testament passages, so the extension asks what typology is in view
 2. **Raise the Isa 32:15 row from moderate to high**, and attach it to **Luke 1:35 and Acts 1:8 as well as 24:49** `[v1.1: NDBT 552]`. Note the Swete/Rahlfs divergence on ἐπέλθῃ and the Hebrew "upon us".
 3. **Add Luke 1:35 → Acts 1:8** (ἐπέρχομαι + πνεῦμα, only these two).
 4. **Add the εὐλογέω 4 + 4 + 4 distribution** to the temple-bookends row, and note the NASB95's "praising" at 24:53.
-5. **Restate the preface's role.** Its lexical answer is in Acts 25–26, so the overview should not present Luke 24 as the preface's verbal counterpart.
-6. **Add ψαλμός, Luke 24:44 → Acts 1:20**, under Luke's own row of cross-volume links.
+5. ***(v1.2)*** **Raise the τὸ σωτήριον row (Luke 2:30; 3:6 → Acts 28:28) to a measured cross-volume frame**, with φῶς + ἔθνος / λαός (Luke 2:32; Acts 26:23) and ἀντιλέγω (2:34; 28:19, 22) as members. The same row belongs in the Acts overview.
+6. **Restate the preface's role.** Its lexical answer is in Acts 25–26, so the overview should not present Luke 24 as the preface's verbal counterpart.
+7. **Add ψαλμός, Luke 24:44 → Acts 1:20**, under Luke's own row of cross-volume links.
 
 **Acts overview (v2.5, with v2.6 pending)** — offered, not applied.
 
@@ -677,6 +714,7 @@ These are New Testament passages, so the extension asks what typology is in view
 ## Text-First Declaration
 
 **Model:** Claude Opus 5.5, throughout.
+**v1.2:** Panel E (Luke 2:25–35) was added at the user's own observation. Its measurement was made fresh against the corpus on the same instruments and settings as v1.0. No secondary source was consulted for v1.2 beyond the project's earlier Acts runs, which are tagged `[S]`.
 **Secondary sources present in context:** the Luke overview v0.1.0, the Luke sweep, the Acts overview v2.5, the Acts 1:1–11 and 28:17–31 digs, the Acts 23:12–26:32 dig, the Saul-conversion study and Acts claim audit 4, all consulted as checking-stage material. **At v1.1, Logos round 1:** Parsons (Paideia); Marshall (TNTC); Barrett (ICC, vols 1 and 2); the *Eerdmans Commentary on the Bible*; NDBT; TDNT (abridged); EDNT; Lange (van Oosterzee); AYBD; and the lexicons named in the text. All were consulted after the text-work.
 **Tools worked before secondary sources consulted:** Confirmed, with one exception stated honestly. The prior Acts digs were opened at Phase 0.5 to avoid re-deriving their headlines, so findings that coincide with them are tagged `[S]` and not claimed as independent confirmations. Every measurement (*The Frame Measured*) and every count in this report was made fresh against the corpus.
 **Passage text:** Verified. The Greek and the NASB95 are taken from the corpus files, not from recall.
@@ -684,6 +722,6 @@ These are New Testament passages, so the extension asks what typology is in view
 **Depth floors:** Met — Tools 1, 2, 3, 7, 10 and 11 are substantial; five Headline Findings; four Pitfalls.
 **Chains verified:** 34 distributions, all checked by lemma or by accent-stripped ordered phrase search against the SBLGNT, with a positive control by construction (each query returns the verse the claim starts from). The two Isaiah wordings were checked against the WLC, Swete with Swete's apparatus, and Rahlfs 1979. Counts are SBLGNT counts unless named.
 **Apparatus findings:** 4 (Luke 24:51–53; Acts 1:2, 9, 11; Luke 24:47; Isa 32:15 in Swete). Witnesses are named for each, and none rests on a single-manuscript reading tradition.
-**Warrant counts:** [T] 36 · [I] 24 · [S] 37 (v1.0: [T] 35 · [I] 25 · [S] 28)
+**Warrant counts:** [T] 38 · [I] 25 · [S] 39 (v1.0: [T] 35 · [I] 25 · [S] 28)
 
 **Health note (v1.1).** The text-derived findings still outnumber the secondary ones. The rise in `[S]` is the round doing what a checking stage should: three headlines are now corroborated by named commentaries. Every one of them was reached from the text before the library was opened, so the agreements are earned. What the library did not supply — the measurements, the adverb pair, the γράφω–ἀσφαλ- pairing and the Acts inclusio set — is where this report adds to the literature. Those items are the first candidates for a claim audit before anything enters either overview.
