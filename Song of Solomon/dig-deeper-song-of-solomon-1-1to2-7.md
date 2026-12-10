@@ -3,11 +3,11 @@
 **Primary texts:** WLC Hebrew (the `_texts/` corpus), with its lemma index; Swete's LXX (Vaticanus) from the corpus; BHS with its apparatus, Rahlfs' Septuagint (the 1979 Logos edition), NASB95, ESV, NIV84 and the Targum of Song of Songs (CAL Aramaic text) from the Logos exports in `_texts/logos-exports/`; SBLGNT for the New Testament checks
 **Study text:** NASB95
 **Pulpit text:** ESV (Anglicised). The Logos export is Crossway's 2025 US text; check the ESV wording below against the Anglicised edition before reading it aloud (spelling only is expected to differ)
-**Date:** 3 December 2026 · **v1.1** (same day): Logos round 3 and claim audit 2 applied
+**Date:** 3 December 2026 · **v1.1** (same day): Logos round 3 and claim audit 2 applied · **v1.2** (10 December 2026): claim audits 3, 4 and 5 and Logos round 4 applied where they touch this unit — Headline 1 rewritten in place (the "brought me" frame, D6, reframed; the "bring … adjuration" pattern, D11, stated at *moderate*), and the Isa 35 entry extended — each change marked *v1.2*
 **Book-overview context:** `book-overview-song-of-solomon` v0.3.0 (Draft; Logos round 1 and claim audit 1 applied), front-loaded at Phase 0.5; the 8:5–14 dig (v1.1) read as a neighbouring report at the checking stage
 **Series context:** The second solo dig on the Song, and the first on its opening. 1:1–2:7 is a ⭐ HIGH preaching unit in the overview: the first of six movements, "Desire spoken: 'Draw me after you'". It "sets the book's method — superscription; the character question; the first refrain" `[S: overview]`
 
-Warrant tags: `[T]` derivable from the text itself · `[I]` reasonable inference from the text · `[S]` supplied by a secondary source (here, chiefly the book overview, its claim audit, and the Logos rounds). Verse numbers are English; in chapters 1–2 the Hebrew and English numbering agree. Every count is from the WLC unless another edition is named.
+Warrant tags: `[T]` derivable from the text itself · `[I]` reasonable inference from the text · `[S]` supplied by a secondary source (here, chiefly the book overview, its claim audit, and the Logos rounds) · `[S: audit 3/4/5]` a verdict of a later Song claim audit, accepted as settled · `[S: Logos 4]` a holder reported by Logos round 4. Verse numbers are English; in chapters 1–2 the Hebrew and English numbering agree. Every count is from the WLC unless another edition is named.
 
 ---
 
@@ -55,7 +55,7 @@ Warrant tags: `[T]` derivable from the text itself · `[I]` reasonable inference
 
 ## Headline Findings
 
-1. **The movement is framed by one verb: "he has brought me" (הֱבִיאַנִי).** `[T]` The form occurs in the Song only at 1:4 ("the king has brought me into his chambers") and 2:4 ("he has brought me to the house of wine"), and in the Hebrew Bible only at those two verses and Deut 9:4 and Ezek 40:2 (ordered phrase, plain and skeletal). Wine stands beside it both times (1:4, "your love more than wine"; 2:4, "the house of wine"). Inside the frame, the woman's wish of 1:2 ("may he kiss me") is answered by the embrace of 2:6. Then the movement closes with the first restraint refrain (2:7). Duguid reads the "house of wine" as wherever his kisses are enjoyed, since wine is already the image for them (TOTC, p. 94) `[S: Logos 3]`. Surfaced by: Structure, Repetition, Linking Words. *High* on the words; the frame as design `[I]`, *moderate* — *v1.1: capped, because a frame is a design claim and has not been baselined; queued (D6)*.
+1. **"Bring" leads into each restraint — and the first bringing is his.** *v1.2 — rewritten in place after claim audits 3 and 4 and Logos round 4; the v1.0 headline ("the movement is framed by 'he has brought me'") is withdrawn as a frame.* The form הֱבִיאַנִי ("he has brought me") occurs in the Song only at 1:4 ("the king has brought me into his chambers") and 2:4 ("he has brought me to the house of wine"), and in the Hebrew Bible only at those two verses and Deut 9:4 and Ezek 40:2 (ordered phrase, plain and skeletal), with wine beside it both times `[T]`. **As a frame around the unit it is chance**: the Song has thirty-eight such brackets (a rare form repeated five to forty verses apart) in its 117 verses, far more than other poetry, and this one neither opens nor closes the unit `[S: audit 3]`. **The pattern the same data belong to is wider**: every restraint adjuration is preceded within three verses by the hiphil of "bring" — 2:4 → 2:7; 3:4 → 3:5; 8:2 → 8:4 — and of the Song's 491 words only "bring", "house" and "to" stand before all three `[S: audit 4]`. Allowing for 8:1–4 as a refrain of 2:4–7, the chance is about one in a hundred `[S: audit 4]`. **Its agency**: he brings her (2:4; and 1:4 if the verb is read as a perfect); she brings him (3:4; 8:2), "to my mother's house" in Song 3:4 and 8:2 only `[T]`. The reversal rests on the Masoretic pointing: BHS proposes the imperative at 1:4 ("bring me!"), Rogerson and Deere read it as a wish `[S: Logos 4]`, and the Greek turns 2:4 into a plural imperative, "bring me in" `[S: audit 4]`. Inside the movement, the woman's wish of 1:2 ("may he kiss me") is answered by the embrace of 2:6, and the movement closes with the first restraint refrain (2:7) `[T]`. Duguid reads the "house of wine" as wherever his kisses are enjoyed, since wine is already the image for them (TOTC, p. 94) `[S: Logos 3]`. Surfaced by: Structure, Repetition, Linking Words; claim audits 3–4. *High* on the words; the bring-before-adjuration pattern *moderate* (a design claim, capped); the frame *low–moderate*; the agency reversal *moderate* at best, resting on the pointing.
 
 2. **Praise is mutual, in matched pairs — and the woman says most of it.** `[T]` "Behold, you are beautiful, my darling" (1:15, his, feminine) is answered word for word by "Behold, you are beautiful, my beloved" (1:16, hers, masculine). "Like a lily among the thorns, so is my darling among the daughters" (2:2) is answered by "Like an apple tree among the trees of the forest, so is my beloved among the sons" (2:3), in the same frame: כְּ … כֵּן … בֵּין ("like … so … among"). By the gender of the Hebrew forms, she speaks in about seventeen of the twenty-three verses after the superscription, he in four or five `[I]`. *High* on the pairs; the count `[I]`, *moderate–high*.
 
@@ -133,7 +133,7 @@ The Leningrad codex divides the movement into four paragraphs (setumot after 1:4
 
 **The shape.**
 
-- **Frame** `[T]`: "he has brought me" + wine (1:4 / 2:4); the wish for his kiss (1:2) and the embrace (2:6).
+- **Frame** `[T]`: "he has brought me" + wine (1:4 / 2:4); the wish for his kiss (1:2) and the embrace (2:6). *v1.2 — claim audit 3:* as an inclusio defining the unit the form pair is chance (*low–moderate*); its weight lies in the bring-before-adjuration pattern (2:4 → 2:7), Headline 1 `[S: audit 3; audit 4]`.
 - **Movement inward** `[I]`: from the king's chambers seen and celebrated by others (paragraph I), through the open country of flocks and shepherds (paragraph II), to adornment and perfume at the king's table (paragraph III), to the couple alone on a green couch under cedar beams (paragraph IV).
 - **Paragraph IV is the duet** `[T]`: "behold, you are beautiful" in both voices, then the matched comparisons of 2:2–3.
 - **The close** `[T]`: embrace, then restraint.
@@ -268,7 +268,7 @@ Each picks the beloved out of a crowd: she is a flower among thorns; he is a fru
 **Pulpit divergence note (ESV Anglicised).**
 
 1. **2:1.** The congregation will hear "a rose of Sharon" — and, if they know the hymn, think of Christ — though the speaker is the woman and the flower is Isaiah's crocus (Pitfall 1).
-2. **2:4.** They will hear "banqueting house", not "house of wine"; if the sermon uses the wine frame (Headline 1), supply the word.
+2. **2:4.** They will hear "banqueting house", not "house of wine"; if the sermon uses the wine image (Headline 1), supply the word.
 3. **2:6.** They will hear the embrace as fact, not wish — a defensible choice; the NASB95's "let" is equally defensible.
 4. **2:7.** The ESV's "love until it pleases" is the better pulpit reading; no correction needed.
 5. **1:5.** They will hear "very dark, but lovely". "But" is an interpretation; if the sermon addresses her self-description, read "dark, and lovely".
@@ -294,7 +294,7 @@ All counts WLC, by lemma unless a phrase is named.
 
 | Repeated item | Where | Note |
 |---|---|---|
-| **הֱבִיאַנִי ("he has brought me")** | **1:4; 2:4** | the frame; the form only there in the Song |
+| **הֱבִיאַנִי ("he has brought me")** | **1:4; 2:4** | the form only there in the Song; 2:4 leads into the first adjuration (Headline 1, *v1.2*) |
 | יַיִן ("wine") | 1:2, 4; 2:4 | |
 | אהב ("love", verb) | 1:3, 4, 7 | others' love, then hers |
 | אַהֲבָה ("love", noun) | 2:4, 5, 7 | banner, sickness, the adjured |
@@ -320,7 +320,7 @@ All counts WLC, by lemma unless a phrase is named.
 
 **Repetition planted for later in the book (Move 4):** every row of the overview's echo table for 1:2–2:7 was re-verified (Tool 2) `[T]`. Two additions from this dig:
 
-- **הֱבִיאַנִי ("he has brought me", 1:4; 2:4) is answered by her own bringing** — "until I had brought him (הֲבֵיאתִיו) to my mother's house" (3:4) and "I would bring you (אֲבִיאֲךָ)" (8:2) `[T]` for the verb. The overview pairs 1:4 with 3:4 and 8:2 on the chamber; the 2:4 half of the frame is new.
+- **הֱבִיאַנִי ("he has brought me", 1:4; 2:4) is answered by her own bringing** — "until I had brought him (הֲבֵיאתִיו) to my mother's house" (3:4) and "I would bring you (אֲבִיאֲךָ)" (8:2) `[T]` for the verb. The overview pairs 1:4 with 3:4 and 8:2 on the chamber; the 2:4 half of the frame is new. *v1.2 — claim audit 4:* the reversal is the agency clause of the bring-before-adjuration pattern (*moderate*); it rests on the Masoretic pointing of 1:4 and 2:4 `[S: audit 4]` `[S: Logos 4]`.
 - **2:3's "in his shade I delighted and sat" is the posture the book returns to only through the apple tree (8:5)** `[S: overview]`. Within this movement, 2:5 ("refresh me with apples") follows at once `[T]`.
 
 ### 11. Quotation/Allusion
@@ -396,6 +396,8 @@ All counts WLC, by lemma unless a phrase is named.
 *Verification:* חֲבַצֶּלֶת ("crocus") occurs only at Isa 35:1 and Song 2:1; crocus + Sharon within two verses only at Isa 35:1–2 and Song 2:1 `[T]`.
 
 *What it adds:* the woman calls herself the flower of the new exodus — the bloom that marks the desert's renewal when the LORD's glory is seen `[I]`. She means it modestly (a common wildflower); he answers, "like a lily among thorns" (2:2) `[I]`. The overview's row (Lebanon–Carmel–Sharon, *low*) should be **upgraded on the crocus** `[I]`. Deere identifies the flower with Isaiah's crocus and the speaker as the woman (BKC 1:1014); Hepper refers 2:1–2 to Isa 35:1–2 (Holman Illustrated Bible Dictionary, p. 1303) `[S: Logos 3]`. **Pulpit:** both English versions hide it (Tool 8).
+
+*v1.2 — claim audit 5:* **the contact continues past this unit.** The beloved's arrival at 2:8–9 is told in the next stage of the same chapter: "leap" + "deer" within three verses only at Isa 35:6 and Song 2:8–9, and crocus + leap + deer within nine verses only at Isa 35:1–6 and Song 2:1–9 (WLC). Against the whole Hebrew Bible, Isa 35 is the closest rare-word partner of Song 2:1–9; the audit rates the wording *moderate–high* and the claim that the Song follows Isaiah's order *moderate*; the Greek does not carry it `[S: audit 5]`. See the 2:8–17 dig (Tool 11).
 
 ---
 
@@ -684,7 +686,7 @@ None affects the Hebrew.
 
 **Moralism check.**
 - *The "be like X" temptation:* "Be the rose of Sharon"; "make your marriage a banner of love"; "praise your spouse like this".
-- *The gospel grounding:* the movement's love is first received — "he has brought me" (1:4; 2:4) — before it is returned `[T]`.
+- *The gospel grounding:* the movement's love is first received — "he has brought me" (2:4, and 1:4 as the Masoretic text points it) — before it is returned `[T]`. *v1.2:* if 1:4 is read as a wish (BHS; Rogerson; Deere), the ground is 2:4 alone; the point stands, on one verse `[S: Logos 4]`.
 - *Christ as hero:* he is the one who draws (John 6:44), not merely the model lover.
 
 **Confidence:** *high* on the category; *moderate–high* on Ps 45; *low–moderate* on the details.
@@ -720,7 +722,7 @@ None affects the Hebrew.
 
 ## Convergent Findings
 
-1. **"He has brought me" frames the movement (1:4; 2:4), with wine at both ends** — Structure, Repetition, Linking Words. *High* (words); *moderate–high* (frame).
+1. **"Bring" before each adjuration (2:4 → 2:7; 3:4 → 3:5; 8:2 → 8:4), and "he has brought me" with wine at 1:4 and 2:4** — Structure, Repetition, Linking Words; claim audits 3–4. *High* (words); *moderate* (the pattern, capped); the 1:4 / 2:4 frame *low–moderate* (*v1.2*).
 2. **The praise is mutual and matched (1:15–16; 2:2–3)** — Parallels, Structure, Linking Words. *High*.
 3. **"Love" moves from admired to felt to guarded (1:3–4, 7; 2:4, 5, 7)** — Repetition, Vocabulary, Tone. *Moderate–high*.
 4. **The movement is the book's exposition: almost every line is answered later** — Context, Move 4, Repetition. *High*.
@@ -776,17 +778,17 @@ None affects the Hebrew.
 7. ~~**The exodus field**~~ — *closed in v1.1:* discarded by claim audit 2 against a chance baseline.
 8. ~~**The single new contacts**~~ — *closed in v1.1:* audited (claim audit 2); ratings in Tool 11.
 9. **The setumot** — their spread in other manuscripts unchecked `[unchecked — apparatus spread]`.
-10. **The "brought me" frame as design** (Headline 1) — capped at *moderate*; queued as D6.
+10. ~~**The "brought me" frame as design**~~ — *closed in v1.2:* D6 reframed to *low–moderate* by claim audit 3; the pattern behind it (D11, bring before adjuration) confirmed at *moderate* by claim audit 4, agency clause restated after Logos round 4.
 
 ---
 
 ## Book-Overview Tensions
 
 1. **Intertextual map — Ps 45 should rise, for Song 1 only.** The overview rates Ps 45 *moderate*; the density scan for Song 1 ranks it first of 855 chapters. *v1.1 — claim audit 2:* the v1.0 claim that oil + "therefore" + companions is exclusive to Ps 45:8 was wrong — no Song verse has all three. Love + oil + "therefore" stand only at Song 1:3 and Ps 45:8, and bring + king + rejoice + be glad (by root) only at Ps 45:15–16 and Song 1:4. Recommend **moderate–high for Song 1**, *low–moderate* for the whole book, with Esth 2 named as an equal royal-bride rival.
-2. **Intertextual map — Isa 35 should be upgraded on the crocus.** The overview has Isa 35:2 as a "field" row (Lebanon–Carmel–Sharon, *low*); crocus + Sharon within two verses is exclusive to Isa 35:1–2 and Song 2:1. Recommend a single-contact row, *moderate–high* (confirmed by claim audit 2; Deere and Hepper concur), and a Pulpit Notes row (both versions hide it).
+2. **Intertextual map — Isa 35 should be upgraded on the crocus.** The overview has Isa 35:2 as a "field" row (Lebanon–Carmel–Sharon, *low*); crocus + Sharon within two verses is exclusive to Isa 35:1–2 and Song 2:1. Recommend a single-contact row, *moderate–high* (confirmed by claim audit 2; Deere and Hepper concur), and a Pulpit Notes row (both versions hide it). *v1.2 — claim audit 5:* extend the row to **Isa 35:1–6 → Song 2:1–9** (crocus, Sharon, leap, deer): *moderate–high* on the wording, *moderate* on the sequence.
 3. **Intertextual map — new rows, now audited (claim audit 2):** Jer 31:3 *moderate* (love + "therefore" + draw; the NET notes the history of the pairing with Hos 11:4); Exod 14:9, 23; 15:19 *moderate* (horse + chariot + Pharaoh; the exodus overtone itself *low–moderate*); Num 1–10 *moderate* (דֶּגֶל, "banner", only there and Song 2:4); Ps 120:5 *moderate*, with Jer 49:28–29 and Hab 3:7 (Kedar's tents and curtains); Gen 27:25–27 (with Gen 27:27 → 4:11, *moderate–high*); Gen 37:16 *low–moderate*; 1 Kgs 1:15 idiom; Prov 7:16–18 *moderate–high* (the couch, extending S7); Ps 77:20–21 → 1:8 *moderate at most*, new. **The exodus field as a pattern is discarded.**
-4. **Echo table — one row to extend.** 1:4 "brought me" → 3:4; 8:2 should add 2:4 (the same form) as the other half of an internal frame.
-5. **Structural arc — the first movement's internal shape.** The overview lists its contents; add its four Leningrad paragraphs and the "brought me" frame.
+4. **Echo table — one row to extend.** 1:4 "brought me" → 3:4; 8:2 should add 2:4 (the same form). *v1.2:* describe it as "bring" before each adjuration (2:4 → 2:7; 3:4 → 3:5; 8:2 → 8:4), *moderate*, rather than as an internal frame.
+5. **Structural arc — the first movement's internal shape.** The overview lists its contents; add its four Leningrad paragraphs. *v1.2:* not the "brought me" frame (chance, claim audit 3); the Structural Arc Map should instead carry the bring-before-adjuration pattern across the book (claim audit 4).
 6. **Pulpit Notes — rows to add:** 2:1 (crocus, not rose; speaker the woman); 2:4 ("house of wine"); 2:6 (ESV fact, NASB95 wish); 1:17 ("pine" hides the cypress). The overview's 1:5 and 2:7 rows are confirmed.
 7. **Presenting Situation — the brothers' verb.** The overview has "my mother's sons were angry with me" (1:6) `[S: overview]`; the WLC index's root is "be scorched". Worth a line: the heat pun.
 8. **Agreement.** The overview's movement row, its echo-table rows for 1:2–2:7, its ratings of Gen 3:6 (2:3), Hos 3:1 (2:5) and Prov 24:13 (2:3), its Christological trajectory, and Traps 1, 3, 5, 6 and 7 are all confirmed by this dig. *v1.1 — claim audit 2:* Prov 27:6 (1:2) is lowered to *low–moderate* and Eccl 7:1 (1:3) to *moderate*.
@@ -796,7 +798,8 @@ None affects the Hebrew.
 
 ## Text-First Declaration
 
-**Model:** Claude Opus 5.5 throughout.
+**Model:** Claude Opus 5.5 throughout (v1.0, v1.1 and the v1.2 patch).
+**v1.2:** claim audits 3, 4 and 5 and Logos round 4 applied where they touch this unit — Headline 1 rewritten in place; Convergent Finding 1, the Structure frame note, the Move 4 note, the gospel grounding, Open Question 10, Book-Overview Tensions 2, 4 and 5, and the Isa 35 entry updated. Every change is marked *v1.2* and its source tagged. No new search was needed: each verdict's counts were reproduced in the audit that reached it.
 **Secondary sources present in context:** the book overview v0.3.0; claim audit 1; the Logos rounds 1 and 2 (through the overview and the 8:5–14 dig); the 8:5–14 dig v1.1. *v1.1:* Logos round 3 (answers and assessment) and claim audit 2 were applied after the text-first work; every finding they supplied is tagged `[S: Logos 3]` or marked "claim audit 2", and the audit's decisive counts were reproduced in the corpus. No commentary was opened in this run. The Targum (CAL text, exported from Logos) was read as a witness to the history of interpretation and to the ancient versions, not as exposition.
 **Tools worked before secondary sources consulted:** the overview's four threads and echo table were read at Phase 0.5, as the skill requires. The density scan and independent candidate-finding from the passage's rare words were run before the audited candidates were re-read. Every overview-sourced or audit-sourced finding is tagged `[S]`; where this run re-verified it, the report says so.
 **Passage text:** verified — WLC from the corpus; BHS (with apparatus), Rahlfs, NASB95, ESV, NIV84 and the Targum from the Logos exports; Swete from the corpus.
@@ -804,6 +807,6 @@ None affects the Hebrew.
 **Depth floors:** met — fourteen tools substantial (Tools 6 and 13 brief with reasons); Headline Findings 5; Pitfalls 5.
 **Chains verified:** every recurrence, count and exclusivity claim in the report (more than sixty searches), each claimed reference confirmed in the WLC by lemma, or by ordered phrase (plain and skeletal) for shape claims; Swete and SBLGNT for the Greek. Positive controls passed: each exclusivity search returned the Song verse itself; the "tents of Kedar" phrase search returned only Ps 120:5, because the Song's form carries a prefix — re-run by lemma, which returned both. Two leads dropped: Gen 38:14 (Tamar's veil, other verbs) and the Esther "turns" (a homograph).
 **Apparatus findings:** 1 — the four setumot, named as Leningrad's as the WLC and BHS print them; spread unchecked.
-**Warrant counts (v1.1):** [T] 200 · [I] 70 · [S] 90 (v1.0: [T] 195 · [I] 72 · [S] 61; the rise in [S] is Logos round 3)
+**Warrant counts (v1.2, every tag in the file):** [T] 203 · [I] 69 · [S] 105 (v1.1 counted the same way: 201 · 70 · 93; as v1.1 stated them: [T] 200 · [I] 70 · [S] 90; v1.0: [T] 195 · [I] 72 · [S] 61). The rise in `[S]` is the audits' verdicts, tagged where they are applied.
 
 The report rests on the text. Its headlines are `[T]` on their data, its new findings come from the corpus, and its `[S]` findings are the overview's and the audit's, re-verified wherever they bear weight. Those new findings are the "brought me" frame, the mirrored praise, the movement of "love", the exodus-and-camp vocabulary, the oath's near-names, the Ps 45 density result and the Jer 31:3 contact.
