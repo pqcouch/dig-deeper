@@ -3,7 +3,7 @@
 **Primary texts:** WLC Hebrew (the `_texts/` corpus), with its lemma index; Swete's LXX (Vaticanus) from the corpus; BHS with its apparatus, Rahlfs' Septuagint (the 1979 Logos edition), NASB95, ESV, NIV84 and the Targum of Song of Songs (CAL Aramaic text) from the Logos exports in `_texts/logos-exports/`; SBLGNT for the New Testament checks
 **Study text:** NASB95
 **Pulpit text:** ESV (Anglicised). The Logos export is Crossway's 2025 US text; check the ESV wording below against the Anglicised edition before reading it aloud (spelling only is expected to differ)
-**Date:** 3 December 2026 · **v1.1** (same day): Logos round 3 and claim audit 2 applied · **v1.2** (10 December 2026): claim audits 3, 4 and 5 and Logos round 4 applied where they touch this unit — Headline 1 rewritten in place (the "brought me" frame, D6, reframed; the "bring … adjuration" pattern, D11, stated at *moderate*), and the Isa 35 entry extended — each change marked *v1.2*
+**Date:** 3 December 2026 · **v1.1** (same day): Logos round 3 and claim audit 2 applied · **v1.2** (10 December 2026): claim audits 3, 4 and 5 and Logos round 4 applied where they touch this unit — Headline 1 rewritten in place (the "brought me" frame, D6, reframed; the "bring … adjuration" pattern, D11, stated at *moderate*), and the Isa 35 entry extended — each change marked *v1.2* · **v1.3** (12 December 2026): Logos round 7 — the Peshitta, Hebrew Sirach 14:23 and the Targum at 8:6 — applied where it touches this unit, each change marked *v1.3 — Logos 7*; no headline changed · **v1.4** (12 December 2026): Logos round 8 applied, each change marked *v1.4*
 **Book-overview context:** `book-overview-song-of-solomon` v0.3.0 (Draft; Logos round 1 and claim audit 1 applied), front-loaded at Phase 0.5; the 8:5–14 dig (v1.1) read as a neighbouring report at the checking stage
 **Series context:** The second solo dig on the Song, and the first on its opening. 1:1–2:7 is a ⭐ HIGH preaching unit in the overview: the first of six movements, "Desire spoken: 'Draw me after you'". It "sets the book's method — superscription; the character question; the first refrain" `[S: overview]`
 
@@ -274,6 +274,14 @@ Each picks the beloved out of a crowd: she is a flower among thorns; he is a fru
 5. **1:5.** They will hear "very dark, but lovely". "But" is an interpretation; if the sermon addresses her self-description, read "dark, and lovely".
 6. **1:17.** "Pine" hides the cypress of Hos 14:9 and of the temple; supply it if needed.
 7. **Headings.** The ESV's "SHE/HE/OTHERS" agree with the gender evidence (Tool 3), but they are editorial; read aloud, they will be heard as Scripture.
+
+**Ancient versions — the Peshitta** *(v1.3 — Logos 7)*. The Peshitta is read from peshitta.eu, which names no edition. Its text agrees with BHS's citations of the Syriac at every verse checked (2:17; 7:7, 10, 13 [Heb]; 8:2, 4, 5, 13), so its readings are cited as `[S: Peshitta, peshitta.eu]`, and any reading BHS does not report is marked. Read by Claude, with BHS's apparatus as the check; *moderate* confidence on the finer points of the Syriac. The full table is in `song-logos-answers-round-7.md`. The Syriac is followed by a transliteration in square brackets, because the house font has no Syriac letters and the .odt cannot show the script.
+
+- **2:7** — ܝܳܬ ܪܶܚܡܬܳܐ [*yāt reḥmtā*] ("love", the noun with the object marker): **not "my love"**. With the Hebrew אֶת־הָאַהֲבָה ("love") and the Greek τὴν ἀγάπην, against the NASB95's "my love … until she pleases" `[S: Peshitta, peshitta.eu]`. The adjuration concerns love itself in the Hebrew, the Greek and the Syriac; the NASB95's person is not the Syriac's reading either.
+
+**The Vulgate and the Leiden Peshitta** *(v1.4 — Logos 8)*. The Clementine Vulgate was read in Logos; the Peshitta was checked against **the Leiden critical edition** (Emerton and Lane, 1979), as the Comprehensive Aramaic Lexicon prints it. The website's readings above agree with Leiden except at 3:11 (a copying error on the website) and 8:14 (a reading from the edition's lower apparatus). Latin read by Claude; the full table is in `song-logos-answers-round-8.md`.
+
+- **2:7** — *ne suscitetis, neque evigilare faciatis **dilectam**, quoadusque **ipsa** velit* ("the beloved (fem.) … until she herself wills") `[S: Vulgate]`. **The Vulgate is the one ancient version that makes "love" a person**, and it is the source of the NASB95's "my love … she". Leiden confirms the Syriac's "love" and its gazelles `[S: Peshitta, Leiden]`.
 
 ### 9. Tone and Feel
 
@@ -808,5 +816,9 @@ None affects the Hebrew.
 **Chains verified:** every recurrence, count and exclusivity claim in the report (more than sixty searches), each claimed reference confirmed in the WLC by lemma, or by ordered phrase (plain and skeletal) for shape claims; Swete and SBLGNT for the Greek. Positive controls passed: each exclusivity search returned the Song verse itself; the "tents of Kedar" phrase search returned only Ps 120:5, because the Song's form carries a prefix — re-run by lemma, which returned both. Two leads dropped: Gen 38:14 (Tamar's veil, other verbs) and the Esther "turns" (a homograph).
 **Apparatus findings:** 1 — the four setumot, named as Leningrad's as the WLC and BHS print them; spread unchecked.
 **Warrant counts (v1.2, every tag in the file):** [T] 203 · [I] 69 · [S] 105 (v1.1 counted the same way: 201 · 70 · 93; as v1.1 stated them: [T] 200 · [I] 70 · [S] 90; v1.0: [T] 195 · [I] 72 · [S] 61). The rise in `[S]` is the audits' verdicts, tagged where they are applied.
+
+**v1.4 (12 December 2026):** Logos round 8 (the Clementine Vulgate; the Leiden Peshitta via CAL) applied — 2:7. No other rating changed. **Warrant counts, v1.4** (every backticked tag in the file): `[T]` 204 · `[I]` 70 · `[S]` 111 (this line excluded).
+
+**v1.3 (12 December 2026):** Logos round 7 applied — one Peshitta reading (2:7) entered under Tool 8. No headline, rating or count changed. **Warrant counts, v1.3** (every backticked tag in the file): `[T]` 203 · `[I]` 69 · `[S]` 108 (this line excluded).
 
 The report rests on the text. Its headlines are `[T]` on their data, its new findings come from the corpus, and its `[S]` findings are the overview's and the audit's, re-verified wherever they bear weight. Those new findings are the "brought me" frame, the mirrored praise, the movement of "love", the exodus-and-camp vocabulary, the oath's near-names, the Ps 45 density result and the Jer 31:3 contact.
