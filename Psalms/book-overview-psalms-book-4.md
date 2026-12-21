@@ -10,13 +10,13 @@
 
 **Mode:** Draft (partial overview: one of the Psalter's five books)
 
-**Date:** 16 December 2026
+**Date:** 16 December 2026; revised 17 December 2026
 
-**Sweep status:** One dig, on Psalm 104 (`dig-deeper-psalm-104`, v1.2), with one Logos round and one claim audit. No digs yet on the other sixteen psalms
+**Sweep status:** One dig, on Psalm 104 (`dig-deeper-psalm-104`, v1.3), with one Logos round and two claim audits. No digs yet on the other sixteen psalms
 
 **Parent overview:** `book-overview-psalms`
 
-Warrant tags: `[T]` shown by the text · `[I]` inference · `[S]` from a secondary source or recall, not checked; `[S: audit 1]` settled by Book 4 claim audit 1. Verse numbers are English; the Hebrew number follows in brackets where it differs. "Verses" counted are verses of the WLC. No commentary was opened for the first draft; those named below come from the Psalm 104 Logos round.
+Warrant tags: `[T]` shown by the text · `[I]` inference · `[S]` from a secondary source or recall, not checked; `[S: audit 1]` and `[S: audit 2]` settled by the Book 4 claim audits. Verse numbers are English; the Hebrew number follows in brackets where it differs. "Verses" counted are verses of the WLC. No commentary was opened for the first draft; those named below come from the Psalm 104 Logos round.
 
 ## The Short Answer
 
@@ -134,9 +134,10 @@ The familiar proposal is that Book 3 ends with the failure of David's line and B
 - **Psalm 102** is one of the three psalms in Book 4 nearest to 104 in wording, with 103 and 105. On one measure it is the nearest of them. In 102:2 [102:3] the man begs God not to hide his face; in 104:29 every creature dies when he does. Psalm 102 also says heaven and earth will wear out (102:25–26 [102:26–27]).
 - **Genesis 1** can be shown by wording as well as by order for 104:19–26, where it is the nearest partner on three settings of four. Over the whole psalm it ranks only 29th of 862 chapters for rare word-pairs, because the rest of the psalm goes its own way.
 - **The Flood** may be heard at 104:6 and 9, and nowhere else in the psalm (moderate). Isaiah 54:9 supports it; Exodus 14:28 is a rival at v. 9. `[S: audit 1]`
-- **Psalm 1.** "Sinners" and "wicked" share a verse in the Psalter only at 1:1; 1:5 and 104:35. High on wording; moderate on design.
+- **After Psalm 89.** Psalm 89 casts David's throne to the ground. Psalm 104 shows a world that "will not totter" (v. 5), because the LORD holds it. This is a reading in order: the psalm does not mention David's fall. `[I]`
+- **Psalm 1.** The nouns "sinners" and "wicked" share a verse only at 1:1; 1:5 and 104:35, in the Psalter and in the whole Hebrew Bible. Moderate–high on wording; low–moderate on design. `[S: audit 2]`
 - **Psalm 51:10 [51:12].** "Create", "renew" and "spirit" share a verse only there and at 104:30. High.
-- **Psalm 145:15–16** nearly matches 104:27–28. High; direction open.
+- **Psalm 145:15–16** matches 104:27–28 almost word for word. High; direction open. The rest of Psalm 145 shows no special tie to 104. `[S: audit 2]`
 - **Job 34:14–15** is a closer partner than Genesis 3:19 for 104:29. Gathering breath, expiring and returning to dust are all there. The dig confirms this.
 
 ## Microscript
@@ -149,7 +150,7 @@ Keynotes: **the LORD reigns**; **lovingkindness and faithfulness**; **satisfy**;
 
 | Source | Where | What it does | Live | Rating |
 |-------------------|-----------------|--------------------------------------|---------|-----------------|
-| **Exod 32–34** (the calf; Moses' plea; the Name) | 90:13; 103:7–8; 106:19–23 | 90:13 וְהִנָּחֵם עַל ("and relent concerning") is found in that form only there and at Exod 32:12. 103:8 cites Exod 34:6, a formula in seven verses. 106:23 has Moses in the breach. | Yes | High at 103 and 106; moderate–high at 90:13 (rival: Deut 32:36) |
+| **Exod 32–34** (the calf; Moses' plea; the Name) | 90:13; 103:7–8; 106:19–23 | 90:13 וְהִנָּחֵם עַל ("and relent concerning") is found in that form only there and at Exod 32:12. 103:8 cites Exod 34:6, a formula in seven verses. 106:23 has Moses in the breach. At 90:13 the imperative matches Exod 32:12 exactly; Deut 32:36 shares the LORD, his servants and relenting, and its first half is repeated exactly at 135:14, in Book 5. | Yes | High at 103 and 106; moderate–high at 90:13 (rival: Deut 32:36) |
 | **Deut 32** (Song of Moses) | 90:2; 90:15; 92:15 [92:16]; 106:37 | Four links, each found in two verses only: God with birth and travail (32:18); the plurals יְמוֹת ("days") and שְׁנוֹת ("years") (32:7); rock, upright, no unrighteousness (32:4); שֵׁדִים ("demons") (32:17) | Yes | High |
 | **Isa 52:7–10** | 98:1; 98:3 | God's holy arm; "all the ends of the earth have seen the salvation of our God", nearly word for word. Each is found in two places only. Direction of borrowing is open. | Yes | High on wording |
 | **Isa 40:6–8** | 103:15 | Grass with the flower of the field; four verses in all. Mortality answered by "lovingkindness" in 103, by God's word in Isa 40. | No | Moderate–high |
@@ -230,7 +231,17 @@ The congregation will hear the ESV. These are notes to the preacher, not verdict
 3. It does not mention the Greek titles, the softness of the 106/107 seam, or David's presence in Book 4.
 4. Its status line still says that no digs have been done, though Psalms 51, 84 and 119 and the Songs of Ascents now have them.
 
-None of these has been changed in the parent file.
+Items 1, 2 and 4 were corrected in the parent on 17 December 2026 (v0.2.0), with a new microscript. Item 3 is still to be added.
+
+## What Hely Hutchinson Adds
+
+Consulted after this overview was written (*Answering the Psalmist's Perplexity*, NSBT 61, pp. 64–65, 81–84, 102–111, 165–167). Full notes: `psalm-104-hely-hutchinson-check`. `[S]`
+
+1. **He agrees** that Book 4 responds to Psalm 89, and that it goes back to Moses.
+2. **He goes further on the answer.** God's promise to Abraham (105:8–10; 106:45) cannot fail, so his promise to David cannot either. No psalm in Book 4 draws that conclusion, so Short Answer 3 keeps "in part".
+3. **He corrects a possible misreading.** Book 4 goes back to the Pentateuch, but it does not offer the covenant at Sinai as the remedy for exile. The word תּוֹרָה ("law, instruction") comes only at 94:12 and 105:45.
+4. **Psalm 101.** He sees a future David. The link with 1 Kings 9:4 is strong: "walk" and "integrity of heart" share a verse only there and at 101:2. `[T]` That this David is *future* is inferred from the psalm's place: moderate, not audited.
+5. **Psalm 102.** He sees the suffering servant of Isaiah 53. On the two roots he cites, the case is weak.
 
 ## Open Questions
 
@@ -242,11 +253,15 @@ None of these has been changed in the parent file.
 
 **Audited (claim audit 1, 16 December 2026):** 104:35 → 106:6, reduced; the Flood in Psalm 104, narrowed to vv. 6 and 9.
 
-**Waiting:** (a) Psalm 104's world turned against Egypt and Israel in 105–106; (b) 90:13 → 106:45 as a deliberate frame; (c) 102 as the voice of Psalm 89's king; (d) 104:35 and Psalm 1 as design; (e) the sanctuary colouring of 104:5; (f) 104:35 → 106:16–18; (g) Exodus 14–15 under 104:5–9 and 33; (h) Isaiah 54:8–10 and Psalm 104. None should carry weight in a sermon until it is audited.
+**Audited (claim audit 2, two blind auditors):** 104:35 and Psalm 1; 145:15–16; 90:13 and 135:14; the turn to Moses; the royal psalms and Psalm 104.
+
+**Waiting:** (a) Psalm 104's world turned against Egypt and Israel in 105–106; (b) 90:13 → 106:45 as a deliberate frame; (c) 102 as the voice of Psalm 89's king, now with Hely Hutchinson's reading of 101–102; (d) the sanctuary colouring of 104:5; (e) 104:35 → 106:16–18; (f) Exodus 14–15 under 104:5–9 and 33; (g) Isaiah 54:8–10 and Psalm 104. None should carry weight in a sermon until it is audited.
 
 ## Colophon
 
-**Version:** 0.2.0 · **Date:** 16 December 2026 · **Mode:** Draft, text-first, partial (Book 4 only)
+**Version:** 0.3.0 · **Date:** 17 December 2026 · **Mode:** Draft, text-first, partial (Book 4 only)
+
+**What changed in 0.3.0:** the place of Psalm 104 after 89; the ratings for Psalms 1 and 145; 90:13 and 135:14 in the intertextual map; the section on Hely Hutchinson; the tensions with the parent, the audit list. Sources: claim audit 2 and Hely Hutchinson.
 
 **What changed in 0.2.0:** Short Answer 5; the Qumran title and order; the notes on Genesis 1, the Flood, and Psalms 1, 51 and 145; one new row in the intertextual map; the open questions and the audit list. Sources: the Psalm 104 dig, Logos round 1 and claim audit 1.
 
@@ -262,4 +277,4 @@ None of these has been changed in the parent file.
 
 **Not done:** no commentary check outside Psalm 104; no manuscript check beyond the BHS apparatus and, for Psalm 104, the *Lexham Dead Sea Scrolls Interlinear*; 107:10–32 not read in Hebrew for this run.
 
-**Health note:** firm on wording and seams; provisional on design. Tested so far at Psalm 104 only, where the one audited design claim was reduced. The other design claims should be held as loosely.
+**Health note:** firm on wording and seams; provisional on design. Tested so far at Psalm 104 only, where the audited design claims were reduced. The other design claims should be held as loosely.

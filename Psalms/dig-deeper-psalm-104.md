@@ -6,9 +6,9 @@
 
 **Pulpit text:** ESV
 
-**Date:** 16 December 2026
+**Date:** 16 December 2026; revised 17 December 2026
 
-**Version:** 1.2. Logos round 1 (v1.1) and Book 4 claim audit 1 (v1.2) applied the same day (`psalm-104-logos-answers-round-1`). What came from it is marked `[S: author]` or `[S: Logos 1]`; what came from the audit, `[S: audit 1]`.
+**Version:** 1.3. Logos round 1 (v1.1) and Book 4 claim audit 1 (v1.2) applied the same day (`psalm-104-logos-answers-round-1`); claim audit 2 and Hely Hutchinson's reading (v1.3) the next (`psalm-104-and-the-messiah-king`; `psalm-104-hely-hutchinson-check`). What came from it is marked `[S: author]` or `[S: Logos 1]`; what came from the audits, `[S: audit 1]` and `[S: audit 2]`.
 
 **Book-overview context:** `book-overview-psalms-book-4`, Draft v0.1.0 (16 December 2026, same session and model); parent overview `book-overview-psalms`, v0.1.1
 
@@ -354,7 +354,7 @@ Mountains smoke in three verses: Exod 19:18; Ps 104:32; 144:5. "Touch" and "moun
 
 **Internal echoes (Move 4), within the Psalter.** The opening psalms were held open.
 
-- `Internal:` **v. 35 answers Psalm 1.** "Sinners" and "wicked" share a verse in only three places in the Psalter: 1:1; 1:5; 104:35. Psalm 1 says they will not stand; this psalm prays that it be so. Psalm 1 also has the planted tree, the fruit "in its season" and the waters, all of which appear here in other forms. *High on wording; moderate on design.* Estes (*NAC* 13:280) makes the same link. `[S]`
+- `Internal:` **v. 35 answers Psalm 1.** "Sinners" and "wicked" share a verse in only three places in the Psalter: 1:1; 1:5; 104:35. Psalm 1 says they will not stand; this psalm prays that it be so. Psalm 1 also has the planted tree, the fruit "in its season" and the waters, all of which appear here in other forms. As nouns they share a verse nowhere else in the Hebrew Bible. *Moderate–high on wording; low–moderate on design.* `[S: audit 2]` Psalm 37:10 is the nearest for "the wicked be no more": "still", "is not" and "wicked" share a verse only there and here. Estes (*NAC* 13:280) makes the same link with Psalm 1. `[S]`
 - `Internal:` **v. 30 answers 51:10 [51:12].** "Create", "renew" and "spirit" share a verse only in these two places in the Hebrew Bible. One asks God to do in a guilty heart what the other says he does for the world. *High.*
 - `Internal:` **v. 26 reverses 74:14**, where God crushed Leviathan's heads. *Moderate–high.*
 - `Internal: planted:` **v. 35 → 106:6**, where Israel says "we have sinned … we have behaved wickedly". The words are cognate, not identical, and 106:6 stands nearer to Solomon's prayer (1 Kgs 8:47) and Daniel 9:5. Neither root occurs in Psalm 105, so 106:6 is the Psalter's next use of either. *Order of reading: high. Deliberate echo: low–moderate.* `[S: audit 1]` Hely Hutchinson (84) moves from the sin of 104:35 to Psalms 105 and 106 together, but does not claim this word link. `[S: Logos 1]`
@@ -484,6 +484,15 @@ Category 2 only. Witnesses are from the BHS apparatus, checked in the *Lexham De
 2. **He does what the LORD does here.** He rebukes wind and sea; he feeds crowds until they are satisfied; he breathes out the Spirit. *Moderate–high as a pattern across the Gospels. The particular allusions are not certain.*
 3. **He deals with v. 35.** The psalm can only ask that sinners be gone. The gospel tells of two ways in which that prayer is answered: judgment at the last, and sinners made new. Psalm 51:10, with its three shared words, is the bridge inside the Psalter. *High on the link to Psalm 51; the conclusion is a gospel inference.* `[I]`
 4. **He entered v. 29.** The one through whom all breathe gave up his own breath and was laid in the ground. *A theological reflection, not an allusion.* `[I]`
+5. **He is the King of the Psalter's front door.** (Added in v1.3.) The sinners and the wicked of v. 35 were first met in Psalm 1, whose way of the wicked "will perish" (1:6). Psalm 2 closes by blessing all who take refuge in the LORD (2:12), who has set his Son as king (2:6–7). Hebrews 1:5 says that of Jesus. *A sound step in reading order; not shown as the editor's design.* `[I]`, `[S: audit 2]`
+
+**The royal psalms: tried and set aside.** This dig did not ask at first what the psalm adds to the Psalter's account of the Messiah-King. When the question was put, the direct links failed. `[S: audit 2]`
+
+- *Verse 35 and the king's vow (101:8):* common words, different phrases.
+- *The "splendor and majesty" of v. 1 as the king's robe:* God laid it on the king (21:5). It is God's first.
+- *The royal psalms as a group:* no closer to this psalm than the hymns are.
+
+Psalm 104 says nothing of a human king. Its contribution is to show, after the fall of David's throne in Psalm 89, a world still held secure by the LORD, with one prayer unanswered. `[I]` Hely Hutchinson (81–84, 166) reads it in much the same way: the stability of creation is assured, and sin is still to be dealt with. `[S]`
 
 **Moralism check.** The temptation is "be more grateful" or "look after the planet". Both may follow. Neither is the psalm's ground. The ground is the God who gives, and for sinners that means the God who gives his Son.
 
@@ -598,7 +607,9 @@ Someone in the room will have buried a person lately. The verse says that death 
 
 6. **Book 4 overview, Short Answer 5.** "The sinners of 104:35 reappear in 106:6" should be reworded as the order of reading, not an echo (audit 1).
 
-**Claim-audit candidates remaining:** v. 35 ↔ Psalm 1 as design; the sanctuary colouring of v. 5; and the three raised by audit 1.
+Items 1–4 and 6 were taken into the Book 4 overview (v0.2.0 and v0.3.0).
+
+**Claim-audit candidates remaining:** the sanctuary colouring of v. 5, and the three raised by audit 1. The link between v. 35 and Psalm 1 was settled by audit 2.
 
 ---
 
@@ -622,6 +633,6 @@ Someone in the room will have buried a person lately. The verse says that death 
 
 **Apparatus findings:** six, from BHS, with the Qumran readings at vv. 1, 29 and 35 checked in the *Lexham Dead Sea Scrolls Interlinear*. None relied on for a headline. v1.0 overlooked "your spirit" at v. 29, which BHS records.
 
-**Warrant counts:** [T] 36 · [I] 10 · [S] 19, counted in the body. Tables carry confidence ratings instead.
+**Warrant counts:** [T] 36 · [I] 12 · [S] 23, counted in the body. Tables carry confidence ratings instead.
 
-*Health note: strong on wording and structure. The Flood allusion and the link from v. 35 to 106:6 have been audited and both were reduced. The audit was run by the same model, so it was not blind. Most commentary views are known from the Study Assistant's summaries; only Hely Hutchinson (82, 84) was read on the page.*
+*Health note: strong on wording and structure. The Flood allusion and the link from v. 35 to 106:6 have been audited and both were reduced. Audit 1 was run by the same model, so it was not blind; audit 2 used two blind auditors. Most commentary views are known from the Study Assistant's summaries; only Hely Hutchinson was read on the page.*
