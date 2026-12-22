@@ -10,7 +10,7 @@
 **Pulpit text:** ESV (declared for this engagement). The export in the corpus is Crossway's 2025 US text, without footnotes, so check the wording below against the ESV Anglicised in the pew.
 **Date:** 21 December 2026
 **Book-overview context:** In conversation. Book overview v0.3.0; sweep v1.1 (Unit 4); claim audits 1–3; the solo digs on 1:1–10, 2:1–12 and 2:13–16. All were read at the checking stage except the overview, whose four threads were extracted first.
-**Version:** 1.0
+**Version:** 1.1 (claim audit 4 applied; see "What Changed in v1.1")
 
 **Series context:** the fourth unit of the series, rated Standard in the overview. Audit 2 advised that if it is raised to ⭐, the case should rest on the ring from 3:13 to 5:23 and on the Zech 14:5 contact `[S: audit 2]`. This dig adds a third ground: 3:13 closes the whole first half of the letter (Headline 1).
 

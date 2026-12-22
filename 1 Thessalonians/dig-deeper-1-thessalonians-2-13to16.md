@@ -10,7 +10,7 @@
 **Pulpit text:** ESV (declared for this engagement). The export in the corpus is Crossway's 2025 US text, without footnotes, so check the wording below against the ESV Anglicised in the pew.
 **Date:** 21 December 2026
 **Book-overview context:** In conversation. Book overview v0.3.0; sweep v1.1 (Unit 3); claim audits 1–3; the solo digs on 1:1–10 and 2:1–12. All were read at the checking stage except the overview, whose four threads were extracted first.
-**Version:** 1.0
+**Version:** 1.1 (claim audit 4 applied; see "What Changed in v1.1")
 
 **Series context:** the third unit of the series, rated ⭐ HIGH. The sweep calls it "pastorally the most dangerous passage in the letter" and asks the solo dig to settle ἔφθασεν … εἰς τέλος ("has come … to the utmost").
 
