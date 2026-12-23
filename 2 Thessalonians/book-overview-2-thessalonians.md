@@ -19,7 +19,7 @@
 
 **Sweep status:** complete. All seven units have solo digs. Joint claim audit 1 with the first letter; 2 Thessalonians claim audits 1 and 2; Logos rounds 1 and 2 on the digs; macro-synthesis v1.0, with claim audit 3
 
-**Version:** 1.1
+**Version:** 1.1.1 (23 December 2026: one Pulpit Note corrected, at 3:1)
 
 Warrant tags: `[T]` the text states or shows it; `[I]` a reasonable inference from the text; `[S]` supplied by a secondary source, tradition or general scholarship, held provisionally. `[S: dig]` marks a point taken from a solo dig; `[S: joint audit]`, a ruling of the audit on both letters (4 December 2026); `[S: audit 1]`, `[S: audit 2]` and `[S: audit 3]`, rulings of the three audits on this letter's digs and synthesis (22 December 2026); `[S: Logos 1]` and `[S: Logos 2]`, the two library rounds on the digs. A plain `[S]` is general scholarship or the joint Logos round, and was not checked on the page. *(v1.0)* marks what the Finalise pass changed or added; *(v1.1)*, what the macro-synthesis and its audit changed.
 
@@ -587,7 +587,7 @@ Readings are from the NA28 and its apparatus. Where a witness matters in a sermo
 | 2:9 *(v1.0)* | NASB95 "false" with "wonders" only; ESV with both nouns | "Of a lie" most likely covers all three nouns (moderate) |
 | 2:13 *(v1.0)* | ESV "belief in the truth" | πίστις, the word translated "faith" at 1:3 and 3:2 |
 | 2:17 and 3:3 *(v1.0)* | ESV "establish" twice; NASB95 "strengthen" twice | The same verb, so wish and promise can be heard in either |
-| 3:1 *(v1.0)* | ESV "speed ahead and be honored" | "Run and be *glorified*": the word of 1:12 for the Lord's name |
+| 3:1 *(v1.0; corrected, v1.1.1)* | ESV "speed ahead and be honored" | "Run and be *glorified*": δοξάζω ("glorify"), a close relative of the word used of the Lord's name at 1:12 (ἐνδοξάζομαι, "be glorified in"), and not the same word |
 | 3:3 *(v1.0)* | ESV "against the evil one" | "From", as at 3:2: from evil men … from the evil one |
 | 3:11 *(v1.0)* | ESV "not busy at work, but busybodies" | An advantage: it keeps the Greek wordplay |
 | 3:14 *(v1.0)* | ESV "have nothing to do with him" | Too strong beside "warn him as a brother". "Do not mix with him" is nearer |

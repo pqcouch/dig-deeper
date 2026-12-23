@@ -470,7 +470,7 @@ All readings from the NA28 apparatus as exported.
 
 | Field | Content |
 |---|---|
-| **What they felt** | Some lived in disorder at others' cost (3:11) `[T]`; others were in danger of growing weary (3:13) `[T]` |
+| **What they felt** | Some lived in disorder at others' cost (3:11) `[T]`; others are told not to grow weary (3:13) `[T]`; that they were in danger of it is `[I]` *(corrected, v1.1.1)* |
 | **Candidate FCF (shared concern)** | We put ourselves first. Some of us let others carry us; the rest of us grow tired of carrying, and either look away or turn hard |
 | **Shared / differs** | *Shared:* self-interest, weariness, dislike of confrontation. *Differs:* the form that dependence takes in our society |
 | **Confidence** | Anchored for both groups |
@@ -663,7 +663,8 @@ None of these overturns the overview. They are for the Finalise worklist.
 
 ## Colophon
 
-- **Version:** 1.1 · **Date:** 22 December 2026 · **Mode:** Fresh Exegesis, solo dig.
+- **Version:** 1.1.1 · **Date:** 22 December 2026, corrected 23 December · **Mode:** Fresh Exegesis, solo dig.
+- **Changed in v1.1.1:** one tag, in the Fallen Condition Focus: the danger of growing weary (3:13) is inference. Found by the framework review of the 3:6–18 sermon plan.
 - **Changed in v1.1:** ratings and notes brought into line with 2 Thessalonians claim audit 2 and Logos round 2, both of 22 December 2026. No headline changed. Below, claims stand as they were first raised.
 - **Files:** `dig-deeper-2-thessalonians-3-6to15.md` (canonical), `.odt`, `.html`, in `2 Thessalonians/`.
 - **New claims raised for the claim-audit queue:**

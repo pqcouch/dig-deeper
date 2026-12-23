@@ -15,7 +15,7 @@
 
 **Book-overview context:** In conversation. `1 Thessalonians/book-overview-1-thessalonians.md` v0.3.0; the whole-book sweep v1.1 (Unit 1); claim audit 2 (19 December 2026).
 
-**Version:** 1.1, with claim audit 3 applied: Headlines 2 and 3 revised in place, and "What Changed in v1.1" added.
+**Version:** 1.1.1 (23 December 2026: one correction, the SBLGNT's punctuation at 1:6). 1.1, with claim audit 3 applied: Headlines 2 and 3 revised in place, and "What Changed in v1.1" added.
 
 **Series context:** the first sermon of a planned series on 1 Thessalonians. The overview rates this unit ⭐ HIGH and puts it first in the order of digs.
 
@@ -403,7 +403,7 @@ The passage stands after the resurrection ("whom he raised from the dead", 1:10)
 - **Perfects in 1:8** (ἐξήχηται, ἐξελήλυθεν): the action is complete and its effect continues `[T]`. *High.*
 - **Two infinitives of purpose after ἐπεστρέψατε ("you turned")** (1:9–10). The turn was for serving and for waiting `[T]`. *High.*
 - **The article with a participle at 1:10** (τὸν ῥυόμενον, "the one rescuing"): a description close to a title. The present tense is not only "now" but characteristic `[I]`. *Moderate–high.*
-- **NA28's capital at 1:6** (Καί, "And") makes 1:6 a new sentence. SBLGNT punctuates likewise `[T]`.
+- **NA28's capital at 1:6** (Καί, "And") makes 1:6 a new sentence. *(Corrected, v1.1.1:)* the SBLGNT does not. It has a raised dot after 1:5 and a small καὶ ("and") at 1:6 `[T]`, which slightly favours reading 1:6 with 1:5 as joint evidence `[I]`.
 
 **Wordplay and sound**
 
@@ -649,7 +649,7 @@ No commentary was opened.
 
 ## Colophon
 
-- **Version:** 1.0 · **Date:** 19 December 2026 · **Model:** Opus 5.5.
+- **Version:** 1.1.1 (23 December 2026; first issued as 1.0) · **Date:** 19 December 2026 · **Model:** Opus 5.5.
 - **Files:** `1 Thessalonians/dig-deeper-1-thessalonians-1-1to10.{md,odt,html}`.
 - **Claim-audit candidates raised** (queued in the project's Thessalonians queue):
   - Isa 44:2 LXX at 1:4 (moderate);

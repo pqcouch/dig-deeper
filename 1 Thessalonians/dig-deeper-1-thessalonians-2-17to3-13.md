@@ -10,7 +10,7 @@
 **Pulpit text:** ESV (declared for this engagement). The export in the corpus is Crossway's 2025 US text, without footnotes, so check the wording below against the ESV Anglicised in the pew.
 **Date:** 21 December 2026
 **Book-overview context:** In conversation. Book overview v0.3.0; sweep v1.1 (Unit 4); claim audits 1–3; the solo digs on 1:1–10, 2:1–12 and 2:13–16. All were read at the checking stage except the overview, whose four threads were extracted first.
-**Version:** 1.1 (claim audit 4 applied; see "What Changed in v1.1")
+**Version:** 1.1.1 (23 December 2026: one count corrected in Headline 2). 1.1 (claim audit 4 applied; see "What Changed in v1.1")
 
 **Series context:** the fourth unit of the series, rated Standard in the overview. Audit 2 advised that if it is raised to ⭐, the case should rest on the ring from 3:13 to 5:23 and on the Zech 14:5 contact `[S: audit 2]`. This dig adds a third ground: 3:13 closes the whole first half of the letter (Headline 1).
 
@@ -66,7 +66,7 @@ The exegetically strongest claims, each reached across several tools:
 
    The preacher can let the absence of the apostles be framed by the presence of God. Before the face they long to see stands the face before whom both they and the church will stand.
 
-2. **The subject of chapter 3 is the readers' faith: what was feared for it, what was reported of it, and what it still lacks.** — Surfaced by: Tool 10, Tool 7, Tool 1, Tool 16. πίστις ("faith") stands eight times in the letter, five of them in 3:2–10 (SBLGNT) `[T]`. Timothy was sent to strengthen their faith (3:2) and to learn about it (3:5). He brought good news of it (3:6), the writers were comforted through it (3:7), and they pray to complete what is lacking in it (3:10) `[T]`. Timothy's news is told with εὐαγγελίζω ("bring good news, preach the gospel"). In Paul's nineteen uses of the verb (SBLGNT), this is the only one whose object is not the gospel or its content (Christ, peace, good things, "the faith" as message). Here the "good news" is the converts' faith and love `[T]`. What is "lacking" is placed in their *faith*, not their hope (3:10) `[T]`, which confirms audit 1's reframing of the overview's hope proposal `[S: audit 1]`.
+2. **The subject of chapter 3 is the readers' faith: what was feared for it, what was reported of it, and what it still lacks.** — Surfaced by: Tool 10, Tool 7, Tool 1, Tool 16. πίστις ("faith") stands eight times in the letter, five of them in 3:2–10 (SBLGNT) `[T]`. Timothy was sent to strengthen their faith (3:2) and to learn about it (3:5). He brought good news of it (3:6), the writers were comforted through it (3:7), and they pray to complete what is lacking in it (3:10) `[T]`. Timothy's news is told with εὐαγγελίζω ("bring good news, preach the gospel"). In the nineteen verses where Paul's letters use the verb (twenty-one occurrences, SBLGNT; *corrected, v1.1.1*), this is the only one whose object is not the gospel or its content (Christ, peace, good things, "the faith" as message). Here the "good news" is the converts' faith and love `[T]`. What is "lacking" is placed in their *faith*, not their hope (3:10) `[T]`, which confirms audit 1's reframing of the overview's hope proposal `[S: audit 1]`.
 
 3. **What the apostles could not do, they ask God and the Lord Jesus to do.** — Surfaced by: Tool 3, Tool 7, Original Languages, Christological Reading. Satan "cut in on" the road (ἐνέκοψεν, 2:18). The prayer is that God and the Lord Jesus κατευθύναι ("make straight, direct") the road to them (3:11) `[T]`. Timothy was sent εἰς τὸ στηρίξαι ὑμᾶς ("to strengthen you", 3:2); the Lord is asked εἰς τὸ στηρίξαι ὑμῶν τὰς καρδίας ("to strengthen your hearts", 3:13). These are the only two uses of στηρίζω in the letter (SBLGNT) `[T]` `[S: sweep agrees]`. The optative κατευθύναι ("may he direct") is singular, with "our God and Father himself and our Lord Jesus" as its subject `[T]`. The apostles' failure and their envoy's limits both end in prayer to the one God, Father and Lord together `[I]`, high.
 
@@ -757,7 +757,7 @@ Claim audit 4 (`dig-deeper-1-thessalonians-claim-audit-4.md`, 21 December 2026) 
 
 ## Colophon
 
-- **Version:** 1.1 (claim audit 4, 21 December 2026; v1.0 in `_backup/1-Thessalonians-digs-v1.0-2026-12-21/`) · **Date:** 21 December 2026 · **Mode:** Fresh Exegesis, solo dig.
+- **Version:** 1.1.1 (one count corrected, 23 December 2026). 1.1 (claim audit 4, 21 December 2026; v1.0 in `_backup/1-Thessalonians-digs-v1.0-2026-12-21/`) · **Date:** 21 December 2026 · **Mode:** Fresh Exegesis, solo dig.
 - **Files:** `dig-deeper-1-thessalonians-2-17to3-13.md` (canonical), `.odt`, `.html`.
 - **Warrant counts:** [T] 169 · [I] 66 · [S] 58 (tag counts, less those in the key)
 - **New claims raised for the claim-audit queue:**

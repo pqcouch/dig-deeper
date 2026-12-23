@@ -10,7 +10,7 @@
 **Pulpit text:** ESV (declared for this engagement). The export in the corpus is Crossway's 2025 US text, without footnotes, so check the wording below against the ESV Anglicised in the pew.
 **Date:** 21 December 2026
 **Book-overview context:** In conversation. Book overview v0.3.0; sweep v1.1 (Unit 3); claim audits 1–3; the solo digs on 1:1–10 and 2:1–12. All were read at the checking stage except the overview, whose four threads were extracted first.
-**Version:** 1.1 (claim audit 4 applied; see "What Changed in v1.1")
+**Version:** 1.2 (Headline 2 corrected, 23 December 2026; see "What Changed in v1.2". Claim audit 4 applied in v1.1)
 
 **Series context:** the third unit of the series, rated ⭐ HIGH. The sweep calls it "pastorally the most dangerous passage in the letter" and asks the solo dig to settle ἔφθασεν … εἰς τέλος ("has come … to the utmost").
 
@@ -42,7 +42,7 @@ The exegetically strongest claims, each reached across several tools:
 
 1. **2:13–16 is the thanksgiving of 1:2–10 said a second time, under opposition, and it closes the movement that 2:1 opened.** — Surfaced by: Tool 2, Tool 3, Tool 10, Tool 11 (Move 4). The opening repeats 1:2 almost word for word: εὐχαριστοῦμεν τῷ θεῷ … ἀδιαλείπτως ("we thank God … constantly"). ἀδιαλείπτως stands four times in the New Testament, three of them in this letter (1:2; 2:13; 5:17) (SBLGNT) `[T]`. Then it takes up 1:6 point by point: δέχομαι ("receive, welcome"), only at 1:6 and 2:13 in the letter; μιμηταί … ἐγενήθητε ("you became imitators"), at 1:6 and 2:14; affliction (θλῖψις, 1:6) becomes suffering (πάσχω, 2:14); the wrath "coming" (1:10) becomes the wrath that "has come" (2:16) `[T]`. The movement that began at 2:1 also ends here. The aorist infinitive λαλῆσαι ("to speak") stands in the letter only at 2:2 ("to speak to you the gospel of God amid much opposition") and 2:16 ("hindering us from speaking to the Gentiles"). Pleasing God (ἀρέσκω, "please") moves from the messengers (2:4) to the opponents (2:15). The messengers' suffering beforehand (προπάσχω, "suffer beforehand", only 2:2 in the NT) becomes the readers' suffering (πάσχω, "suffer", only 2:14 in the letter) (SBLGNT) `[T]`. The preacher who cuts 2:13–16 loose from 1:6–10 and 2:1–4 loses the point of it: the gospel that came "in much affliction" (1:6) has met the opposition it met at Philippi (2:2), and it is still working `[I]`, high.
 
-2. **The proof that the word is God's is that it is at work, and the proof that it is at work is that the readers suffer as the churches of God in Judaea did.** — Surfaced by: Tool 4, Tool 7, Original Languages, Tool 1. The γάρ ("for") of 2:14 grounds the last clause of 2:13: the word ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν ("is at work in you who believe") `[T]`. What the γάρ offers as evidence is not their joy, nor their growth, but μιμηταὶ ἐγενήθητε … ὅτι τὰ αὐτὰ ἐπάθετε ("you became imitators … because you suffered the same things") `[T]`. Imitation here is not copying. It is sharing what happened to the churches of Judaea `[I]`, high. The middle voice of ἐνεργεῖται favours "the word" over "God" as its subject: in Paul a personal agent (God, the Spirit) takes the active forms of ἐνεργέω ("to be at work, to work"), and the middle is used of things such as faith, power, death and comfort (SBLGNT, all 19 NT verses read) `[T]` for the pattern, `[I]` for this verse, moderate–high.
+2. **The word they welcomed truly is God's word, and it is also at work in them; and the evidence that it is at work is that they suffered as the churches of God in Judaea did.** *(v1.2: v1.0–1.1 called the working "the proof that the word is God's". The text does not. ὃς καὶ ἐνεργεῖται ("which is* also *at work") adds a second statement to ἀληθῶς ("truly") `[T]`. That the working confirms the word's origin is a reasonable reflection `[I]`, but Paul does not argue it here.)* — Surfaced by: Tool 4, Tool 7, Original Languages, Tool 1. The γάρ ("for") of 2:14 grounds the last clause of 2:13: the word ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν ("is at work in you who believe") `[T]`. What the γάρ offers as evidence is not their joy, nor their growth, but μιμηταὶ ἐγενήθητε … ὅτι τὰ αὐτὰ ἐπάθετε ("you became imitators … because you suffered the same things") `[T]`. Imitation here is not copying. It is sharing what happened to the churches of Judaea `[I]`, high. The middle voice of ἐνεργεῖται favours "the word" over "God" as its subject: in Paul a personal agent (God, the Spirit) takes the active forms of ἐνεργέω ("to be at work, to work"), and the middle is used of things such as faith, power, death and comfort (SBLGNT, all 19 NT verses read) `[T]` for the pattern, `[I]` for this verse, moderate–high.
 
 3. **The charge in 2:15–16 is built of acts, and the act that carries it is hindering the gospel to the Gentiles.** — Surfaced by: Tool 4, Tool 3, Tool 10, Original Languages. Four participles and one adjective run under a single article τῶν ("who"): two aorists of past acts (ἀποκτεινάντων, "killed"; ἐκδιωξάντων, "drove out"), then two presents and an adjective of present stance (μὴ ἀρεσκόντων, "not pleasing"; ἐναντίων, "hostile"; κωλυόντων, "hindering") `[T]`. Every member is joined by καί ("and") until κωλυόντων, which stands without one `[T]`. That asyndeton most naturally makes the hindering the explanation of the hostility: they are against all people *in that* they stop the Gentiles hearing how to be saved `[I]`, moderate–high. The purpose-or-result clause εἰς τὸ ἀναπληρῶσαι ("so as to fill up") and the verdict follow the hindering, not the earlier items `[T]`. The sweep reached the same conclusion `[S: sweep]`; it was reached here from the asyndeton before the sweep was opened.
 
@@ -63,7 +63,7 @@ The exegetically strongest claims, each reached across several tools:
 
 The description of the persecutors (2:15–16) is not a digression. It names what opposing the word is: not pleasing God, and keeping the nations from salvation. The verdict (2:16c) assures the sufferers that the opposition stands under God's wrath, the same wrath from which Jesus rescues them (1:10; 5:9) `[I]`, high.
 
-So the passage's contribution to the book's purpose is assurance under persecution: **"your faith is real; the proof is that God's word is working in you; and the suffering that came with it is the company of Jesus and his prophets, not the sign that you were deceived"** `[I]`.
+So the passage's contribution to the book's purpose is assurance under persecution: **"what you believed is truly God's word, and it is working in you; and the suffering that came with it is the company of Jesus and his prophets, not the sign that you were deceived"** `[I]`.
 
 ### 2. Context
 
@@ -402,7 +402,7 @@ Mostly **N/A**: the passage has no narrative characters to imitate. One labellin
 
 **Stage 2.**
 
-- **Worldview.** Preaching that carries the apostolic gospel is God's word in human mouths, and it is known by what it does in those who believe `[T]`/`[I]`. Opposition to it is not evidence that it has failed. In this letter it is one of the marks of its arrival (1:6; 2:2; 2:14) `[T]`.
+- **Worldview.** Preaching that carries the apostolic gospel is God's word in human mouths, and it is also at work in those who believe `[T]`/`[I]`. Opposition to it is not evidence that it has failed. In this letter it is one of the marks of its arrival (1:6; 2:2; 2:14) `[T]`.
 - **Stop:** reading suffering for the faith as God's absence; resenting or cursing opponents (5:15); hindering the gospel from reaching outsiders by our own exclusiveness or neglect `[I]`.
 - **Start:** thanking God for his word's work in others, as the writers do (2:13; 5:18); hearing preaching as more than human opinion; standing with persecuted churches elsewhere ("the churches of God" in the plural) `[I]`.
 - **Motivation.** Not "be brave like the Thessalonians", but: God's word is at work in you; the Lord himself was killed and raised (1:10); and the wrath that has reached the opponents is the wrath from which Jesus rescues you (1:10; 5:9) `[T]`.
@@ -411,7 +411,7 @@ Mostly **N/A**: the passage has no narrative characters to imitate. One labellin
 - *For me:* do I hear sermons as the word of God or as the word of men? Do I thank God when I see his word working in someone?
 - *For a Christian friend:* the believer whose faith has cost them family or work: their suffering is fellowship with the churches of God, not a sign they were mistaken.
 - *For the church:* the plural "churches of God": solidarity with persecuted believers today. And a warning: a church can "not please God" by keeping the gospel from outsiders.
-- *For an unbeliever:* the gospel claims to be God's word, not ours, and says that it can be known by what it does. It also says that opposing it is opposing God, and that God's wrath is real (1:10).
+- *For an unbeliever:* the gospel claims to be God's word, not ours, and says that it is at work in those who believe it. It also says that opposing it is opposing God, and that God's wrath is real (1:10).
 
 **Prayer.** Thanks that God's word is at work in those who believe; prayer for persecuted churches; prayer for opponents, that they may be saved (2:16, "that they may be saved", is the messengers' aim even for the nations their opponents tried to keep from hearing).
 
@@ -491,7 +491,7 @@ The NA28 apparatus for 2:13–16 has five units `[T]`:
 **What they brought.** A world in which troubles meant the gods' displeasure. They had turned from those gods (1:9); the pressure of their families and city would have said that the troubles proved it was a mistake `[I]`.
 
 **Surprises, shocks, comforts, disturbances.**
-- **Surprising:** that the proof of God's word is its working in them, and that its working is seen in suffering (2:13–14).
+- **Surprising:** that God's word is at work in them, and that its working is seen in suffering (2:13–14).
 - **Comforting:** that they are not alone. The churches of God in Judaea had gone through the same, and so had the Lord, the prophets and the apostles (2:14–15).
 - **Shocking:** that the Lord Jesus himself was killed (2:15). The readers' Lord was a man who had been executed, and the letter puts it first in the list.
 - **Disturbing:** the severity of the verdict (2:16c). Gentile converts were told that people who hinder the gospel stand under wrath; the same could apply to their own countrymen.
@@ -583,7 +583,7 @@ The NA28 apparatus for 2:13–16 has five units `[T]`:
 
 - **Category:** doctrinal (weaponised in two directions).
 - **The difficulty:** the verse is cited both for the authority of Scripture and as a licence for preachers.
-- **What honest exegesis surfaces:** here "the word of God" is the apostolic gospel, preached and heard (λόγος ἀκοῆς) `[T]`. Its authority is that it is God's, not the messengers', and it is known by its working `[T]`/`[I]`. The verse grounds the authority of the apostolic message, which the church now has in written form; it does not grant every preacher's words that status `[I]`.
+- **What honest exegesis surfaces:** here "the word of God" is the apostolic gospel, preached and heard (λόγος ἀκοῆς) `[T]`. Its authority is that it is God's, not the messengers', and it is also at work in believers `[T]`. The verse grounds the authority of the apostolic message, which the church now has in written form; it does not grant every preacher's words that status `[I]`.
 - **Suggested handling:** acknowledge both points briefly.
 
 **Pastoral note.** The congregation may include Jewish hearers or people with Jewish family; Herne Bay and Thanet are not exempt from the rising antisemitism of recent years `[I]`. One clear sentence disowning the misuse of this text is worth more than a paragraph of qualification.
@@ -628,13 +628,13 @@ The NA28 apparatus for 2:13–16 has five units `[T]`:
 ### Pitfall: suffering as the test of real faith
 
 - **What it looks like:** "If you aren't being persecuted, you aren't a real Christian."
-- **Why it's wrong:** 2:14 explains the Thessalonians' suffering; it does not make suffering a condition. The proof in 2:13 is the word's working; the suffering is how its working showed in their case.
+- **Why it's wrong:** 2:14 explains the Thessalonians' suffering; it does not make suffering a condition. In 2:14 the suffering is evidence that the word was at work in *them*; Paul does not make it a test for others.
 - **The corrective:** Comfort the suffering; do not invent suffering for the comfortable. Point the comfortable to the persecuted churches of God elsewhere.
 
 ### Pitfall: 2:13 as a proof text, cut from its sentence
 
 - **What it looks like:** "Paul says the Bible is the word of God" — then a lecture on inerrancy.
-- **Why it's wrong:** The verse speaks of the preached gospel heard from the apostles, and its point is that the word is known by its work in believers.
+- **Why it's wrong:** The verse speaks of the preached gospel heard from the apostles, and its point is thanks that they welcomed it as God's word, and that it is at work in believers.
 - **The corrective:** Keep 2:13 inside its thanksgiving. The doctrine is there, but in the form of thanks for its effect.
 
 ---
@@ -665,6 +665,20 @@ The NA28 apparatus for 2:13–16 has five units `[T]`:
 6. **Early↔Late Echo Table.** Add: 1:1 ↔ 2:14 (ἐκκλησία only twice; two churches described alike), high; 2:2 ↔ 2:16 (λαλῆσαι only twice), high; 2:15–16 ↔ 5:15 (πάντοτε, διώκω, "all"), moderate as design.
 7. **Structural Arc Map.** Confirmed and sharpened: 2:1–16 is one movement, with a verbal frame (2:2, 4 ↔ 2:15–16).
 8. **Difficulties to Flag.** The first line on 2:16 should add the time question (past, proleptic, "arrived") beside the meaning of εἰς τέλος.
+
+---
+
+## What Changed in v1.2
+
+The Proclamation Trust review of the sermon plan on this passage (`point-purpose-1-thessalonians-2-13to16-framework-review.md`, 23 December 2026) challenged Headline 2, and Patrick accepted the correction.
+
+| Item | v1.1 | v1.2 |
+|---|---|---|
+| Headline 2 | "The proof that the word is God's is that it is at work" | The word truly is God's (ἀληθῶς, "truly"), and it is *also* at work (καί, "also"). The working is a second statement, not the proof of the first `[T]` for the words; `[I]` for the argument, high |
+| What γάρ ("for", 2:14) supports | that the word is at work | unchanged |
+| Conformed in the body | — | the purpose summary, So What (two places), Original Audience Reception, the note on "the word of God" at 2:13, and two Preaching Pitfalls |
+
+The ESV's "which is at work" drops καί ("also"), so its readers will not see the point without help.
 
 ---
 
@@ -702,6 +716,6 @@ Claim audit 4 (`dig-deeper-1-thessalonians-claim-audit-4.md`, 21 December 2026) 
 
 ## Colophon
 
-- **Version:** 1.1 (claim audit 4, 21 December 2026; v1.0 in `_backup/1-Thessalonians-digs-v1.0-2026-12-21/`) · **Date:** 21 December 2026 · **Mode:** Fresh Exegesis, solo dig.
+- **Version:** 1.2 (Headline 2 corrected, 23 December 2026; v1.1 in `_backup/1-Thessalonians-dig-2-13to16-v1.1-2026-12-23/`). 1.1 (claim audit 4, 21 December 2026; v1.0 in `_backup/1-Thessalonians-digs-v1.0-2026-12-21/`) · **Date:** 21 December 2026 · **Mode:** Fresh Exegesis, solo dig.
 - **Files:** `dig-deeper-1-thessalonians-2-13to16.md` (canonical), `.odt`, `.html`.
 - **New claims raised for the claim-audit queue:** F1 φθάνω ἐπί (Matt 12:28 // Luke 11:20) at 2:16, low–moderate; F2 the "wrath to the end" field with Wis 16:5; 18:20; 19:1–4 at 2:16, design, capped at moderate, needs a baseline; F3 5:15 as the planted answer to 2:15–16, design, capped at moderate; F4 Isa 55:10–11 at 2:13, uncertain (note only).

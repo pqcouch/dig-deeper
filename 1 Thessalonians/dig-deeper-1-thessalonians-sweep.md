@@ -16,7 +16,7 @@
 
 **Date:** 19 December 2026
 
-**Version:** 1.1. Claim audit 2 was applied the same day: Headlines 1 and 5 were revised in place, the Exodus 19 count was corrected, and "What Changed in v1.1" governs the body sections.
+**Version:** 1.1.1 (23 December 2026: one claim at 2:13 corrected, to match the 2:13–16 dig v1.2). 1.1. Claim audit 2 was applied the same day: Headlines 1 and 5 were revised in place, the Exodus 19 count was corrected, and "What Changed in v1.1" governs the body sections.
 
 ---
 
@@ -274,7 +274,7 @@ The unit is built on a run of οὐ … ἀλλά ("not … but") contrasts. ἀ
 
 **Text-first findings.**
 
-1. **The word is defined by its source and by what it does.** The opening phrase is λόγον ἀκοῆς παρ᾽ ἡμῶν τοῦ θεοῦ ("the word of hearing from us, of God"). It is set against "not as the word of men, but as it truly is, the word of God". Its action follows: ὃς καὶ ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν ("which is also at work in you who believe"), in the present tense `[T]`. The proof that the word is God's is that it is still working `[I]`, high.
+1. **The word is defined by its source and by what it does.** The opening phrase is λόγον ἀκοῆς παρ᾽ ἡμῶν τοῦ θεοῦ ("the word of hearing from us, of God"). It is set against "not as the word of men, but as it truly is, the word of God". Its action follows: ὃς καὶ ἐνεργεῖται ἐν ὑμῖν τοῖς πιστεύουσιν ("which is also at work in you who believe"), in the present tense `[T]`. The word truly is God's, and it is *also* still at work `[T]`. *(Corrected, v1.1.1: this said that the working is "the proof that the word is God's". The καί ("also") adds a second statement; it does not prove the first. See the 2:13–16 dig, v1.2.)*
 
 2. **The charge is tied to named acts, and one act carries it.** The participles run:
    - τῶν … ἀποκτεινάντων ("who killed") the Lord Jesus and the prophets;

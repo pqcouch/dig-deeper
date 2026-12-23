@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toolkit Amendments, Round 11</title>
+<style>
+@font-face{font-family:"HebrewBump";src:local("Liberation Serif"),local("Times New Roman");
+   unicode-range:U+0590-05FF,U+FB1D-FB4F;size-adjust:125%;}
+  :root{--ink:#24211c;--muted:#6b6459;--rule:#e3ddd1;--accent:#7a5c2e;--bg:#fbf9f4;--card:#fff;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+   font-family:"HebrewBump","Liberation Serif","Georgia",serif;font-size:18px;line-height:1.5;}
+  .wrap{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:270px 1fr;gap:0;}
+  nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;
+   padding:1.4rem 1rem 3rem 1.4rem;border-right:1px solid var(--rule);font-size:14.5px;line-height:1.35;}
+  nav h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:1.2rem 0 .4rem;}
+  nav a{display:block;color:var(--ink);text-decoration:none;padding:.18rem 0;border-bottom:1px dotted transparent;}
+  nav a:hover{color:var(--accent);border-bottom-color:var(--rule);}
+  nav ul{list-style:none;margin:0;padding:0;}
+  nav ul ul a{padding-left:.9rem;color:var(--muted);font-size:13.5px;}
+  main{padding:2.2rem clamp(1rem,4vw,3rem) 6rem;max-width:820px;}
+  h1{font-size:1.9rem;line-height:1.15;margin:.2rem 0 1.4rem;}
+  h2{font-size:1.4rem;margin:2.4rem 0 .5rem;padding-top:1rem;border-top:2px solid var(--rule);color:var(--accent);}
+  h3{font-size:1.12rem;margin:1.5rem 0 .3rem;}
+  h4{font-size:1rem;margin:1.1rem 0 .2rem;color:var(--muted);}
+  p{margin:.5rem 0;}
+  blockquote{margin:.8rem 0;padding:.4rem 0 .4rem 1rem;border-left:3px solid var(--accent);color:#40392e;background:#f4efe4;}
+  code{background:#f0ebdf;padding:.05em .35em;border-radius:3px;font-size:.85em;
+   font-family:"Liberation Mono",ui-monospace,monospace;color:#5a4a2a;}
+  table{border-collapse:collapse;width:100%;margin:.9rem 0;font-size:16.5px;}
+  th,td{border:1px solid var(--rule);padding:.4rem .55rem;text-align:left;vertical-align:top;}
+  th{background:#efe9dc;}
+  tr:nth-child(even) td{background:#faf7f0;}
+  hr{border:none;border-top:1px solid var(--rule);margin:2.2rem 0;}
+  strong{color:#332e26;}
+  main>ul,main>ol{padding-left:1.3rem;}
+  li{margin:.25rem 0;}
+  .tag{white-space:nowrap;}
+  @media(max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:none;border-bottom:1px solid var(--rule)}main{padding-top:1.2rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <h2>Contents</h2>
+  <ul>
+    <li><a href="#toolkit-amendments-round-11">Toolkit Amendments, Round 11</a></li>
+    <li><a href="#summary">Summary</a></li>
+    <li><a href="#the-evidence">The evidence</a></li>
+    <li><a href="#a-trial-on-a-finished-plan">A trial on a finished plan</a></li>
+    <li><a href="#amendment-ai-account-for-every-main-clause">Amendment AI —
+account for every main clause</a></li>
+    <li><a href="#seen-in-the-same-run-and-not-included">Seen in the same run, and
+not included</a></li>
+    <li><a href="#how-it-would-be-installed">How it would be installed</a></li>
+    <li><a href="#critical-assessment">Critical assessment</a></li>
+  </ul>
+</nav>
+<main>
+<h1 id="toolkit-amendments-round-11">Toolkit Amendments, Round 11</h1>
+<p><strong>Date:</strong> 23 December 2026</p>
+<p><strong>Status:</strong> <strong>Accepted and installed 23 December
+2026,</strong> by proposal card for <code>point-purpose</code>. Verified
+the same day: the installed <code>SKILL.md</code> is byte-identical to
+the intended text, and the Hebrew word of AI10 is sound. Suggested:
+treat AI as on trial for the next three plans</p>
+<p><strong>Source run:</strong> the eight point-purpose plans on 1
+Thessalonians, and the eight independent Proclamation Trust reviews of
+them, 23 December 2026</p>
+<p><strong>Lettering:</strong> AI, following round 10’s AF–AH</p>
+<p><strong>File affected:</strong> <code>point-purpose/SKILL.md</code>
+only. Every <em>Find</em> text was checked against the copy installed on
+23 December 2026, and each stands there once</p>
+<p>The exact intended text of the whole skill is in
+<code>_skill-backup/point-purpose-SKILL-intended-2026-12-23.md</code>.
+The extracts below are laid out for reading: table rows are shown as
+“Row”, and headings inside the skill as “Heading”.</p>
+<hr />
+<h2 id="summary">Summary</h2>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 29%" />
+<col style="width: 29%" />
+<col style="width: 29%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>What fails now</th>
+<th>Amendment</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>AI</strong></td>
+<td>A plan can be true, Christ-centred and well shaped, and still leave
+out something the passage says. No step checks for it</td>
+<td>List the passage’s main clauses before drafting (Phase 1.5). Account
+for every one before output (Phase 7.5)</td>
+<td>All eight plans had lost or muted at least one</td>
+</tr>
+</tbody>
+</table>
+<p>AI10 is a repair, not a rule: one Hebrew word in the skill has an
+Arabic character in it.</p>
+<hr />
+<h2 id="the-evidence">The evidence</h2>
+<table>
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sermon</th>
+<th>What the plan had lost or muted</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1.</strong> 1:1–10</td>
+<td>“They themselves report” (1:9); “your faith… has gone forth” (1:8);
+faith, love and hope (1:3); the Holy Spirit as the giver of joy
+(1:6)</td>
+</tr>
+<tr class="even">
+<td><strong>2.</strong> 2:1–12</td>
+<td>“You are witnesses” (2:10); Paul’s own reason, “because you had
+become very dear to us” (2:8)</td>
+</tr>
+<tr class="odd">
+<td><strong>3.</strong> 2:13–16</td>
+<td>“Oppose all mankind” (2:15); “you became imitators” (2:14)</td>
+</tr>
+<tr class="even">
+<td><strong>4.</strong> 2:17–3:13</td>
+<td>The whole of 3:12, on which 3:13 depends</td>
+</tr>
+<tr class="odd">
+<td><strong>5.</strong> 4:1–12</td>
+<td>“Disregards not man but God” (4:8), the main statement of its
+verse</td>
+</tr>
+<tr class="even">
+<td><strong>6.</strong> 4:13–18</td>
+<td>“God will bring with him” (4:14); “a word from the Lord” (4:15);
+“caught up” (4:17)</td>
+</tr>
+<tr class="odd">
+<td><strong>7.</strong> 5:1–11</td>
+<td>“Let us be sober”, twice (5:6, 8); “sudden destruction” (5:3)</td>
+</tr>
+<tr class="even">
+<td><strong>8.</strong> 5:12–28</td>
+<td>“This is the will of God in Christ Jesus for you” (5:18); the Spirit
+(5:19); prophecies (5:20); “be at peace” (5:13); “seek to do good”
+(5:15); “abstain from every form of evil” (5:22)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Why the existing steps missed them.</strong></p>
+<ul>
+<li><strong>Phases 2–7 build from the dig’s Headline Findings, So What
+and Pitfalls.</strong> Those are a selection. The skill never goes back
+from the plan to the passage.</li>
+<li><strong>The anti-moralism gate rewards what is left.</strong> At 4:8
+the plan kept the gift and lost the warning, and passed the gate more
+easily for it.</li>
+<li><strong>The Seven-Second Sermon tests unity.</strong> Leaving
+something out makes a plan <em>more</em> unified.</li>
+</ul>
+<p><strong>Four kinds of loss recur:</strong> a second verb beside a
+favourite one (5:6); the later items in a run of commands (5:19–22); the
+author’s own reason (2:8; 5:18); and the hard half of a verse (4:8;
+2:15; 5:3).</p>
+<hr />
+<h2 id="a-trial-on-a-finished-plan">A trial on a finished plan</h2>
+<p>The check was run by hand on <strong>Sermon 7, v1.1</strong>, after
+its review had been applied.</p>
+<table>
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 53%" />
+<col style="width: 34%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Verse</th>
+<th>Clause (ESV)</th>
+<th>Carried</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>5:1</td>
+<td>“you have no need to have anything written”</td>
+<td>Movement 1</td>
+</tr>
+<tr class="even">
+<td>5:2</td>
+<td>the day “will come like a thief”</td>
+<td>Movement 1</td>
+</tr>
+<tr class="odd">
+<td>5:3</td>
+<td>“sudden destruction will come upon them… they will not escape”</td>
+<td>Movement 1</td>
+</tr>
+<tr class="even">
+<td>5:4–5</td>
+<td>“you are not in darkness… you are all children of light”</td>
+<td>Movement 2; Teaching Point</td>
+</tr>
+<tr class="odd">
+<td>5:6</td>
+<td>“let us not sleep… keep awake and be sober”</td>
+<td>Movement 2; Seven-Second Sermon</td>
+</tr>
+<tr class="even">
+<td>5:7</td>
+<td>“those who sleep, sleep at night”</td>
+<td>Movement 2</td>
+</tr>
+<tr class="odd">
+<td>5:8</td>
+<td>“let us be sober”, with faith, love and hope</td>
+<td>Movement 2</td>
+</tr>
+<tr class="even">
+<td>5:9</td>
+<td>“God has not destined us for wrath, but to obtain salvation”</td>
+<td>Movements 2 and 3</td>
+</tr>
+<tr class="odd">
+<td>5:10</td>
+<td>“who died for us… we might live with him”</td>
+<td>Movement 3; Teaching Point</td>
+</tr>
+<tr class="even">
+<td>5:11a</td>
+<td>“encourage one another and build one another up”</td>
+<td>Movement 3; Purpose Statement</td>
+</tr>
+<tr class="odd">
+<td>5:11b</td>
+<td>“<strong>just as you are doing</strong>”</td>
+<td><strong>Nowhere, and no reason given</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>It found one real loss,</strong> Paul’s own encouragement at
+5:11. The review had seen this too (its item 7, still open). Run on
+v1.0, the check would also have shown “be sober” and “sudden
+destruction”.</p>
+<p>This is a trial by the person who wrote the rule, on a plan whose
+faults were already known. It shows that the check is workable. It does
+not show that it would find what a reviewer has not.</p>
+<hr />
+<h2 id="amendment-ai-account-for-every-main-clause">Amendment AI —
+account for every main clause</h2>
+<h3 id="ai1-workflow-table-new-row-1.5">AI1 · Workflow table: new row
+1.5</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p><strong>Row</strong> 2: <strong>Derive the FCF</strong> from</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p><strong>Row</strong> 1.5: <strong>List the passage’s main
+clauses</strong> (see <em>Clause check</em> below), from the
+original-language text, <strong>before</strong> drafting anything.</p>
+<p><strong>Row</strong> 2: <strong>Derive the FCF</strong> from</p>
+</blockquote>
+<h3 id="ai2-workflow-table-new-row-7.5">AI2 · Workflow table: new row
+7.5</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p><strong>Row</strong> 8: <strong>Christ-centred / anti-moralism
+check</strong> (below) — a hard gate before output.</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p><strong>Row</strong> 7.5: <strong>Clause check</strong> (below) — a
+hard gate before output. Say where each clause on the Phase 1.5 list is
+carried in the plan, and revise the plan where a main clause has dropped
+out.</p>
+<p><strong>Row</strong> 8: <strong>Christ-centred / anti-moralism
+check</strong> (below) — a hard gate before output.</p>
+</blockquote>
+<h3 id="ai3-the-line-on-a-series">AI3 · The line on a series</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p>then Phases 3, 6, 7 per sermon (each movement gets its own TP,
+structure-within, and aim).</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p>then Phases 1.5, 3, 6, 7 and 7.5 per sermon (each movement gets its
+own TP, structure-within, and aim).</p>
+</blockquote>
+<h3 id="ai4-new-section-before-the-anti-moralism-check">AI4 · New
+section, before the anti-moralism check</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p><strong>Heading:</strong> Christ-centred / anti-moralism check (hard
+gate before output)</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p><strong>Heading:</strong> Clause check (Phases 1.5 and 7.5; hard gate
+before output)</p>
+<p><strong>Why.</strong> A plan built from a report’s Headline Findings
+can be true, Christ-centred and well shaped, and still leave out
+something the passage says. The loss is invisible from inside the plan,
+because what remains reads well. <em>(Round 11, AI, 23 December 2026:
+independent reviews of eight plans on 1 Thessalonians found that every
+one had dropped or muted a clause of its passage. Among them:
+“disregards not man but God”, 4:8; the whole of 3:12; “God will bring
+with him”, 4:14; and “let us be sober”, said twice, 5:6 and
+5:8.)</em></p>
+<p><strong>Phase 1.5 — make the list, before drafting.</strong> Work
+from the original-language text (the report’s clause-flow layout and
+central assertions, checked against the <code>_texts/</code> corpus),
+not from the headlines. In verse order, list:</p>
+<ol type="1">
+<li>every main verb, with its subject;</li>
+<li>every command, prayer or wish, one by one, even in a rapid
+series;</li>
+<li>every reason or purpose the author states (“for”, “because”, “so
+that”) where the argument turns on it;</li>
+<li>any word or phrase the passage says twice.</li>
+</ol>
+<p>Mark the clause that governs each sentence. A participle or relative
+clause that describes someone is not the main statement, however
+attractive it is. <em>(At 1 Thess 4:8 the plan kept “who gives his Holy
+Spirit to you” and lost the statement it belongs to.)</em></p>
+<p><strong>Fit the list to the genre.</strong> In narrative, list the
+turning points, the direct speech and any judgement the narrator gives,
+not every verb. In poetry, list one line for each strophe, plus any
+refrain. For a long passage, list by sentence or scene. Aim for a list
+that fits on one page.</p>
+<p><strong>Phase 7.5 — account for every line.</strong> Against each,
+write one of these:</p>
+<ul>
+<li><strong>Carried:</strong> where (TP, PS, Seven-Second Sermon, or
+which movement).</li>
+<li><strong>Left out on purpose:</strong> with the reason, in a few
+words.</li>
+</ul>
+<p>Then apply three tests:</p>
+<ol type="1">
+<li><strong>Will the congregation hear it?</strong> A clause that
+appears only in Keep Honest, the Pulpit-text note or an audit line is
+not carried.</li>
+<li><strong>Is the governing clause in the TP or the PS?</strong> If a
+supporting reason has taken its place, recast the TP.</li>
+<li><strong>Has the plan put words of its own where the author gives
+his?</strong> If the text states a reason, give that reason first.</li>
+</ol>
+<p><strong>A main clause with no home and no reason is a fault in the
+plan: revise before rendering.</strong> But this is a check for loss,
+not a demand to expound everything. In a sermon on many verses, much
+will rightly be left out; the point is that the preacher decides it and
+can see it.</p>
+<p><strong>In the plan,</strong> record the result as a short table
+headed <em>Clause Check</em>: verse, clause (original with gloss, or the
+pulpit text’s wording), where carried or why left out. One line to a
+clause; group clauses that travel together.</p>
+<p>This check is made by the drafter, so it does not replace the
+framework review.</p>
+<p><strong>Heading:</strong> Christ-centred / anti-moralism check (hard
+gate before output)</p>
+</blockquote>
+<h3 id="ai5-framework-review-the-reviewer-makes-its-own-list">AI5 ·
+Framework review: the reviewer makes its own list</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p>assesses the plan’s own Seven-Second Sermon, not drafting a rival one
+unless the plan’s fails. The report has these sections:</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p>assesses the plan’s own Seven-Second Sermon, not drafting a rival one
+unless the plan’s fails. It also makes its own list of the passage’s
+main clauses, from the original-language text, and compares it with the
+plan’s <em>Clause Check</em>. The report has these sections:</p>
+</blockquote>
+<h3 id="ai6-document-shape-single-sermon">AI6 · Document shape, single
+sermon</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p>Seven-Second Sermon, Proposed Structure, Keep Honest, Pulpit-text
+note. For a series</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p>Seven-Second Sermon, Proposed Structure, Keep Honest, Clause Check,
+Pulpit-text note. For a series</p>
+</blockquote>
+<h3 id="ai7-document-shape-series">AI7 · Document shape, series</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p>optional alternative split, Keep Honest (series-wide), Pulpit-text
+note.</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p>optional alternative split, Keep Honest (series-wide), Clause Check
+(one for each sermon), Pulpit-text note.</p>
+</blockquote>
+<h3 id="ai8-quality-markers">AI8 · Quality markers</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<ul>
+<li><strong>Knows what the congregation will hear</strong></li>
+</ul>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<ul>
+<li><strong>Leaves nothing out by accident</strong> — every main clause
+of the passage is carried in the plan, or left out on purpose with a
+reason given in the <em>Clause Check</em>.</li>
+<li><strong>Knows what the congregation will hear</strong></li>
+</ul>
+</blockquote>
+<h3 id="ai9-pitfalls">AI9 · Pitfalls</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<ul>
+<li><strong>Building from a superseded headline</strong></li>
+</ul>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<ul>
+<li><strong>Losing a main clause</strong> — building from headlines, and
+never going back to ask what the passage says that the plan does not.
+The clauses most easily lost are a second verb beside a favourite one,
+the later items in a run of commands, the author’s own stated reason,
+and the hard half of a verse. Phases 1.5 and 7.5 exist to catch
+this.</li>
+<li><strong>Building from a superseded headline</strong></li>
+</ul>
+</blockquote>
+<h3 id="ai10-a-damaged-hebrew-word-repair-not-a-new-rule">AI10 · A
+damaged Hebrew word (repair, not a new rule)</h3>
+<p><strong>Find:</strong></p>
+<blockquote>
+<p>The word for “bronze”, with U+06B6, an Arabic letter, where the vowel
+segol should be.</p>
+</blockquote>
+<p><strong>Replace with:</strong></p>
+<blockquote>
+<p>נְחֹשֶׁת (“bronze”</p>
+</blockquote>
+<hr />
+<h2 id="seen-in-the-same-run-and-not-included">Seen in the same run, and
+not included</h2>
+<p>These would need a decision of their own.</p>
+<ol type="1">
+<li><strong>Check every quotation against the pulpit text.</strong> The
+reviews and a later search found one spliced quotation (2:14), one
+misquotation (4:17), and three paraphrases in quotation marks. A short
+script found the last three in seconds.</li>
+<li><strong>Fix the reviewer’s reading order.</strong> Two reviewers
+opened the dig before the Greek, against their instructions. Requiring a
+page of notes on the Greek before the plan is opened cured it: the last
+three all wrote their notes first. The skill does not mention
+order.</li>
+<li><strong>State who knows, says or does each thing in the Teaching
+Point.</strong> Three plans gave to one person what the text gives to
+another: Paul’s knowledge to us (1:4), God’s promise to the Lord Jesus
+(5:24), and God’s destining and Christ’s dying to one subject
+(5:9–10).</li>
+</ol>
+<hr />
+<h2 id="how-it-would-be-installed">How it would be installed</h2>
+<p>All of this is in <code>SKILL.md</code>, so the proposal card can
+carry it. <strong>After saving, compare the installed file with this
+document:</strong> in Round 3 a card lost a paragraph, and in Round 4 a
+card damaged three Hebrew words in <code>dig-deeper</code>. One of them
+was this same word, with this same wrong character, so look at it
+first.</p>
+<hr />
+<h2 id="critical-assessment">Critical assessment</h2>
+<ul>
+<li><strong>The evidence is strong in one direction only.</strong> Eight
+plans out of eight is a clear pattern. But all eight are on one letter,
+were drafted in one sitting, and were drafted by one model. A fault of
+that run may look like a fault of the skill.</li>
+<li><strong>The reviews already catch this.</strong> The check would
+have saved a round of correction, not a sermon. If every plan is going
+to be reviewed, the gain is in time and usage.</li>
+<li><strong>It is still a self-check.</strong> The drafter who missed a
+clause may also leave it off the list. That is why the list is made
+<em>before</em> drafting, and from the Greek or Hebrew.</li>
+<li><strong>It makes the plan longer,</strong> by perhaps half a
+page.</li>
+<li><strong>It could push plans towards saying everything.</strong>
+“Left out on purpose” is there to prevent that. If plans begin to grow
+crowded, the rule is being misread.</li>
+<li><strong>It is untested on narrative and poetry.</strong> The advice
+for them is a reasonable guess. Try it first on a psalm and a narrative
+before trusting it there.</li>
+</ul>
+
+</main>
+</div>
+</body>
+</html>
