@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the twelve solo digs from 1:1 to 11:10 (the first ten at v1.1 or v1.2, the last two at v1.0). The overview treats 12:1–8 and 12:9–14 as two units; this dig takes them together. The sweep's sections on them were opened only at the checking stage.
 
@@ -336,7 +336,7 @@ Counts are of the WLC, by dictionary form, for 12:1–14.
 - **Isa 40:28–31 at 12:1–3.** The Creator who does not grow weary, for people who do. *High as a companion.*
 - **Deut 34:7 at 12:3.** Moses, whose eye "was not dim". *Moderate as a contrast.*
 - **Prov 30:5–6; Deut 4:2 at 12:12.** Nothing is to be added. *Moderate.*
-- **Dan 12:2–4 at 12:7, 12, 14.** Dust, book, many, knowledge, end, judgement. `[T]` Daniel 12 is the nearest chapter to 12:9–12 at five settings of six, but part of that is a false friend: the word for "be warned" and the word for "shine" (Dan 12:3) are spelled alike and indexed together. *Moderate as a companion; low as a source.* It says what 12:7 does not: "many of those who sleep in the dust of the ground will awake."
+- **Dan 12:2–4 at 12:7, 12, 14.** Dust, book, many, knowledge, end, judgement. `[T]` Daniel 12 is the nearest chapter to 12:9–12 at five settings of six, but part of that is a false friend: the word for "be warned" and the word for "shine" (Dan 12:3) are spelled alike and indexed together. *Moderate in wording at 12:12 only; low to moderate as a link (claim audit 9).* It says what 12:7 does not: "many of those who sleep in the dust of the ground will awake."
 - **Gen 2:9, 17; 3:5, 22 at 12:14.** "Good" and "evil" `[S: sweep, moderate]`. This dig rates it low to moderate. The words are common in the book itself, and the nearest wording, "whether good or evil", is at Jer 42:6. *Low to moderate.*
 - **Mal 3:16 at 12:13.** Those who feared the LORD, and a book. *Low to moderate.*
 
@@ -526,7 +526,7 @@ A poem inside a command (vv. 1–7), a refrain (v. 8), and an epilogue in prose 
 - **The judge.** The one who will bring the hidden things to light is the one who bore the judgement. "We must all appear before the judgment seat of Christ" (2 Cor 5:10). *High.*
 - **The one Shepherd.** "They will become one flock with *one shepherd*" (John 10:16). `[T]` The words are those of Ezekiel 34. If the Shepherd of 12:11 is God, then the voice in this book is the voice that the sheep know. *High as trajectory from Ezekiel; low to moderate from here.* Say it as a confession, and not as a proof.
 - **The Creator.** The one to be remembered is the one through whom all things came into being (John 1:3) `[S: sweep]`. *High as trajectory.* And the city that is coming "has no need of the sun or of the moon to shine on it … its lamp is the Lamb" (Rev 21:23). *High as an answer to 12:2.*
-- **An eternal home.** For Qohelet the "eternal home" (12:5) is the grave. Paul knows of "a house not made with hands, *eternal* in the heavens" (2 Cor 5:1), and speaks of the outer man decaying (4:16). `[T]` The Greek words are close to those of 12:5. *Moderate as a deliberate contrast.* *For the audit.*
+- **An eternal home.** For Qohelet the "eternal home" (12:5) is the grave. Paul knows of "a house not made with hands, *eternal* in the heavens" (2 Cor 5:1), and speaks of the outer man decaying (4:16). `[T]` The Greek words are close to those of 12:5. *Low as an allusion (claim audit 9: discarded; Wis 9:15 and Isa 38:12 are nearer to Paul). A preacher may set the two side by side as his own contrast.*
 
 **Already and not yet.** We still go the way of vv. 2–7, and Christians go through it slowly like everybody else. But "though our outer man is decaying, yet our inner man is being renewed day by day" (2 Cor 4:16).
 

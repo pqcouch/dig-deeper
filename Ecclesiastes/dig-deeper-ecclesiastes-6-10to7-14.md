@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.1. Logos round 4 and claim audit 5 (both 23 December 2026) are applied. Changes are marked "v1.1".
+**Version:** 1.2. Logos round 4 and claim audit 5 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the solo digs on 1:1–11 and 1:12–2:26 (v1.2) and on 3:1–15, 3:16–4:16, 5:1–7 and 5:8–6:9 (v1.1). The sweep's section on this passage was opened only at the checking stage.
 
@@ -267,7 +267,7 @@ Counts are of the WLC, by dictionary form, for 6:10–7:14.
 - *OT-to-OT.* Job 9:32 has the other half: "He is not a man as I am that I may answer Him, that we may go to court together."
 - *What it adds.* Job *does* try to dispute with one stronger than he is, for thirty chapters. Qohelet says that it cannot be done.
 
-**Ps 144:4 → 6:12** *(high on the words; moderate as a source)*
+**Ps 144:4 → 6:12** *(moderate to high on the words; low to moderate, or a little better, as a source, direction open — claim audit 9: one of a family, with Job 8:9; 1 Chr 29:15; Ps 102:11)*
 
 - "Man is like a mere *breath*; his *days* are like a passing *shadow*." "Breath" and "shadow" share a verse only there and here. `[T]` The psalm is among the first sixteen chapters at four settings of six. 1 Chr 29:15, David at the end of his life, and Job 8:9 say much the same. *Source context.* David asks what man is that God should take notice of him, and then asks God to come down and help. The psalm draws from man's smallness a reason to pray.
 

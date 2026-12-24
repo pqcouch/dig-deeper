@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Logos round 1 and claim audit 2 (marked "v1.1") and claim audit 3 (marked "v1.2") are applied, all 23 December 2026.
+**Version:** 1.3. Logos round 1 and claim audit 2 (marked "v1.1") and claim audit 3 (marked "v1.2") are applied, all 23 December 2026. Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026). The whole-book sweep and the arc-map claim audit of the same date were opened only at the checking stage.
 
@@ -461,7 +461,7 @@ No variant changes the meaning of the passage.
 ### Pitfall: "Life is meaningless without God", said by v. 3
 
 - **What it looks like:** the passage becomes a two-minute problem to which the gospel is the immediate reply.
-- **Why it's wrong:** the passage spends eleven verses making the question felt. The word is "breath", not "meaningless", and the text does not say "without God".
+- **Why it's wrong:** the passage spends eight verses (1:4–11) making the question felt. The word is "breath", not "meaningless", and the text does not say "without God".
 - **The corrective:** let the poem do its work first. Then bring in Christ as the answer to a question the congregation is actually asking.
 
 ### Pitfall: using God's absence as the main point

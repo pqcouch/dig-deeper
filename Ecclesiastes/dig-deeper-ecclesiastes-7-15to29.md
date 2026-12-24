@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Logos round 4 and claim audit 5 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Logos round 4 and claim audit 5 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the solo digs on 1:1–11 and 1:12–2:26 (v1.2), on 3:1–15, 3:16–4:16, 5:1–7 and 5:8–6:9 (v1.1), and on 6:10–7:14 (v1.0; now v1.1). The sweep's section on this passage was opened only at the checking stage.
 
@@ -286,12 +286,12 @@ Counts are of the WLC, by dictionary form, for 7:15–29.
 
 **Smaller contacts** *(source context only)*
 
-- **1 Kgs 11:3–4 at 7:28.** "He had seven hundred wives, princesses, and three hundred concubines, and his wives turned his heart away." That makes a thousand. The chapter is among the first seventeen for 7:27–29 at five settings of six. *Moderate as an echo.* Jamieson, Fausset and Brown make the link (v1.1 — Logos round 4). If it is heard, 7:28 says more about the king than about women.
+- **1 Kgs 11:3–4 at 7:28.** "He had seven hundred wives, princesses, and three hundred concubines, and his wives turned his heart away." That makes a thousand. The chapter is among the first seventeen for 7:27–29 at five settings of six. *Low as an echo (claim audit 9: discarded as an allusion). The verse in Kings does not say "thousand"; the reader does the sum, and "one in a thousand" is a common phrase.* Jamieson, Fausset and Brown make the link (v1.1 — Logos round 4). If it is heard, 7:28 says more about the king than about women.
 - **Job 33:23 at 7:28–29.** "One out of a thousand, to remind a man what is right for him". God then says, "I have *found* a ransom" (33:24). One, thousand, man, "find", and a word from the root of "upright". `[T]` The sweep noticed "find". *Moderate as a cluster of words; low to moderate as a source.* "One in a thousand" is a common way of speaking (cf. Job 9:3). Murphy lists it among likenesses between the two books (v1.1 — Logos round 4).
 - **Isa 57:1 at 7:15.** "The righteous man perishes, and no man takes it to heart." *Moderate to high as a shared thought.* Cf. Hab 1:13; Ps 73:3; Jer 12:1.
 - **Deuteronomy, Exod 20:12 and Prov 10:27 at 7:15.** "Prolong" is the verb of the promise in Deuteronomy (4:40; 11:9; 17:20; 32:47) `[S: sweep]`. Long life is promised to those who honour their parents, and "the years of the wicked will be shortened". *High as the rule that 7:15 sees broken.*
 - **Prov 3:7 at 7:16, 18.** "Do not be wise in your own eyes; fear the LORD." *Moderate to high as a thought.* Command, wisdom and fear come in the same order.
-- **Deut 30:11–14 at 7:23.** God's commandment is not "out of reach" (the word is "far"); "the word is very near you". *Low to moderate on the wording:* "far" and "it" are shared, and both are ordinary. *High as a contrast.* The sweep rates it higher. For the audit.
+- **Deut 30:11–14 at 7:23.** God's commandment is not "out of reach" (the word is "far"); "the word is very near you". *Low to moderate on the wording:* "far" and "it" are shared, and both are ordinary. *High as a contrast; low to moderate as a deliberate link (claim audit 9). Prov 31:10 ("who can find", "far") is nearer in wording, and Job 28 in subject.*
 - **Prov 31:10 at 7:24, 28.** "An excellent wife, *who can find*?" *Low to moderate.* Proverbs found her.
 - **Prov 21:22; 24:5 at 7:19.** The wise man is stronger than a city. *Moderate as a shared thought.*
 
@@ -568,7 +568,7 @@ A third: 7:15 will be heard by people who have buried someone good and young.
 
 1. **Trap 5 (the woman) is confirmed.** Add three things: the narrator interrupts just before 7:28; the woman is one whom a man may "escape"; and Solomon's thousand.
 2. **1 Kgs 8:46 at 7:20** high on the words; moderate, at the upper end, as a link (audited, v1.1). Add Rom 3:10 to the New Testament column, with "probably".
-3. **Intertextual Map, rows to add (v1.1):** Job 28 at 7:23–24, as a theme; 1 Kgs 11:3 at 7:28 once audited. Not Job 11 or Mic 7:2 as sources.
+3. **Intertextual Map, rows to add (v1.1):** Job 28 at 7:23–24, as a theme; Gen 6:5–6 at 7:29, moderate (claim audit 9). Not 1 Kgs 11:3, Job 11 or Mic 7:2 as sources.
 4. **Echo Table.** 2:26 → 7:26 stands at high there. The words are; as design it is low to moderate. Row to add: 7:15 → 8:12–14 (high on the words; moderate as design). Not 7:13 → 7:29 (v1.1).
 5. **1:13 → 7:25** stays at moderate. Name 1:17 first, and add 2:3 and 2:12 (v1.1).
 6. **A trap to add:** 7:16 as a call for moderation.

@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.1. Logos round 2 and claim audit 3 (both 23 December 2026) are applied. Changes are marked "v1.1".
+**Version:** 1.2. Logos round 2 and claim audit 3 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the solo digs on 1:1–11 and 1:12–2:26 (both v1.1) and 3:1–15 (now v1.1). The sweep's section on this passage was opened only at the checking stage.
 
@@ -260,7 +260,7 @@ Counts are of the WLC, by dictionary form, for 3:16–4:16.
 | הֶבֶל ("breath, vanity") | 5 | 3:19; 4:4, 7, 8, 16 |
 | "Under the sun" | 5 | 3:16; 4:1, 3, 7, 15 |
 
-- **"One" changes its meaning.** In death everybody is one with everything. In life the "one" is the person with nobody. *High on the words; moderate that the reader is meant to connect them.*
+- **"One" changes its meaning.** In death everybody is one with everything. In life the "one" is the person with nobody. *High on the words; low that the reader is meant to connect them (claim audit 9: the two blocks match no better than chance, and the sense of "one" changes). A preacher's observation.*
 - **"There is no" runs all the way through.** Read down the chapter, it makes a list of what is missing: advantage, comforter, companion, end. `[T]`
 
 ### 11. Quotation/Allusion

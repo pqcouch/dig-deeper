@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the ten solo digs from 1:1 to 9:12 (v1.1 or v1.2). The sweep's section on this passage was opened only at the checking stage.
 
@@ -391,7 +391,7 @@ Counts are of the WLC, by dictionary form, for 9:13–10:20.
 - **9:11 → 9:15–16.** The example of the rule. *High as the argument.* 9:11 → 10:12 also share "favour", the only two uses in the book. `[T]` *Low as design.*
 - **9:5 → 9:15.** Not remembered. *High as a theme.* This man was forgotten, it seems, while he was still alive.
 - **2:2–3 → 10:19.** Laughter, wine, joy. It is the best partner at all three settings (one pair in 53 to 675). **9:7 → 10:19:** bread, wine and joy, first or second. `[T]` *High on the words; moderate as design.* So 10:19 can be heard in two ways; see Difficult Verses.
-- **5:6 → 10:5.** "Mistake", "error"; the only two uses in the book. `[T]` *High on the word; low to moderate as design.*
+- **5:6 → 10:5.** "Mistake", "error"; the only two uses in the book. `[T]` *High on the word; low as design (claim audit 9: 71 roots stand in exactly two verses, and the sense differs).*
 - **5:13; 6:1 → 10:5.** "There is an evil which I have seen under the sun." *High as a formula.*
 - **7:21–22 → 10:20.** Cursing, and who hears it. *Moderate.* There the servant curses you; here you curse the king.
 - **8:2–4 → 10:4, 20.** Living under a king. *High as a theme; low on the wording.* At 8:3 he advised not leaving in a hurry, and 10:4 agrees.
@@ -562,7 +562,7 @@ A story with a lesson (9:13–16), then proverbs, with one lament and blessing i
 - **Poor, wise, a deliverer, despised.** "Though He was rich, yet for your sake He became poor" (2 Cor 8:9). "Where did this man get these things, and what is this wisdom?" (Mark 6:2). "Christ the power of God and the wisdom of God" (1 Cor 1:24). God chose "the despised" things (1 Cor 1:28). The Greek verb there is a close relative of the one in the Greek of 9:16. `[T]` *High as trajectory; low as an echo.*
 - **How the difference shows.** That man saved his city by a clever plan and lived. Christ saved his by dying. That man wanted remembering, and was not. Christ said, "do this in remembrance of Me" (Luke 22:19).
 - **One man, for ruin and for good.** "One sinner destroys much good." Rom 5:12–19 says it of Adam, and then says what one righteous man has done. *High as trajectory.*
-- **Gracious words.** "The words of a wise man's *mouth* are *grace*" (10:12). At Nazareth they wondered "at the *gracious words* which were falling from His lips" (Luke 4:22). The Greek has "words", "grace" and "mouth" in both. `[T]` *High on the words; moderate as an echo;* Ps 45:2 has a claim too. A few minutes later they tried to kill him.
+- **Gracious words.** "The words of a wise man's *mouth* are *grace*" (10:12). At Nazareth they wondered "at the *gracious words* which were falling from His lips" (Luke 4:22). The Greek has "words", "grace" and "mouth" in both. `[T]` *Moderate on the words; low as an echo (claim audit 9): a parallel only. Deut 8:3 and Ps 45:2 are as near.* A few minutes later they tried to kill him.
 - **Said in private.** "What you have whispered in the inner rooms will be proclaimed upon the housetops" (Luke 12:3). "Inner rooms" is the word of the Greek of 10:20. `[T]` *High on the word; low to moderate as an echo.* In Jesus' mouth it is God who hears.
 - **Princes on foot.** 10:7 calls it an evil when a prince walks like a slave. The King of glory did it on purpose (Phil 2:6–7; John 13:4–5). *High as contrast.*
 

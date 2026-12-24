@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Claim audit 7 (23 December 2026) is applied, and its changes are marked "v1.1". No Logos round has been run on this passage; the questions are listed under Open Questions. Logos has reached its monthly limit and should reset about 6 January 2027. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the eleven solo digs from 1:1 to 10:20 (the first ten at v1.1 or v1.2, the last at v1.0). The sweep's section on this passage was opened only at the checking stage.
 
@@ -155,7 +155,7 @@ None. The narrator is silent. Qohelet does not say "I" either. His last "I" was 
 
 **עַל־פְּנֵי הַמָּיִם ("on the surface of the waters"), 11:1.** The phrase stands in the Hebrew Bible at Gen 1:2; 7:18; Exod 32:20 and here. `[T]` *High on the phrase.* See Allusion.
 
-**חֵלֶק ("portion"), 11:2.** The last of eight uses in the book. `[T]` Until now the "portion" was what God gave *you* (2:10; 3:22; 5:18–19; 9:9). Now you give it away. *High on the word; moderate that the turn is meant.*
+**חֵלֶק ("portion"), 11:2.** The last of eight uses in the book. `[T]` In most places the "portion" is what God gives a man (2:10; 3:22; 5:18–19; 9:9); at 2:21 a man already gives his to another, and grieves. Here it is one to give away. "Your" is added by the NASB95. *Moderate on the words; low to moderate that the turn is meant (claim audit 9).*
 
 **רוּחַ ("wind", "spirit, breath"), 11:4, 5.** `[T]` The wind that the farmer watches, and the wind, or breath, whose way nobody knows. One word, in two verses that follow one another. At 3:21 and 12:7 it is the breath of man. *High that both senses are heard.*
 
@@ -269,7 +269,7 @@ Counts are of the WLC, by dictionary form, for 11:1–10.
 - *OT-to-OT.* Proverbs and Deuteronomy agree.
 - *What it adds.* It shows that "let it go, and you will find it" was an ordinary way to talk about giving.
 
-**Isa 5:20 → 11:7–8** *(high on the words; low to moderate as a source)*
+**Isa 5:20 → 11:7–8** *(moderate on the words; low as a source — claim audit 9: in Isaiah "sweet" is paired with "bitter", not with light)*
 
 - *The data.* "Who substitute *darkness* for *light* … *bitter* for *sweet*." "Sweet" and "light" share a verse only there and here, and "good" and "evil" are there too. `[T]` For 11:7–8 the chapter is first at four settings of six, and never below fourth.
 - *Source context.* Woe to people who turn values upside down.
@@ -456,7 +456,7 @@ Instruction (vv. 1–6) and a call to joy (vv. 7–10), with proverbs built in (
 **Type of connection:** trajectory and contrast. Nothing here is a prediction or a type.
 
 - **The judge.** "God will bring you to judgment." The Father "has given all judgment to the Son" (John 5:22). The one before whom the young man will stand is the one who died for him. That is why a Christian can hear v. 9 without dread. *High as trajectory.*
-- **The wind and the birth.** "The *wind* blows where it wishes and you hear the sound of it, but *do not know* where it comes from and where it is going; so is everyone who is *born* of the *Spirit*" (John 3:8). `[T]` 11:5 has the wind or spirit, not knowing its way, and the child in the womb. The Greek word for "wind" and "Spirit" is the same in both, as the Hebrew word is here. *High on the words; moderate as an echo;* the sweep has it as a trajectory, moderate. Jesus is speaking to "the teacher of Israel". *For the audit.*
+- **The wind and the birth.** "The *wind* blows where it wishes and you hear the sound of it, but *do not know* where it comes from and where it is going; so is everyone who is *born* of the *Spirit*" (John 3:8). `[T]` 11:5 has the wind or spirit, not knowing its way, and the child in the womb. The Greek word for "wind" and "Spirit" is the same in both, as the Hebrew word is here. *Low to moderate, in wording and as an echo (claim audit 9): a like thought. The verbs differ, and "where from and where to" is John's own phrase.* Jesus is speaking to "the teacher of Israel".
 - **The seed.** "Unless a grain of wheat falls into the earth and dies, it remains alone" (John 12:24). He let go of more than bread. *High as trajectory; low as an echo.*
 - **The light.** "The light is pleasant." "I am the Light of the world" (John 8:12). "For a little while longer the Light is among you. Walk while you have the Light" (12:35). *High as trajectory.* And the days of darkness are not the last ones.
 - **The young man who followed his eyes.** He asked for his *share*, went off, and wasted it (Luke 15:12–13). He came to himself, and there was music. *High as a contrast that serves the sermon; low as an echo.*
@@ -581,7 +581,7 @@ A third: 11:1–2 preached to people with debts. "Cast your bread" is not a word
 2. **The weighting** (Standard). 11:9 deserves more. It is the one verse in the body of the book that says in so many words what 12:14 says.
 3. **Echo Table, 3:17 → 11:9 → 12:14:** confirmed for 11:9 → 12:14, high on the words. 3:17 → 11:9 is a shared theme; its wording is ordinary.
 4. **Echo Table, 3:11 → 8:17 → 11:5:** confirmed, with 8:17 as the nearer. Add that at 11:6 not knowing is the stated reason for a command to work, and that 3:12–13 had already turned it to use (v1.1 — claim audit 7).
-5. **Echo Table, rows to add once audited:** 1:5–7 → 11:3–5 and 5:20 → 11:8 (audited, moderate; v1.1); 7:18 → 11:6 and 6:3 → 11:8, not yet audited.
+5. **Echo Table, rows to add once audited:** 1:5–7 → 11:3–5 and 5:20 → 11:8 (audited, moderate; v1.1); 7:18 → 11:6 (words high, design moderate) and 6:3–4 → 11:8 (words high, design moderate to high) (claim audit 9).
 6. **Intertextual Map, Num 15:39 at 11:9:** agreed at moderate. Add the Greek of Codex Vaticanus, which "corrects" the verse.
 7. **Trap 1 (the ending against the body):** 11:9 is the strongest answer. If Qohelet says it here, then 12:14 is not a foreign voice.
 8. **Trap 2 (enjoying life without the Giver):** the overview says that stopping before "yet know" preaches the opposite of the verse. True. Add the other half: preaching only "yet know" does so as well.
@@ -613,4 +613,4 @@ Nothing has been changed in the overview.
 
 **Warrant counts (v1.0):** [T] 49 · [I] 4 · [S] 5, counted in the body. Many entries carry confidence ratings instead.
 
-*Health note: strong on wording and on links within the book. The sense of 11:1–2 and the tone of 11:9 turn on judgement and need the commentaries. After the audit, do not lean on Genesis 1 at 11:1–7. John 3:8 has not been audited (v1.1).*
+*Health note: strong on wording and on links within the book. The sense of 11:1–2 and the tone of 11:9 turn on judgement and need the commentaries. After the audit, do not lean on Genesis 1 at 11:1–7. John 3:8 is a like thought and no more (claim audit 9).*

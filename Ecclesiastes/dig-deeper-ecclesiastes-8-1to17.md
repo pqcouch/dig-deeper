@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Logos round 5 and claim audit 6 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Logos round 5 and claim audit 6 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the eight solo digs from 1:1 to 7:29 (v1.1 or v1.2). The sweep's section on this passage was opened only at the checking stage.
 
@@ -285,7 +285,7 @@ Counts are of the WLC, by dictionary form, for 8:1–17.
 - *OT-to-OT.* Neh 10:29 is an oath to keep God's commands, not a king's. Ezek 17:13–19 has another oath to a king that was sworn before God. So has 2 Chr 36:13: Nebuchadnezzar made Zedekiah "swear by God", and he rebelled. It is as good a parallel (v1.1).
 - *What it adds.* The voice of the book is Solomon's. If he remembers Shimei, then "keep the command of the king because of the oath" is said by a man who once killed for it. Use it as an illustration, not as the source. No commentator was found who argues for it, only an old cross-reference in the *Treasury of Scripture Knowledge* (v1.1 — Logos round 5).
 
-**Prov 24:19–22 → 8:2–13** *(high as the background; moderate for these verses)*
+**Prov 24:19–22 → 8:2–13** *(low to moderate — claim audit 9: a likeness of teaching. "Sudden end" runs against 8:11–12, and for 8:4 Job 9:12 is far nearer)*
 
 - *The data.* "Fear the LORD and the king … who knows the ruin that comes from both of them?" (24:21–22); "there will be no future for the evil man" (24:20). `[T]` Of all chapters in the Hebrew Bible, Proverbs 24 is the nearest to this passage: first, first, second, sixth, eighth and eighteenth.
 - *Source context.* Advice to a son who is tempted to envy the wicked.
@@ -296,7 +296,7 @@ Counts are of the WLC, by dictionary form, for 8:1–17.
 **Smaller contacts** *(source context only)*
 
 - **Isa 3:10–11 at 8:12–13.** "Say to the righteous that it will go well with them … Woe to the wicked! It will go badly with him." *High as a shared conviction.* The comparison was not run for it separately.
-- **Deut 4:40; 5:29 at 8:12–13.** "That it may go *well* with you … and that you may live *long*": the promise, in much the same words. "Prolong days" is Deuteronomy's phrase (also 11:9; 17:20, of the king; 32:47) `[S: sweep]`. He holds to the promise although he has seen exceptions. *High as the promise that stands behind the words; moderate as a source.* Deuteronomy 4 is among the first twenty-six chapters for 8:11–13 at four settings of six.
+- **Deut 4:40; 5:29 at 8:12–13.** "That it may go *well* with you … and that you may live *long*": the promise, in much the same words. "Prolong days" is Deuteronomy's phrase (also 11:9; 17:20, of the king; 32:47) `[S: sweep]`. He holds to the promise although he has seen exceptions. *Moderate to high in wording; moderate as a source (claim audit 9). Deut 5:33 and 6:2 fit as well as 4:40. 7:15 is weaker, low to moderate.* Deuteronomy 4 is among the first twenty-six chapters for 8:11–13 at four settings of six.
 - **Job 21:7–33 at 8:10–14.** The wicked live on, grow powerful, and are carried to the grave with honour. *High as a shared picture; moderate on the wording.*
 - **Ps 73:16–17 at 8:16–17.** "When I pondered to understand this, it was troublesome in my sight until I came into the sanctuary of God; then I perceived their end." "To know", "toil" and "in my eyes" are shared. `[T]` *Moderate as a companion.* The psalmist goes into the holy place and sees the end of the wicked. Qohelet sees the wicked going in and out of it.
 - **Prov 19:16 at 8:5.** "He who keeps the commandment keeps his soul." The phrase "one who keeps a command" is found only there and here `[S: sweep, checked]`. *Moderate to high on the words; moderate as an echo.* In Proverbs it is not said whose command it is. Here it is the king's, and at 12:13 it will be God's.
@@ -597,7 +597,7 @@ A third: to the sleepless and the anxious, 8:16 is a description and not a rebuk
 ## Book-Overview Tensions
 
 1. **The weighting.** "Standard" is too low. 8:12–13 is best read as Qohelet's own confession, and by the overview's own rule that makes the unit HIGH. Commentators divide on this (v1.1 — Logos round 5), so it is a judgement for Patrick at the Finalise stage.
-2. **Intertextual Map, rows to add once audited:** the words used of God (Ps 115:3; Job 9:12; Prov 21:1) at 8:3–4 (moderate); Solomon and Shimei (1 Kgs 2:36–46) at 8:2–5 (moderate, with 2 Chr 36:13); Gen 6:5 and 8:21 at 8:11, not 8:6 (moderate) (v1.1 — claim audit 6). Not yet audited: Deut 4:40 at 8:12–13.
+2. **Intertextual Map, rows to add once audited:** the words used of God (Ps 115:3; Job 9:12; Prov 21:1) at 8:3–4 (moderate); Solomon and Shimei (1 Kgs 2:36–46) at 8:2–5 (moderate, with 2 Chr 36:13); Gen 6:5 and 8:21 at 8:11, not 8:6 (moderate) (v1.1 — claim audit 6). Deuteronomy's promise (4:40; 5:33; 6:2) at 8:12–13, moderate (claim audit 9). 3:17 → 8:6, "time" and "matter": high on words, moderate to high as design (claim audit 9).
 3. **Echo Table, rows to add:** 5:18–20 → 8:15 (high on the words); 8:11 → 9:3 (high on the words); 3:14 → 8:12–13 is there already, and is confirmed.
 4. **8:5 → 12:13.** The overview notes that "command" stands only in these two verses. Add "keep" and "judgement". This bears on Trap 1, but less than v1.0 said: the ending may be taking up 8:5, and 8:5 does not prepare for it (v1.1 — claim audit 6).
 5. **The outline.** A break after 8:17 is right for the search (8:16–17). But the subject of 8:10–14 runs on into 9:1–3.

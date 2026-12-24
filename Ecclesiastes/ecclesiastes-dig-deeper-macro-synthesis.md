@@ -6,7 +6,7 @@
 
 **Study text:** NASB95. No sermon is in view here, so no pulpit text is needed. Verses in chapter 5 are given in English numbering; the Hebrew is one lower.
 
-**Date:** 24 December 2026 · **Version:** 1.0 · **Mode:** Macro-Synthesis · **Model:** Claude Opus 5.6
+**Date:** 24 December 2026 · **Version:** 1.1 (claim audit 9 applied to arguments 5, 8 and 9) · **Mode:** Macro-Synthesis · **Model:** Claude Opus 5.6
 
 **Runs consumed:** thirteen of thirteen preaching units; claim audits 2 to 8; Logos rounds 1 to 5.
 
@@ -127,7 +127,7 @@ All `[T]`. All six units have both sides.
 
 ## 5. Joy Is God's Gift, Given in the Middle of the Trouble
 
-**Claim.** Seven times he commends joy: food and drink, work, and the people we love. It comes from God's hand, and each time it stands next to something dark.
+**Claim.** Seven times he commends joy: food and drink, work, and the people we love. It comes from God's hand, and each time it comes straight after something dark.
 
 **Converging evidence.**
 
@@ -146,9 +146,9 @@ All `[T]`. All six units have both sides.
 - **At 9:7 it becomes a command.** "Go then, eat." Moderate `[S: audit 6]`. Not that each saying adds a step: low.
 - **Not everybody can enjoy what he has** (§6). To have a thing and to be able to enjoy it are two gifts (5:19; 6:2) `[T]`.
 
-**Limits.** The third column is a fact about where the sayings stand. But this book is dark in most places, so a joyful saying would often have something dark beside it. Commentators divide on the mood at 8:15: Longman and Murphy hear resignation, Eaton and Provan faith `[S: Logos round 5]`.
+**Limits.** The third column has now been tested `[S: audit 9]`. By the auditor's rule, 46 in every 100 of the other verses are dark. That a saying should have something dark on one side or the other is nearly what chance would give. That all seven should come *straight after* it is not: about 1 in 450. He noticed this while testing, so the odds must be softened. Commentators divide on the mood at 8:15: Longman and Murphy hear resignation, Eaton and Provan faith `[S: Logos round 5]`.
 
-**Confidence.** Words **high**. Reading **moderate to high** that joy is received and not achieved; **moderate** that its place next to the darkness is meant.
+**Confidence.** Words **high**. Reading **moderate to high** that joy is received and not achieved; **moderate** that its place, straight after the darkness, is meant.
 
 **Payoff.** This is not "cheer up", and it is not "seize the day". It is grace before meals, said by someone who has just come from a funeral.
 
@@ -204,9 +204,11 @@ All `[T]`. All six units have both sides.
 - "The hearts of the sons of men are full of evil" (9:3, §10) `[T]`. 8:11 and 9:3 are a firm pair: moderate as design `[S: audit 6]`.
 - "One sinner destroys much good" (9:18, §11) `[T]`.
 
-**Limits.** All of this lies between 7:20 and 9:18. It is not a thread of the whole book. And he distinguishes: the bending at 7:13 is God's, and the schemes at 7:29 are ours. The text does not set the two side by side as an answer `[S: audit 5]`.
+**Audited, and lowered** `[S: audit 9]`. These verses are not one sustained argument: they are five verses out of forty-five, and several serve other points. 9:18 speaks of one sinner, not of everybody. Nor is human wrong new here (3:16; 4:1, 4; 5:8). What stands is this: from 7:20 he begins to say outright that *everybody* does wrong, and he has said it four times by 9:3.
 
-**Confidence.** Words **high**. Reading **moderate**. This one is new as an argument, and has not been audited as a whole.
+**Limits.** It is not a thread of the whole book. And he distinguishes: the bending at 7:13 is God's, and the schemes at 7:29 are ours. The text does not set the two side by side as an answer `[S: audit 5]`.
+
+**Confidence.** The four statements, **high**. 8:11 with 9:3 as a pair, **moderate**. One argument running through chapters 7–9, **low**. The number is kept for reference; treat this as a repeated verdict, and not as a macro-argument.
 
 **Payoff.** It stops the book from being only a complaint. After 7:20 the hearer is no longer the judge of the world, but one of the accused.
 
@@ -222,9 +224,11 @@ All `[T]`. All six units have both sides.
 - **He stops saying "I"** (§11, §12). His last "I have seen" is at 10:7. In 11:1–10 there is no "I" at all, and six of the ten verses speak to "you" or command `[T]`.
 - **The last word is a command** (§13). "Remember" (12:1), "be warned" (12:12), "fear God" (12:13)† `[T]`.
 
+**Audited** `[S: audit 9]`. Confirmed with nuance. "You" comes in bursts: 5:1–8; 7:9–22; 8:2–4; 9:7–10; 10:4–20; 11:1–12:1. The fading of "I" is the firmer trend.
+
 **Limits.** It is not a steady climb. 5:8–6:9 goes back to reporting, and hardly speaks to "you" at all. Proverbs use "you" by nature, which helps the count in chapters 7, 10 and 11.
 
-**Confidence.** Words **high**. Reading **moderate**: the turn at 5:1 is firm, and the takeover at 11:1–12:1 is firm; a planned movement between them is not shown. New, and not audited as a whole.
+**Confidence.** Words **high**. The direction, from "I" to "you", **moderate to high**. A planned scheme, **low to moderate**.
 
 **Payoff.** Early sermons may leave people with the question. Later ones must ask something of them.
 
@@ -259,8 +263,8 @@ All `[T]`. All six units have both sides.
 | 5 | Joy is God's gift, given in the middle of the trouble | §2, §3, §4, §6, §9, §10, §12 | moderate to high; moderate for its place |
 | 6 | He sees injustice, and he knows that God will judge | §4, §6, §8, §9, §11, §12, §13† | moderate to high |
 | 7 | Fearing God is where he keeps arriving | §3, §5, §8, §9, §13† | moderate to high |
-| 8 | The fault is ours | §8, §9, §10, §11 | moderate; chapters 7–9 only |
-| 9 | He watches, and then he turns to you | §1–§5, §7–§13 | moderate |
+| 8 | The fault is ours | §8, §9, §10, §11 | four statements, high; as one argument, low |
+| 9 | He watches, and then he turns to you | §1–§5, §7–§13 | moderate to high for the direction |
 | 10 | The ending gathers up and adds† | §1, §5, §12, §13 | moderate to high; **provisional** |
 
 ## Which Argument Each Sermon Might Carry
@@ -302,7 +306,7 @@ A suggestion for planning only. Each passage's own dig governs its sermon.
 
 **The sermon that the runs refused every time** is good advice: want less, keep a balance, seize the day, accept your season, be wise. Each is half true, and none needs Christ. The book's own ground is always God: he gives, he works, he judges, he is to be feared. The gospel adds what he has done about it.
 
-**Rom 8:20.** Creation was subjected to "futility". That is the Greek word for this book's "vanity". The word is a fact; that Paul has Ecclesiastes in view is moderate, and unaudited.
+**Rom 8:20.** Creation was subjected to "futility". That is the Greek word for this book's "vanity". The word is a fact; that Paul has Ecclesiastes in view is moderate `[S: audit 9]`. Say "the same word", and not "Paul is quoting".
 
 ## Candidate Threads: Not Macro-Arguments
 
@@ -315,7 +319,8 @@ A suggestion for planning only. Each passage's own dig governs its sermon.
 
 **Enough units, but open**
 
-- **Not knowing gathers after 6:9,** and "I know" stands mostly before it. Queued as E151.
+- **Not knowing gathers after 6:9:** three verses before it, thirteen after. Facts high, design moderate `[S: audit 9]`. The other half, that "I know" and "I saw" stand before it, is discarded (17 before, 13 after).
+- **Striving stops at 6:9.** "Striving after wind" and its sister word stand in ten verses, 1:14 to 6:9, and never again. "Toil" is in twenty verses up to 6:9 and in four after it. Moderate to high `[S: audit 9]`. It is the strongest pattern that nobody went looking for.
 - **Deuteronomy at three turning points** (3:14; 5:4–6; 12:13†). Firm as single links; used here under argument 7. "The spine of the book" has not been tested.
 
 **Tested and refused** `[S: audits 5 to 8]`
@@ -355,11 +360,10 @@ Arguments 1, 3, 5 and 7 will carry a series by themselves.
 
 A condensed form of this synthesis belongs in the book overview. **It has not been added.** That waits for Logos round 6 and the Finalise pass. The Cross-Reference table above can be lifted as it stands, with the paragraph before this one.
 
-**What will be revised in v1.1**
+**What will be revised in v1.2**
 
 1. Everything marked †, after Logos round 6.
-2. Arguments 8 and 9, if they are put to auditors, with argument 5's claim about the place of the joy sayings.
-3. E148 (1 Kgs 10:23) and E151, if they are settled.
+2. Nothing else is waiting. Claim audit 9 (24 December 2026) settled arguments 5, 8 and 9, and closed the queue.
 
 ## Text-First Declaration
 

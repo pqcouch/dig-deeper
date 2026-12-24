@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.2. Logos round 3 and claim audit 4 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2".
+**Version:** 1.3. Logos round 3 and claim audit 4 (both 23 December 2026) are applied. Changes are marked "v1.1". Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.2". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the solo digs on 1:1–11 and 1:12–2:26 (v1.2) and on 3:1–15 and 3:16–4:16 (v1.1). The sweep's section on this passage was opened only at the checking stage.
 
@@ -243,7 +243,7 @@ Counts are of the WLC, by dictionary form, for 5:1–7 [Heb 4:17–5:6].
 **Smaller contacts** *(source context only)*
 
 - **Ps 115:3, 16 at v. 2.** "Our God is in the heavens; He does whatever He pleases", and "the earth He has given to the sons of men". *Moderate as a shared thought;* no comparison supports the psalm as a source. In both places the distance means that God is free, not that he is far off.
-- **Deut 4:39 and 1 Kgs 8 at v. 2.** Moses says that God is God "in heaven above and on the earth below". Solomon, dedicating the house, asks whether God will really dwell on the earth, and prays again and again, "hear in heaven". *Moderate as a shared conviction.* Solomon's prayer was a long one. So v. 2 is not a word-count.
+- **Deut 4:39 and 1 Kgs 8 at v. 2.** Moses says that God is God "in heaven above and on the earth below". Solomon, dedicating the house, asks whether God will really dwell on the earth, and prays again and again, "hear in heaven". *Moderate as a shared conviction; low as a link with Deut 4:39 in particular (claim audit 9). Ps 115:3, 16 is nearer in thought.* Solomon's prayer was a long one. So v. 2 is not a word-count.
 - **Gen 28:10–22 (Bethel) at vv. 1–7.** Jacob has a dream, sees heaven joined to earth and the "messengers" of God, is afraid, says "This is none other than the *house of God*", and makes a vow. Every one of those things is in our passage. `[T]` The vocabulary comparison puts the chapter between 12th and 45th of about 900 at all nine settings, which is steady but not outstanding. "Dream" and "vow" come within ten verses of each other elsewhere only at Gen 31:10–13, which looks back to Bethel. *Low to moderate:* these are the ordinary words for meeting God, and the dream here is a poor thing, not a revelation. For the audit.
 - **Mal 1:14; 2:7.** "Cursed be the swindler who … vows", but offers a blemished animal, "for I am a great King". The priest is "the messenger of the LORD". *Moderate as a shared setting.* Malachi closes the Prophets, so the reader of the Writings has heard it.
 

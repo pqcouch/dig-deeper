@@ -8,7 +8,7 @@
 
 **Date:** 23 December 2026
 
-**Version:** 1.3. Logos round 1 and claim audit 2 (marked "v1.1") and claim audit 3 (marked "v1.2") are applied, all 23 December 2026. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.3".
+**Version:** 1.4. Logos round 1 and claim audit 2 (marked "v1.1") and claim audit 3 (marked "v1.2") are applied, all 23 December 2026. Claim audit 8 (24 December 2026) is applied; its changes are marked "v1.3". Claim audit 9 (24 December 2026) is applied; its changes are marked "claim audit 9". It also settles every claim that is listed below as queued or not audited.
 
 **Book-overview context:** `book-overview-ecclesiastes`, Draft v0.1.0 (17 September 2026), with the solo dig on 1:1–11 (v1.0, same day, same model). The sweep's section on this passage was opened only at the checking stage.
 
@@ -162,7 +162,7 @@ The ESV is set against the NASB95 under Tool 8, where the two differ in ways tha
 
 ## Headline Findings
 
-1. **The best-placed man in Jerusalem runs the experiment, runs it for himself, and reports that nothing is left over.** `[T]` "For myself" (לִי) stands nine times in 2:4–9. No other stretch of six verses in the Hebrew Bible has so many. The verdict at 2:11 answers the question of 1:3 in its own word: "there was no *profit* under the sun". Surfaced by Repetition, Structure, Vocabulary and Context. *High confidence.*
+1. **The best-placed man in Jerusalem runs the experiment, runs it for himself, and reports that nothing is left over.** `[T]` The little word לִי ("for me, to me") stands nine times in 2:4–9. No other stretch of six verses in the Hebrew Bible has so many. In six of the nine it means "for myself"; in the rest it is "I had" (2:7, twice) or "remained with me" (2:9) *(corrected 24 December 2026, after the framework review of the sermon plan)*. The verdict at 2:11 answers the question of 1:3 in its own word: "there was no *profit* under the sun". Surfaced by Repetition, Structure, Vocabulary and Context. *High confidence.*
 
 2. **The passage turns at 2:24, from what the king did to what God gives.** `[T]` From 2:4 the king is the doer. God, unmentioned since 1:13, is named again at 2:24, and what a man enjoys is "from the hand of God". At 2:26 God "has given" twice. Surfaced by Structure, Repetition, Vocabulary and Linking Words. *High confidence.* (v1.1 — claim audit 2: the pairing of "my hands" (2:11) with "the hand of God" is discarded as a design. They are the only two hands in the passage, and a preacher may set them side by side as his own observation.)
 
@@ -280,7 +280,7 @@ None in this passage. The narrator is silent from 1:3 to 7:27, and we hear only 
 - **"Good" goes missing.** The Hebrew word stands at 2:1, 3, 24 (twice) and 26 (twice). It ties the search to the answer. The ESV has "enjoy yourself", "good", "better", "enjoyment", "pleases" and "pleases". The link in Headline Finding 4 cannot be heard unless the preacher supplies it. `[T]`
 - **"Portion" goes missing.** "Reward" at 2:10 suggests something earned, and at 2:21 the word is gone. A congregation will not connect either verse with "his lot" at 3:22. The NASB95 has the same weakness.
 - **"Task" is broken at 2:23.** The ESV has "business" at 1:13 and 2:26, and "work" at 2:23. The NASB95 keeps "task" in all three.
-- **"For myself" is thinned.** Hebrew has it nine times; the ESV has "myself" four times in 2:4–8.
+- **"For myself" is thinned.** Hebrew has it six times in that sense; the ESV has "myself" four times in 2:4–8.
 - **"Apart from him" (2:25)** sounds settled. Behind it stands a decision against the main Hebrew text. See Textual Variants.
 
 **Ancient versions.** NASB95 and ESV agree on "concubines" at 2:8, and the meaning is a guess in both. **Translation-tradition split:** the Greek has "a male cupbearer and female cupbearers". BHS notes that Aquila has cups, and compares Judg 5:30. Nothing in a sermon should rest on the last item in the list.
@@ -548,7 +548,7 @@ First-person report by a king, with two proverbs set into it. Royal inscriptions
 
 **Type of connection:** contrast and trajectory. Solomon has a place in the New Testament's typology ("something greater than Solomon"), but this passage shows him at the point where the likeness fails.
 
-- **"For myself" and "for you".** The son of David gathers, builds and plants nine times over for himself. The greater Son of David, "though He was rich, yet for your sake He became poor" (2 Cor 8:9). *High as contrast.*
+- **"For myself" and "for you".** The son of David gathers, builds and plants, six times over, "for myself". The greater Son of David, "though He was rich, yet for your sake He became poor" (2 Cor 8:9). *High as contrast.*
 - **The king who left it all.** He hated leaving his toil to another who had not worked for it. Christ toiled precisely so that those who had not laboured should have his portion. In Isa 53:11 the Servant "from the *toil* of his *soul* … will *see*" (literally). Those three words stand together in one verse only there and at Eccl 2:24. *High on the words; low to moderate as an intended contact; a fruitful contrast.*
 - **The rich fool.** Jesus' rich man will "build larger ones" and "store" his goods. He tells his *soul* that it has many *good* things: "eat, drink and be merry". God calls him "fool" and asks, "who will own what you have prepared?" (Luke 12:18–20). In Swete, "soul", "good", "eat" and "drink" stand together in one verse only at Eccl 2:24. The question is that of 2:18–19. Sirach 11:18–19 is the nearer background, and commentators name it first; Psalm 49 and Eccl 4:8 belong to the same family. *The shared wisdom theme: moderate to high. Ecclesiastes 2 as the text in view: low to moderate.* Say "Jesus' parable stands in this line of teaching", not "Jesus quotes Ecclesiastes". Ecclesiastes also commends the eating and drinking for which the fool is condemned. (v1.1 — claim audit 2.)
 - **Death answered.** "The wise man and the fool alike die." So did the one who is the wisdom of God (1 Cor 1:24), and he rose. *High as trajectory.*
@@ -572,7 +572,7 @@ First-person report by a king, with two proverbs set into it. Royal inscriptions
 
 ## Convergent Findings
 
-1. **"For myself", nine times, and nothing left over** — Repetition, Structure, Tone, Christological Reading.
+1. **"For myself", six times, and nothing left over** — Repetition, Structure, Tone, Christological Reading.
 2. **From what the king did to what God gives** — Vocabulary, Structure, Repetition. (v1.1)
 3. **"Good" sought and "good" given** — Vocabulary, Repetition, Original Language, Translations.
 4. **Wisdom's real advantage and real limit** — Parallels, Linking Words, Vocabulary, internal echoes.
