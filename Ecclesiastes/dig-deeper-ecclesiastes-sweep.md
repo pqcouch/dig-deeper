@@ -2285,6 +2285,14 @@ Places where several tools agreed, unit by unit. The top items are in each unit'
 
 *What becomes visible only when the fourteen units are read as one sequence.* **Every finding here is synthetic.** Each constituent reference was verified by lemma or by phrase search (WLC). Design claims are held at **moderate** pending a claim audit.
 
+> **Post-audit note (24 December 2026).** Claim audits 2 to 8 have now tested these findings, and this note governs the ratings below. The text below is left as it was written on 17 September.
+>
+> - **Stand, narrowed:** 2 (Solomon: chapters 1–2 only, moderate to high); 3 (gift and joy; the play on "answer" is untested); 4 (Deuteronomy at 3:14; 5:4–5; 12:13; "spine" is untested); 6 (Psalm 104 only, moderate); 7 (Job at 5:15; 6:3; 8:4); 11 (fear of God, firm).
+> - **Reframed:** 1 (1:15 with 7:13 only); 5 (closest companion, not "most-used source"); 8 (not a narrowing: 3:11; 8:17; 11:5 repeat one conviction); 9 (a preacher's contrast); 10 (two clusters, 5:1–7 and 9:2, and not a thread); 12 (not a designed pair); 13 (3:20 with 12:7 only).
+> - **Dropped:** Psalm 58 as a source.
+>
+> See `dig-deeper-ecclesiastes-claim-audit-8.md`, "What the Macro-Synthesis May Use".
+
 ### 1. The crooked and the straight: a thread from lament to commendation
 
 - **The lemmas.** עות ("to bend") occurs at 1:15; 7:13; 12:3. תקן ("to straighten, set in order") occurs at 1:15; 7:13; 12:9 — its only three occurrences in the Hebrew Bible.
